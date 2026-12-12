@@ -70,7 +70,7 @@ Antes de contribuir, verifica que:
 ## 🤖 Scripts
 
 ```bash
-pnpm generate    # Regenera README.md
+pnpm generate    # Regenera README.md y dist/readme/
 pnpm validate    # Health checks de endpoints
 pnpm validate:json  # Valida estructura JSON
 ```

@@ -4,11 +4,11 @@
 
 | Comando                 | Script                                | Descripción                                                                   |
 | ----------------------- | ------------------------------------- | ----------------------------------------------------------------------------- |
-| `pnpm generate`      | `scripts/core/generate.js`            | Regenera README.md y AGENTS.md desde `apis-database.json` + `categories.json` |
+| `pnpm generate`      | `scripts/core/generate.js`            | Regenera README.md, `dist/readme/categories/*.md` y AGENTS.md desde `apis-database.json` + `categories.json` |
 | `pnpm validate`      | `scripts/core/validate_apis.js`       | Health checks de todos los endpoints (HTTP)                                   |
 | `pnpm validate:json` | `scripts/validation/validate-json.js` | Valida estructura de `apis-database.json` y `categories.json`                 |
 | `pnpm lint`          | `eslint .`                            | ESLint                                                                        |
-| `pnpm ci`            | —                                     | `validate:json` → `generate` → `git diff --exit-code README.md`               |
+| `pnpm ci`            | —                                     | `validate:json` → `generate` → `git diff --exit-code README.md dist/readme` |
 
 ## validate — flags
 

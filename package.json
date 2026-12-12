@@ -9,7 +9,7 @@
     "validate:json": "node scripts/validation/validate-json.js",
     "find:duplicates": "node scripts/utils/find-duplicates.js",
     "lint": "eslint .",
-    "ci": "pnpm validate:json && pnpm generate && git diff --exit-code README.md"
+    "ci": "pnpm validate:json && pnpm generate && git diff --exit-code README.md dist/readme"
   },
   "packageManager": "pnpm@11.20.0",
   "dependencies": {

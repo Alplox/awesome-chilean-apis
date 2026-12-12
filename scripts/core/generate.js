@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
@@ -146,12 +146,12 @@ function updateAgentsMd(tree, database, categories) {
     '',
     '| Comando | Descripción |',
     '|---------|-------------|',
-    '| `pnpm generate` | Regenera README.md desde `apis-database.json` + `categories.json` |',
+    '| `pnpm generate` | Regenera README.md, los listados por categoría en `dist/readme/categories/` y AGENTS.md desde `apis-database.json` + `categories.json` |',
     '| `pnpm validate` | Health checks de los endpoints; con `--update` persiste resultados en la DB |',
     '| `pnpm validate:json` | Valida estructura de database + watchlist + categorías + regiones. Exit 1 si hay errores |',
     '| `pnpm find:duplicates` | Detecta IDs/URLs duplicados en database y watchlist (y cruces entre ambos). Exit 1 si encuentra |',
     '| `pnpm lint` | ESLint |',
-    '| `pnpm ci` | `validate:json` + `generate` + `git diff --exit-code README.md` |',
+    '| `pnpm ci` | `validate:json` + `generate` + `git diff --exit-code README.md dist/readme` |',
     '',
     '### Flags de `pnpm validate`',
     '',
@@ -313,6 +313,9 @@ function getDescription(name) {
     'cities.json': '  ← Ciudades por región',
     'AGENTS.md': '  ← Este archivo (auto-generado)',
     'README.md': '  ← Generado por scripts/core/generate.js',
+    dist: '  ← Artefactos generados (no editar a mano)',
+    readme: '  ← Documentación extendida del README',
+    categories: '  ← Listados completos por categoría',
     'CONTRIBUTING.md': '  ← Guía de contribución',
     'CODE_OF_CONDUCT.md': '  ← Código de conducta',
     'generate.js': '  ← Genera README.md y actualiza AGENTS.md',
@@ -334,13 +337,120 @@ function getDescription(name) {
   return descs[name] || '';
 }
 
+/** Umbral de advertencia por documento Markdown (GitHub trunca archivos muy grandes). */
+const WARN_DOC_BYTES = 250 * 1024;
+/** Límite duro conservador por documento Markdown, por debajo del corte de GitHub. */
+const MAX_DOC_BYTES = 500 * 1024;
+
 /**
- * Renderiza el README.md completo a partir de la base de datos:
- * índice por categoría, tarjetas por API con badges y listado de endpoints.
+ * Escribe un documento Markdown verificando su tamaño para no superar
+ * el límite con que GitHub trunca el renderizado de READMEs.
+ *
+ * @param {string} path Ruta relativa a la raíz del proyecto.
+ * @param {string} content Contenido completo del documento.
+ * @returns {number} Tamaño escrito en bytes.
+ */
+function writeDoc(path, content) {
+  const bytes = Buffer.byteLength(content, 'utf-8');
+  if (bytes > MAX_DOC_BYTES) {
+    throw new Error(
+      `${path} pesa ${(bytes / 1024).toFixed(1)} KB y supera el límite seguro de ${MAX_DOC_BYTES / 1024} KB; GitHub puede truncar su renderizado. Divídelo en archivos más pequeños.`
+    );
+  }
+  if (bytes > WARN_DOC_BYTES) {
+    console.warn(`⚠️  ${path} pesa ${(bytes / 1024).toFixed(1)} KB; se acerca al límite de renderizado de GitHub`);
+  }
+  writeFile(path, content);
+  return bytes;
+}
+
+/**
+ * Renderiza el bloque Markdown de una API (badges, enlaces, descripción y endpoints).
+ *
+ * @param {any} api Entrada de API de la base de datos.
+ * @returns {string[]} Líneas Markdown de la API.
+ */
+function renderApiEntry(api) {
+  const lines = [];
+  const apiActiveEndpoints = api.endpoints.filter((e) => e.status === 'active').length;
+  const badges = [];
+
+  if (apiActiveEndpoints > 0) {
+    badges.push(`![Active](${`https://img.shields.io/badge/${apiActiveEndpoints}_endpoints-active-brightgreen`})`);
+  }
+
+  if (api.pricing && api.pricing !== 'free') {
+    const pricingColors = { paid: 'red', freemium: 'orange' };
+    const color = pricingColors[api.pricing] || 'lightgrey';
+    const pricingBadge = `![${api.pricing}](${`https://img.shields.io/badge/${api.pricing}-${color}`})`;
+    if (api.pricing_url) {
+      badges.push(`[${pricingBadge}](${api.pricing_url})`);
+    } else {
+      badges.push(pricingBadge);
+    }
+  }
+
+  lines.push(`- **${api.name}** ${badges.join(' ')}`.trimEnd());
+  lines.push(`  - 🌐 [${api.url}](${api.url})`);
+  if (api.openapi) {
+    lines.push(`  - 📜 [OpenAPI Spec](${api.openapi})`);
+  }
+  lines.push(`  - 📝 ${api.description}`);
+
+  if (api.endpoints.length > 0) {
+    lines.push('  - **Endpoints:**');
+    for (const ep of api.endpoints) {
+      const statusIcon = ep.status === 'active' ? '✅' : ep.status === 'stale' ? '⚠️' : '❌';
+      const authTag = ep.auth && ep.auth !== 'none' ? ' 🔑' : '';
+      const codeTag = ep.last_status_code !== null && ep.last_status_code !== undefined ? ` \`${ep.last_status_code}\`` : '';
+      const formatTag = ep.last_response_format && ep.last_response_format !== 'null' ? ` \`${ep.last_response_format}\`` : '';
+      const epDesc = ep.description ? ` — ${ep.description}` : '';
+      lines.push(`    - ${statusIcon}${authTag}${codeTag}${formatTag} \`${ep.method}\` [\`${ep.url}\`](${ep.url})${epDesc}`);
+    }
+  }
+
+  return lines;
+}
+
+/**
+ * Renderiza el documento Markdown completo de una categoría.
+ *
+ * @param {string} key Clave de la categoría.
+ * @param {{ label: string, description: string }} cat Metadatos de la categoría.
+ * @param {any[]} apiList APIs de la categoría.
+ * @returns {string} Documento Markdown terminado en salto de línea.
+ */
+function renderCategoryDoc(key, cat, apiList) {
+  const endpointCount = apiList.reduce((sum, api) => sum + api.endpoints.length, 0);
+  const lines = [];
+
+  lines.push(`<a id="cat-${key}"></a>`);
+  lines.push('');
+  lines.push(`# ${cat.label} (${apiList.length} ${apiList.length === 1 ? 'API' : 'APIs'}, ${endpointCount} ${endpointCount === 1 ? 'endpoint' : 'endpoints'})`);
+  lines.push('');
+  lines.push('[⬅ Volver al índice](../../../README.md)');
+  lines.push('');
+  lines.push(`**${cat.description}**`);
+  lines.push('');
+
+  for (const api of apiList) {
+    lines.push(...renderApiEntry(api));
+    lines.push('');
+  }
+
+  lines.push('[⬆ Volver al índice](../../../README.md)');
+  return lines.join('\n') + '\n';
+}
+
+/**
+ * Renderiza el README.md principal de forma compacta: portada, índice que
+ * enlaza a los listados por categoría y sección de contribución/licencia.
+ * Los listados completos se escriben en `dist/readme/categories/` para evitar
+ * que GitHub trunque el renderizado del README por tamaño.
  *
  * @param {{ apis: any[], total_endpoints?: number, last_updated?: string }} database Base de datos completa.
  * @param {Record<string, { label: string, description: string, order: number }>} categories Mapa de categorías definidas.
- * @returns {void} Escribe `README.md` en disco e imprime un resumen por consola.
+ * @returns {void} Escribe `README.md` y los documentos por categoría en disco.
  */
 function generateReadme(database, categories) {
   database.total_endpoints = database.apis.reduce((s, a) => s + a.endpoints.length, 0);
@@ -369,70 +479,22 @@ function generateReadme(database, categories) {
   lines.push('');
   lines.push('## 📑 Índice');
   lines.push('');
+  lines.push('Los listados completos están divididos por categoría en [`dist/readme/categories/`](dist/readme/categories/) para evitar el límite de renderizado de GitHub en el README principal.');
+  lines.push('');
+
+  const categoryDocs = [];
 
   for (const [key, cat] of categoriesOrdered) {
     const apiList = apisByCategory[key] || [];
     if (apiList.length === 0) continue;
-    lines.push(`- [${cat.label}](#cat-${key}) — ${apiList.length} ${apiList.length === 1 ? 'API' : 'APIs'}`);
+    const endpointCount = apiList.reduce((sum, api) => sum + api.endpoints.length, 0);
+    lines.push(`- <a id="cat-${key}"></a>[${cat.label}](dist/readme/categories/${key}.md) — ${apiList.length} ${apiList.length === 1 ? 'API' : 'APIs'} · ${endpointCount} ${endpointCount === 1 ? 'endpoint' : 'endpoints'}`);
+    categoryDocs.push({ key, content: renderCategoryDoc(key, cat, apiList) });
   }
-  lines.push('');
 
+  lines.push('');
   lines.push(`> Última actualización: ${new Date(last_updated).toLocaleDateString('es-CL', { timeZone: 'America/Santiago', year: 'numeric', month: 'long', day: 'numeric' })}`);
   lines.push('');
-
-  for (const [key, cat] of categoriesOrdered) {
-    const apiList = apisByCategory[key] || [];
-    if (apiList.length === 0) continue;
-
-    lines.push(`<a id="cat-${key}"></a>`);
-    lines.push('');
-    lines.push(`### ${cat.label} (${apiList.length} ${apiList.length === 1 ? 'API' : 'APIs'})`);
-    lines.push('');
-    lines.push(`**${cat.description}**`);
-    lines.push('');
-
-    for (const api of apiList) {
-      const apiActiveEndpoints = api.endpoints.filter((e) => e.status === 'active').length;
-      const badges = [];
-
-      if (apiActiveEndpoints > 0) {
-        badges.push(`![Active](${`https://img.shields.io/badge/${apiActiveEndpoints}_endpoints-active-brightgreen`})`);
-      }
-
-      if (api.pricing && api.pricing !== 'free') {
-        const pricingColors = { paid: 'red', freemium: 'orange' };
-        const color = pricingColors[api.pricing] || 'lightgrey';
-        const pricingBadge = `![${api.pricing}](${`https://img.shields.io/badge/${api.pricing}-${color}`})`;
-        if (api.pricing_url) {
-          badges.push(`[${pricingBadge}](${api.pricing_url})`);
-        } else {
-          badges.push(pricingBadge);
-        }
-      }
-
-      lines.push(`- **${api.name}** ${badges.join(' ')}`);
-      lines.push(`  - 🌐 [${api.url}](${api.url})`);
-      if (api.openapi) {
-        lines.push(`  - 📜 [OpenAPI Spec](${api.openapi})`);
-      }
-      lines.push(`  - 📝 ${api.description}`);
-
-      if (api.endpoints.length > 0) {
-        lines.push('  - **Endpoints:**');
-        for (const ep of api.endpoints) {
-          const statusIcon = ep.status === 'active' ? '✅' : ep.status === 'stale' ? '⚠️' : '❌';
-          const authTag = ep.auth && ep.auth !== 'none' ? ' 🔑' : '';
-          const codeTag = ep.last_status_code !== null && ep.last_status_code !== undefined ? ` \`${ep.last_status_code}\`` : '';
-          const formatTag = ep.last_response_format && ep.last_response_format !== 'null' ? ` \`${ep.last_response_format}\`` : '';
-          const epDesc = ep.description ? ` — ${ep.description}` : '';
-          lines.push(`    - ${statusIcon}${authTag}${codeTag}${formatTag} \`${ep.method}\` [\`${ep.url}\`](${ep.url})${epDesc}`);
-        }
-      }
-      lines.push('');
-    }
-    lines.push('  [⬆ Volver al índice](#top)');
-    lines.push('');
-  }
   lines.push('---');
   lines.push('');
   lines.push('## 🤝 Contribuir');
@@ -443,8 +505,18 @@ function generateReadme(database, categories) {
   lines.push('');
   lines.push('CC0-1.0 — Ver [LICENSE](LICENSE).');
 
-  writeFile('README.md', lines.join('\n') + '\n');
-  console.log(`✅ README.md generado: ${apis.length} APIs, ${total_endpoints} endpoints`);
+  mkdirSync(join(ROOT, 'dist', 'readme', 'categories'), { recursive: true });
+
+  const sizes = categoryDocs.map(({ key, content }) => ({
+    key,
+    bytes: writeDoc(join('dist', 'readme', 'categories', `${key}.md`), content),
+  }));
+  const largest = sizes.reduce((a, b) => (a.bytes >= b.bytes ? a : b));
+
+  const readmeBytes = writeDoc('README.md', lines.join('\n') + '\n');
+
+  console.log(`✅ README.md generado: ${apis.length} APIs, ${total_endpoints} endpoints (${(readmeBytes / 1024).toFixed(1)} KB)`);
+  console.log(`✅ ${sizes.length} listados por categoría en dist/readme/categories/ (mayor: ${largest.key}.md, ${(largest.bytes / 1024).toFixed(1)} KB)`);
 }
 
 /** Punto de entrada: regenera README.md y AGENTS.md. */

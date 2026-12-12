@@ -12,6 +12,21 @@ Directorio curado de APIs chilenas públicas y privadas, con endpoints verificad
 
 ```
 /
+├── dist  ← Artefactos generados (no editar a mano)
+│   └── readme  ← Documentación extendida del README
+│       └── categories  ← Listados completos por categoría
+│           ├── business.md
+│           ├── community.md
+│           ├── education.md
+│           ├── environment.md
+│           ├── finance.md
+│           ├── government.md
+│           ├── health.md
+│           ├── maps.md
+│           ├── notifications.md
+│           ├── transport.md
+│           ├── utilities.md
+│           └── weather.md
 ├── lib
 │   ├── api-utils.js  ← Utilidades compartidas
 │   ├── api-validator.js  ← Validación de endpoints REST
@@ -65,12 +80,12 @@ pnpm generate ───────► regenera README.md y este archivo (AGENTS
 
 | Comando | Descripción |
 |---------|-------------|
-| `pnpm generate` | Regenera README.md desde `apis-database.json` + `categories.json` |
+| `pnpm generate` | Regenera README.md, los listados por categoría en `dist/readme/categories/` y AGENTS.md desde `apis-database.json` + `categories.json` |
 | `pnpm validate` | Health checks de los endpoints; con `--update` persiste resultados en la DB |
 | `pnpm validate:json` | Valida estructura de database + watchlist + categorías + regiones. Exit 1 si hay errores |
 | `pnpm find:duplicates` | Detecta IDs/URLs duplicados en database y watchlist (y cruces entre ambos). Exit 1 si encuentra |
 | `pnpm lint` | ESLint |
-| `pnpm ci` | `validate:json` + `generate` + `git diff --exit-code README.md` |
+| `pnpm ci` | `validate:json` + `generate` + `git diff --exit-code README.md dist/readme` |
 
 ### Flags de `pnpm validate`
 

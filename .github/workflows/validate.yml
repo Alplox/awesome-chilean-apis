@@ -43,8 +43,8 @@ jobs:
       - name: Generate README
         run: pnpm generate
 
-      - name: Check README is up-to-date
-        run: git diff --exit-code README.md
+      - name: Check generated docs are up-to-date
+        run: git diff --exit-code README.md dist/readme
 
       - name: Validate endpoints
         run: pnpm validate -- --automatic
