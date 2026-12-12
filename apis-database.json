@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T21:43:24.535Z",
-  "total_endpoints": 209,
+  "last_updated": "2026-12-12T21:54:19.046Z",
+  "total_endpoints": 222,
   "apis": [
     {
       "id": "datos-gob",
@@ -3798,6 +3798,259 @@
           "last_status_code": 200,
           "last_response_format": "XML",
           "last_checked": "2026-12-12T21:43:24.535Z"
+        }
+      ]
+    },
+    {
+      "id": "marketdata-chile",
+      "name": "MarketData Chile - API Pública",
+      "url": "https://api.restart.cl",
+      "category": "community",
+      "pricing": "free",
+      "description": "API REST gratuita con indicadores económicos, cotizaciones, clima, sismos y datos abiertos de Chile, sin autenticación obligatoria (API key opcional para más límite)",
+      "endpoints": [
+        {
+          "id": "marketdata-indicadores-uf",
+          "name": "Indicador UF",
+          "url": "https://api.restart.cl/v1/indicadores/uf",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Valor vigente de la UF en horario de Chile; la serie histórica incluye fechas futuras publicadas por el SII",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:54:03.961Z"
+        },
+        {
+          "id": "marketdata-sismos",
+          "name": "Últimos Sismos",
+          "url": "https://api.restart.cl/v1/sismos",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Últimos sismos en Chile con magnitud, profundidad y ubicación (fuente: CSN)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:54:05.641Z"
+        }
+      ]
+    },
+    {
+      "id": "sc-api",
+      "name": "SC API - Schubiger APIs Públicas",
+      "url": "https://api.schubiger.cl",
+      "category": "finance",
+      "pricing": "freemium",
+      "description": "APIs REST públicas chilenas de indicadores económicos, cálculos laborales y tributarios, finanzas, cripto y utilidades; acceso anónimo limitado o con API key opcional",
+      "endpoints": [
+        {
+          "id": "sc-api-uf",
+          "name": "UF Actual y Serie",
+          "url": "https://api.schubiger.cl/uf",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Valor actual de la UF, dólar observado y serie histórica; filtros date, month, year, from y to",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:54:06.787Z"
+        },
+        {
+          "id": "sc-api-indicadores",
+          "name": "Indicadores Económicos",
+          "url": "https://api.schubiger.cl/indicadores?action=uf",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Indicadores almacenados en base local (UF, UTM, IPC, Imacec, TPM, euro, IVP, tasas y registros históricos) con parámetros action, month, year, from, to y limit",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:54:08.388Z"
+        }
+      ]
+    },
+    {
+      "id": "calculachile-api",
+      "name": "CalculaChile - API de Parámetros",
+      "url": "https://calculadorachile.cl/api-publica",
+      "openapi": "https://calculadorachile.cl/api/v1/openapi.json",
+      "category": "finance",
+      "pricing": "free",
+      "description": "API pública JSON gratuita y sin API key con indicadores del Banco Central, parámetros laborales, tasas tributarias, comisiones de las AFP y feriados oficiales de Chile, bajo licencia CC BY 4.0",
+      "endpoints": [
+        {
+          "id": "calculachile-parametros",
+          "name": "Parámetros Chile",
+          "url": "https://calculadorachile.cl/api/v1/parametros",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "UF, UTM, dólar y euro observado, IPC, sueldo mínimo, topes imponibles, gratificación, IVA, retenciones de honorarios, comisiones AFP y próximo feriado",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:54:09.272Z"
+        }
+      ]
+    },
+    {
+      "id": "comexchile-api",
+      "name": "ComexChile - API de Comercio Exterior",
+      "url": "https://comexchile.cl/api",
+      "category": "business",
+      "pricing": "free",
+      "description": "API REST de comercio exterior chileno para cálculos de importación y exportación, landed cost, cotización de fletes, acuerdos comerciales y pruebas de origen, con fuentes y nivel de certeza",
+      "endpoints": [
+        {
+          "id": "comexchile-countries",
+          "name": "Países y Acuerdos",
+          "url": "https://comexchile.cl/api/v1/countries",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Listado de países con sus acuerdos comerciales y resumen de guía",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:54:10.734Z"
+        },
+        {
+          "id": "comexchile-sources",
+          "name": "Fuentes y Documentos",
+          "url": "https://comexchile.cl/api/v1/sources",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Fuentes de datos y tasas versionadas usadas por los cálculos",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:54:11.991Z"
+        }
+      ]
+    },
+    {
+      "id": "chapi",
+      "name": "Chapi - Verificación de Antecedentes",
+      "url": "https://chapi.cl/docs/api",
+      "openapi": "https://chapi.cl/openapi.yaml",
+      "category": "business",
+      "pricing": "paid",
+      "description": "API pública de verificación de antecedentes KYC/KYB en Chile a partir del RUT: causas judiciales, sanciones internacionales, PEP y score de riesgo",
+      "endpoints": [
+        {
+          "id": "chapi-check",
+          "name": "Consulta de Check por RUT",
+          "url": "https://app.chapi.cl/api/check/22222222-2",
+          "method": "GET",
+          "auth": "api-key",
+          "format": "JSON",
+          "description": "Recupera el Check más reciente del RUT en el mes calendario; requiere token en Authorization o cookie de sesión",
+          "status": "active",
+          "last_status_code": 403,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-12T21:54:13.094Z"
+        }
+      ]
+    },
+    {
+      "id": "data-cultura",
+      "name": "Data Cultura - Atlas de Eventos Culturales",
+      "url": "https://datacultura.org/atlas/api/",
+      "category": "community",
+      "pricing": "free",
+      "description": "API abierta del Atlas de eventos culturales de Chile: series y ediciones con documentos fuente, consultas filtradas por región, comuna, año, organización o disciplina, bajo CC BY 4.0",
+      "endpoints": [
+        {
+          "id": "data-cultura-eventos",
+          "name": "Eventos (Series y Ediciones)",
+          "url": "https://datacultura.org/atlas/api/v1/eventos.json",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Series con sus ediciones anidadas y los documentos fuente de cada campo",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:54:14.033Z"
+        },
+        {
+          "id": "data-cultura-ediciones",
+          "name": "Consulta de Ediciones",
+          "url": "https://datacultura.org/atlas/api/v2/ediciones?region=08&desde=2015&hasta=2025",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Ediciones filtradas por región, comuna, año, serie, organización, estado o disciplina, paginadas de 50 en 50 (máximo 200)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:54:15.709Z"
+        }
+      ]
+    },
+    {
+      "id": "chileencifras",
+      "name": "Chile en Cifras - API de Datos",
+      "url": "https://chileencifras.cl/api-datos",
+      "openapi": "https://www.chileencifras.cl/api-datos-openapi.json",
+      "category": "government",
+      "pricing": "free",
+      "description": "API de datos públicos agregados de Chile por región y comuna con fuente y año: censo, municipios, empresas, finanzas municipales, agro, incendios y más; los datasets requieren llave personal gratuita",
+      "endpoints": [
+        {
+          "id": "chileencifras-recursos",
+          "name": "Listado de Recursos",
+          "url": "https://www.chileencifras.cl/api/datos/v1/",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Lista de conjuntos de datos disponibles (sin llave); cada conjunto se consulta en /api/datos/v1/{recurso} con X-API-Key",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:54:16.376Z"
+        }
+      ]
+    },
+    {
+      "id": "observatorio-publico",
+      "name": "Observatorio Público - API de Indicadores",
+      "url": "https://observatoriopublico.cl/datos/api",
+      "openapi": "https://observatoriopublico.cl/api/v1/openapi.json",
+      "category": "government",
+      "pricing": "free",
+      "description": "API abierta con 270 indicadores de Chile para las 346 comunas, las 16 regiones y el país: gasto municipal, censo, presupuestos, compras públicas, salud, agua y movilidad, cada dato con fuente y licencia",
+      "endpoints": [
+        {
+          "id": "observatorio-publico-index",
+          "name": "Índice de Recursos",
+          "url": "https://observatoriopublico.cl/api/v1/index.json",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Lista de recursos publicados y fecha de generación",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:54:17.006Z"
+        },
+        {
+          "id": "observatorio-publico-chile",
+          "name": "Indicadores de Chile",
+          "url": "https://observatoriopublico.cl/api/v1/chile.json",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Todos los indicadores con dato para Chile y su serie completa",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:54:19.045Z"
         }
       ]
     }

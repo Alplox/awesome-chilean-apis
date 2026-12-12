@@ -486,5 +486,50 @@
     "description": "Publicación oficial de leyes, decretos, avisos y sociedades constituidas, modificadas o disueltas.",
     "reason": "Sin API oficial documentada; consulta web y verificación por CVE, con descargas PDF/ZIP. Existen servicios de terceros (Better Llama, CheckAuditor).",
     "endpoints": []
+  },
+  {
+    "id": "propiteq",
+    "name": "Propiteq - API Inmobiliaria",
+    "url": "https://www.propiteq.com/conexiones-propiteq/api",
+    "category": "business",
+    "description": "API REST inmobiliaria chilena: tasación automática por rol, datos de propiedad, ofertas de mercado, transacciones y normativa territorial.",
+    "reason": "La API requiere API-KEY y contrato comercial; la documentación técnica es dinámica y no expone un endpoint público verificable sin credenciales.",
+    "endpoints": []
+  },
+  {
+    "id": "smartreport",
+    "name": "SmartReport - APIs de Flota",
+    "url": "https://smartreport.cl/apis-sr",
+    "category": "transport",
+    "description": "APIs de gestión de flotas en Chile: TAG y peajes, multas de tránsito, velocidad, información de vehículo, conductores y estacionamientos.",
+    "reason": "Requiere token y la documentación se solicita al equipo técnico; no hay endpoint público documentado para verificar.",
+    "endpoints": []
+  },
+  {
+    "id": "sekure",
+    "name": "Sekure - API de Seguros",
+    "url": "https://skr.developer.azure-api.net/",
+    "category": "business",
+    "description": "APIs para cotizar y confirmar seguros de más de 12 compañías en Chile e identificar al cliente.",
+    "reason": "Portal Azure API Management con suscripción; no hay endpoint público sin credenciales.",
+    "endpoints": []
+  },
+  {
+    "id": "sinim",
+    "name": "SINIM - Sistema Nacional de Información Municipal",
+    "url": "https://datos.sinim.gov.cl",
+    "category": "government",
+    "description": "Datos municipales de Chile: finanzas, gasto, personal y gestión de las municipalidades, usado por proyectos como Chile en Cifras.",
+    "reason": "Sin API REST documentada; los datos se publican en el portal y se consumen por descargas o scraping.",
+    "endpoints": []
+  },
+  {
+    "id": "consejo-transparencia-datos",
+    "name": "Consejo para la Transparencia - Datos Abiertos",
+    "url": "https://www.consejotransparencia.cl/datos-abiertos/",
+    "category": "government",
+    "description": "Catálogo de datos abiertos del CPLT: casos, reclamos, estudios nacionales y datos de portales de transparencia en CSV, XML, JSON y XLSX.",
+    "reason": "Publica descargas de archivos pero no una API REST documentada.",
+    "endpoints": []
   }
 ]

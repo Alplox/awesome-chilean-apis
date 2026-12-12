@@ -2,31 +2,31 @@
 # 🇨🇱 Awesome Chilean APIs
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/alplox/awesome-chilean-apis)
-![APIs](https://img.shields.io/badge/apis-103-brightgreen)
-![Endpoints](https://img.shields.io/badge/endpoints-209-blue)
+![APIs](https://img.shields.io/badge/apis-111-brightgreen)
+![Endpoints](https://img.shields.io/badge/endpoints-222-blue)
 
-> Directorio curado de APIs chilenas públicas y privadas con endpoints verificados. **103 APIs** y **209 endpoints**, organizados por categoría y mantenidos activamente.
+> Directorio curado de APIs chilenas públicas y privadas con endpoints verificados. **111 APIs** y **222 endpoints**, organizados por categoría y mantenidos activamente.
 
 ## 📑 Índice
 
-- [🏛️ Gobierno y Datos Públicos](#cat-government) — 22 APIs
-- [💰 Finanzas e Impuestos](#cat-finance) — 20 APIs
+- [🏛️ Gobierno y Datos Públicos](#cat-government) — 24 APIs
+- [💰 Finanzas e Impuestos](#cat-finance) — 22 APIs
 - [🚌 Transporte y Tránsito](#cat-transport) — 9 APIs
 - [🌤️ Clima y Meteorología](#cat-weather) — 2 APIs
 - [🌿 Medio Ambiente](#cat-environment) — 4 APIs
 - [📚 Educación](#cat-education) — 3 APIs
 - [🏥 Salud](#cat-health) — 1 API
 - [🗺️ Geografía y Mapas](#cat-maps) — 5 APIs
-- [💼 Negocios y Comercio](#cat-business) — 27 APIs
+- [💼 Negocios y Comercio](#cat-business) — 29 APIs
 - [🔧 Servicios Básicos](#cat-utilities) — 2 APIs
 - [📢 Alertas y Notificaciones](#cat-notifications) — 4 APIs
-- [🤝 Comunidad y Otros](#cat-community) — 4 APIs
+- [🤝 Comunidad y Otros](#cat-community) — 6 APIs
 
 > Última actualización: 12 de diciembre de 2026
 
 <a id="cat-government"></a>
 
-### 🏛️ Gobierno y Datos Públicos (22 APIs)
+### 🏛️ Gobierno y Datos Públicos (24 APIs)
 
 **APIs gubernamentales, datos abiertos y servicios del Estado**
 
@@ -202,11 +202,26 @@
   - **Endpoints:**
     - ✅ `200` `XML` `GET` [`https://srvinterop.sence.cl/WsDJO/WsGCAOtic.svc?wsdl`](https://srvinterop.sence.cl/WsDJO/WsGCAOtic.svc?wsdl) — Definición WSDL del servicio SOAP de Declaración Jurada. El consumo del servicio requiere credenciales institucionales
 
+- **Chile en Cifras - API de Datos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
+  - 🌐 [https://chileencifras.cl/api-datos](https://chileencifras.cl/api-datos)
+  - 📜 [OpenAPI Spec](https://www.chileencifras.cl/api-datos-openapi.json)
+  - 📝 API de datos públicos agregados de Chile por región y comuna con fuente y año: censo, municipios, empresas, finanzas municipales, agro, incendios y más; los datasets requieren llave personal gratuita
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://www.chileencifras.cl/api/datos/v1/`](https://www.chileencifras.cl/api/datos/v1/) — Lista de conjuntos de datos disponibles (sin llave); cada conjunto se consulta en /api/datos/v1/{recurso} con X-API-Key
+
+- **Observatorio Público - API de Indicadores** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+  - 🌐 [https://observatoriopublico.cl/datos/api](https://observatoriopublico.cl/datos/api)
+  - 📜 [OpenAPI Spec](https://observatoriopublico.cl/api/v1/openapi.json)
+  - 📝 API abierta con 270 indicadores de Chile para las 346 comunas, las 16 regiones y el país: gasto municipal, censo, presupuestos, compras públicas, salud, agua y movilidad, cada dato con fuente y licencia
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://observatoriopublico.cl/api/v1/index.json`](https://observatoriopublico.cl/api/v1/index.json) — Lista de recursos publicados y fecha de generación
+    - ✅ `200` `JSON` `GET` [`https://observatoriopublico.cl/api/v1/chile.json`](https://observatoriopublico.cl/api/v1/chile.json) — Todos los indicadores con dato para Chile y su serie completa
+
   [⬆ Volver al índice](#top)
 
 <a id="cat-finance"></a>
 
-### 💰 Finanzas e Impuestos (20 APIs)
+### 💰 Finanzas e Impuestos (22 APIs)
 
 **APIs del sistema financiero, tributario y mercado de capitales**
 
@@ -354,6 +369,20 @@
   - 📝 API gratuita de indicadores económicos chilenos (UF, dólar, UTM, IPC y previsionales) en JSON y CSV con los valores oficiales del día
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://indicadores.cl/api/v1/index.json`](https://indicadores.cl/api/v1/index.json) — Índice con la metadata de cada indicador y su serie de valores
+
+- **SC API - Schubiger APIs Públicas** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen) ![freemium](https://img.shields.io/badge/freemium-orange)
+  - 🌐 [https://api.schubiger.cl](https://api.schubiger.cl)
+  - 📝 APIs REST públicas chilenas de indicadores económicos, cálculos laborales y tributarios, finanzas, cripto y utilidades; acceso anónimo limitado o con API key opcional
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://api.schubiger.cl/uf`](https://api.schubiger.cl/uf) — Valor actual de la UF, dólar observado y serie histórica; filtros date, month, year, from y to
+    - ✅ `200` `JSON` `GET` [`https://api.schubiger.cl/indicadores?action=uf`](https://api.schubiger.cl/indicadores?action=uf) — Indicadores almacenados en base local (UF, UTM, IPC, Imacec, TPM, euro, IVP, tasas y registros históricos) con parámetros action, month, year, from, to y limit
+
+- **CalculaChile - API de Parámetros** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
+  - 🌐 [https://calculadorachile.cl/api-publica](https://calculadorachile.cl/api-publica)
+  - 📜 [OpenAPI Spec](https://calculadorachile.cl/api/v1/openapi.json)
+  - 📝 API pública JSON gratuita y sin API key con indicadores del Banco Central, parámetros laborales, tasas tributarias, comisiones de las AFP y feriados oficiales de Chile, bajo licencia CC BY 4.0
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://calculadorachile.cl/api/v1/parametros`](https://calculadorachile.cl/api/v1/parametros) — UF, UTM, dólar y euro observado, IPC, sueldo mínimo, topes imponibles, gratificación, IVA, retenciones de honorarios, comisiones AFP y próximo feriado
 
   [⬆ Volver al índice](#top)
 
@@ -578,7 +607,7 @@
 
 <a id="cat-business"></a>
 
-### 💼 Negocios y Comercio (27 APIs)
+### 💼 Negocios y Comercio (29 APIs)
 
 **APIs de comercio, licitaciones, pagos y registro de empresas**
 
@@ -759,6 +788,20 @@
   - **Endpoints:**
     - ✅ 🔑 `403` `auth_required` `GET` [`https://api.tenotifico.cl/v1`](https://api.tenotifico.cl/v1) — Base URL de la API. Requiere API key; la documentación está en tenotifico.cl/api-docs
 
+- **ComexChile - API de Comercio Exterior** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+  - 🌐 [https://comexchile.cl/api](https://comexchile.cl/api)
+  - 📝 API REST de comercio exterior chileno para cálculos de importación y exportación, landed cost, cotización de fletes, acuerdos comerciales y pruebas de origen, con fuentes y nivel de certeza
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://comexchile.cl/api/v1/countries`](https://comexchile.cl/api/v1/countries) — Listado de países con sus acuerdos comerciales y resumen de guía
+    - ✅ `200` `JSON` `GET` [`https://comexchile.cl/api/v1/sources`](https://comexchile.cl/api/v1/sources) — Fuentes de datos y tasas versionadas usadas por los cálculos
+
+- **Chapi - Verificación de Antecedentes** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
+  - 🌐 [https://chapi.cl/docs/api](https://chapi.cl/docs/api)
+  - 📜 [OpenAPI Spec](https://chapi.cl/openapi.yaml)
+  - 📝 API pública de verificación de antecedentes KYC/KYB en Chile a partir del RUT: causas judiciales, sanciones internacionales, PEP y score de riesgo
+  - **Endpoints:**
+    - ✅ 🔑 `403` `auth_required` `GET` [`https://app.chapi.cl/api/check/22222222-2`](https://app.chapi.cl/api/check/22222222-2) — Recupera el Check más reciente del RUT en el mes calendario; requiere token en Authorization o cookie de sesión
+
   [⬆ Volver al índice](#top)
 
 <a id="cat-utilities"></a>
@@ -819,7 +862,7 @@
 
 <a id="cat-community"></a>
 
-### 🤝 Comunidad y Otros (4 APIs)
+### 🤝 Comunidad y Otros (6 APIs)
 
 **APIs comunitarias, adopción animal, feriados y utilidades varias**
 
@@ -857,6 +900,20 @@
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://datos.cochid.cl/api/openapi.json`](https://datos.cochid.cl/api/openapi.json) — Especificación OpenAPI 3 con todas las rutas y parámetros de la API
     - ✅ `200` `JSON` `GET` [`https://datos.cochid.cl/api/coverage/`](https://datos.cochid.cl/api/coverage/) — Cobertura y estado de los conjuntos de datos cargados
+
+- **MarketData Chile - API Pública** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+  - 🌐 [https://api.restart.cl](https://api.restart.cl)
+  - 📝 API REST gratuita con indicadores económicos, cotizaciones, clima, sismos y datos abiertos de Chile, sin autenticación obligatoria (API key opcional para más límite)
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://api.restart.cl/v1/indicadores/uf`](https://api.restart.cl/v1/indicadores/uf) — Valor vigente de la UF en horario de Chile; la serie histórica incluye fechas futuras publicadas por el SII
+    - ✅ `200` `JSON` `GET` [`https://api.restart.cl/v1/sismos`](https://api.restart.cl/v1/sismos) — Últimos sismos en Chile con magnitud, profundidad y ubicación (fuente: CSN)
+
+- **Data Cultura - Atlas de Eventos Culturales** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+  - 🌐 [https://datacultura.org/atlas/api/](https://datacultura.org/atlas/api/)
+  - 📝 API abierta del Atlas de eventos culturales de Chile: series y ediciones con documentos fuente, consultas filtradas por región, comuna, año, organización o disciplina, bajo CC BY 4.0
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://datacultura.org/atlas/api/v1/eventos.json`](https://datacultura.org/atlas/api/v1/eventos.json) — Series con sus ediciones anidadas y los documentos fuente de cada campo
+    - ✅ `200` `JSON` `GET` [`https://datacultura.org/atlas/api/v2/ediciones?region=08&desde=2015&hasta=2025`](https://datacultura.org/atlas/api/v2/ediciones?region=08&desde=2015&hasta=2025) — Ediciones filtradas por región, comuna, año, serie, organización, estado o disciplina, paginadas de 50 en 50 (máximo 200)
 
   [⬆ Volver al índice](#top)
 
