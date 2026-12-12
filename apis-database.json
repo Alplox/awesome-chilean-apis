@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-10-01T02:22:37.363Z",
-  "total_endpoints": 183,
+  "last_updated": "2026-12-12T21:43:24.535Z",
+  "total_endpoints": 209,
   "apis": [
     {
       "id": "datos-gob",
@@ -20,7 +20,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:07:21.099Z"
+          "last_checked": "2026-12-12T21:38:34.657Z"
         },
         {
           "id": "datos-gob-busqueda",
@@ -33,7 +33,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:07:22.002Z"
+          "last_checked": "2026-12-12T21:38:35.840Z"
         },
         {
           "id": "datos-gob-datastore-search",
@@ -46,7 +46,7 @@
           "status": "active",
           "last_status_code": 409,
           "last_response_format": "Other",
-          "last_checked": "2026-10-01T02:07:23.999Z"
+          "last_checked": "2026-12-12T21:38:37.933Z"
         },
         {
           "id": "datos-gob-datastore-sql",
@@ -59,7 +59,7 @@
           "status": "active",
           "last_status_code": 400,
           "last_response_format": "Other",
-          "last_checked": "2026-10-01T02:07:26.327Z"
+          "last_checked": "2026-12-12T21:38:39.627Z"
         },
         {
           "id": "datos-gob-tags",
@@ -72,7 +72,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:07:28.060Z"
+          "last_checked": "2026-12-12T21:38:41.699Z"
         },
         {
           "id": "farmacias-turno-json",
@@ -83,7 +83,7 @@
           "format": "HTML",
           "description": "Farmacias del país con turnos nocturnos",
           "status": "active",
-          "last_checked": "2026-10-01T02:07:30.027Z",
+          "last_checked": "2026-12-12T21:38:43.666Z",
           "last_status_code": 200,
           "last_response_format": "HTML"
         }
@@ -108,7 +108,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "HTML",
-          "last_checked": "2026-10-01T02:07:30.157Z"
+          "last_checked": "2026-12-12T21:38:43.793Z"
         }
       ]
     },
@@ -131,7 +131,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "HTML",
-          "last_checked": "2026-10-01T02:07:33.079Z"
+          "last_checked": "2026-12-12T21:38:45.412Z"
         },
         {
           "id": "bcn-datos-recurso",
@@ -144,7 +144,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:07:33.126Z"
+          "last_checked": "2026-12-12T21:38:45.841Z"
         }
       ]
     },
@@ -166,7 +166,7 @@
           "status": "active",
           "last_status_code": 403,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:07:33.402Z"
+          "last_checked": "2026-12-12T21:38:46.717Z"
         },
         {
           "id": "chileatiende-servicios",
@@ -179,7 +179,7 @@
           "status": "active",
           "last_status_code": 403,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:07:35.345Z"
+          "last_checked": "2026-12-12T21:38:48.147Z"
         },
         {
           "id": "chileatiende-sucursales",
@@ -192,7 +192,7 @@
           "status": "active",
           "last_status_code": 403,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:07:37.346Z"
+          "last_checked": "2026-12-12T21:38:50.164Z"
         }
       ]
     },
@@ -212,7 +212,7 @@
           "format": "JSON",
           "description": "Licitaciones diarias, por código, diarias por estado, por día, por estado y día, por código de organismo público o proveedor",
           "status": "active",
-          "last_checked": "2026-10-01T02:07:38.712Z",
+          "last_checked": "2026-12-12T21:38:51.013Z",
           "last_status_code": 200,
           "last_response_format": "JSON"
         },
@@ -225,7 +225,7 @@
           "format": "JSON",
           "description": "Permite obtener, de forma estructurada y paginada, la información publicada en el mecanismo Compra Ágil de Mercado Público",
           "status": "active",
-          "last_checked": "2026-10-01T02:07:39.151Z",
+          "last_checked": "2026-12-12T21:38:51.517Z",
           "last_status_code": 403,
           "last_response_format": "auth_required"
         },
@@ -238,7 +238,7 @@
           "format": "JSON",
           "description": "Órdenes de compra diarias, de compra por código, de compra diarias por estado, de compra por día, de compra por estado y día, de compra por código de organismo público o proveedor",
           "status": "active",
-          "last_checked": "2026-10-01T02:07:40.172Z",
+          "last_checked": "2026-12-12T21:38:52.336Z",
           "last_status_code": 200,
           "last_response_format": "JSON"
         },
@@ -251,7 +251,7 @@
           "format": "JSON",
           "description": "Lista todos los organismos públicos de la plataforma Mercado Público",
           "status": "active",
-          "last_checked": "2026-10-01T02:07:41.731Z",
+          "last_checked": "2026-12-12T21:38:54.470Z",
           "last_status_code": 200,
           "last_response_format": "JSON"
         }
@@ -272,10 +272,11 @@
           "auth": "none",
           "format": "JSON",
           "description": "Feriados oficiales de Chile años 2026-2027",
-          "status": "active",
-          "last_checked": "2026-10-01T02:07:42.355Z",
-          "last_status_code": 200,
-          "last_response_format": "JSON"
+          "status": "broken",
+          "last_checked": "2026-12-12T21:38:55.524Z",
+          "last_status_code": 404,
+          "last_response_format": "empty",
+          "last_error": "HTTP 404"
         }
       ]
     },
@@ -295,7 +296,7 @@
           "format": "CSV",
           "description": "SDMX REST API",
           "status": "active",
-          "last_checked": "2026-10-01T02:07:42.801Z",
+          "last_checked": "2026-12-12T21:38:56.664Z",
           "last_status_code": 200,
           "last_response_format": "CSV"
         }
@@ -317,7 +318,7 @@
           "format": "JSON",
           "description": "Bases de datos estadísticos con documentación y ejemplos",
           "status": "active",
-          "last_checked": "2026-10-01T02:07:42.893Z",
+          "last_checked": "2026-12-12T21:38:56.833Z",
           "last_status_code": 200,
           "last_response_format": "JSON"
         }
@@ -341,7 +342,7 @@
           "status": "active",
           "last_status_code": 302,
           "last_response_format": "redirect",
-          "last_checked": "2026-10-01T02:07:43.036Z",
+          "last_checked": "2026-12-12T21:38:57.136Z",
           "last_error": "HTTP 302"
         }
       ]
@@ -362,7 +363,7 @@
           "format": "JSON",
           "description": "Indicadores diarios e históricos en formato JSON",
           "status": "active",
-          "last_checked": "2026-10-01T02:07:43.732Z",
+          "last_checked": "2026-12-12T21:38:57.882Z",
           "last_status_code": 200,
           "last_response_format": "JSON"
         }
@@ -384,7 +385,7 @@
           "format": "JSON",
           "description": "Indicadores económicos diarios e históricos",
           "status": "active",
-          "last_checked": "2026-10-01T02:07:43.787Z",
+          "last_checked": "2026-12-12T21:38:58.068Z",
           "last_status_code": 301,
           "last_response_format": "redirect",
           "last_error": "HTTP 301"
@@ -395,6 +396,7 @@
       "id": "dolarapi",
       "name": "DolarApi.com",
       "url": "https://cl.dolarapi.com",
+      "openapi": "https://cl.dolarapi.com/openapi.json",
       "category": "finance",
       "description": "API gratuita para obtener el precio del dólar y otras monedas en Chile",
       "endpoints": [
@@ -409,7 +411,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:07:44.029Z"
+          "last_checked": "2026-12-12T21:38:58.366Z"
         },
         {
           "id": "dolarapi-cotizaciones-usd",
@@ -422,7 +424,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:07:45.888Z"
+          "last_checked": "2026-12-12T21:39:00.128Z"
         },
         {
           "id": "dolarapi-cotizaciones-eur",
@@ -435,7 +437,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:07:47.905Z"
+          "last_checked": "2026-12-12T21:39:02.322Z"
         },
         {
           "id": "dolarapi-cotizaciones-brl",
@@ -448,7 +450,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:07:49.913Z"
+          "last_checked": "2026-12-12T21:39:04.310Z"
         },
         {
           "id": "dolarapi-cotizaciones-ars",
@@ -461,7 +463,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:07:51.918Z"
+          "last_checked": "2026-12-12T21:39:06.322Z"
         },
         {
           "id": "dolarapi-cotizaciones-uyu",
@@ -474,7 +476,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:07:53.933Z"
+          "last_checked": "2026-12-12T21:39:08.394Z"
         },
         {
           "id": "dolarapi-estado",
@@ -487,7 +489,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:07:55.931Z"
+          "last_checked": "2026-12-12T21:39:10.172Z"
         }
       ]
     },
@@ -507,7 +509,7 @@
           "format": "JSON",
           "description": "Endpoint público que devuelve la lista de todos los mercados disponibles en Buda, junto con la configuración de cada uno",
           "status": "active",
-          "last_checked": "2026-10-01T02:07:56.583Z",
+          "last_checked": "2026-12-12T21:39:10.957Z",
           "last_status_code": 200,
           "last_response_format": "JSON"
         },
@@ -520,7 +522,7 @@
           "format": "JSON",
           "description": "Entrega la varianción del precio en el último día y en la última semana, junto con el precio de la última transacción (last_price) para cada mercado",
           "status": "active",
-          "last_checked": "2026-10-01T02:07:58.153Z",
+          "last_checked": "2026-12-12T21:39:13.017Z",
           "last_status_code": 200,
           "last_response_format": "JSON"
         },
@@ -533,7 +535,7 @@
           "format": "XML",
           "description": "Las llamadas privadas consisten en endpoints que acceden a información privada del usuario que las invocan, les permiten crear o cancelar órdenes o les permiten abonar o retirar dinero hacia o desde el exchange",
           "status": "active",
-          "last_checked": "2026-10-01T02:08:00.024Z",
+          "last_checked": "2026-12-12T21:39:14.217Z",
           "last_status_code": 403,
           "last_response_format": "auth_required"
         }
@@ -555,7 +557,7 @@
           "format": "JSON",
           "description": "APIs financieras del Banco BCI",
           "status": "active",
-          "last_checked": "2026-10-01T02:08:00.099Z",
+          "last_checked": "2026-12-12T21:39:14.586Z",
           "last_status_code": 403,
           "last_response_format": "auth_required"
         }
@@ -577,7 +579,7 @@
           "format": "HTML",
           "description": "Valores diarios de las cuotas de las AFP",
           "status": "active",
-          "last_checked": "2026-10-01T02:08:01.148Z",
+          "last_checked": "2026-12-12T21:39:16.732Z",
           "last_status_code": 200,
           "last_response_format": "HTML"
         }
@@ -599,9 +601,9 @@
           "format": "JSON",
           "description": "Datos en tiempo real de estaciones de calidad del aire",
           "status": "active",
-          "last_status_code": 200,
-          "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:08:02.445Z"
+          "last_status_code": 403,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-12T21:39:16.854Z"
         }
       ]
     },
@@ -623,7 +625,7 @@
           "status": "active",
           "last_status_code": 301,
           "last_response_format": "redirect",
-          "last_checked": "2026-10-01T02:08:02.518Z",
+          "last_checked": "2026-12-12T21:39:17.334Z",
           "last_error": "HTTP 301"
         }
       ]
@@ -646,7 +648,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:08:03.550Z"
+          "last_checked": "2026-12-12T21:39:18.674Z"
         }
       ]
     },
@@ -669,7 +671,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:08:03.611Z"
+          "last_checked": "2026-12-12T21:39:18.837Z"
         },
         {
           "id": "sma-ide-query",
@@ -682,7 +684,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:08:05.614Z"
+          "last_checked": "2026-12-12T21:39:20.777Z"
         }
       ]
     },
@@ -702,7 +704,7 @@
           "format": "JSON",
           "description": "Datos meteorológicos en tiempo real e históricos",
           "status": "active",
-          "last_checked": "2026-10-01T02:08:05.752Z",
+          "last_checked": "2026-12-12T21:39:21.057Z",
           "last_status_code": 200,
           "last_response_format": "JSON"
         }
@@ -726,7 +728,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "HTML",
-          "last_checked": "2026-10-01T02:08:05.805Z"
+          "last_checked": "2026-12-12T21:39:21.136Z"
         },
         {
           "id": "csn-dataselect",
@@ -739,7 +741,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "HTML",
-          "last_checked": "2026-10-01T02:08:07.779Z"
+          "last_checked": "2026-12-12T21:39:23.086Z"
         },
         {
           "id": "csn-availability",
@@ -752,7 +754,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "HTML",
-          "last_checked": "2026-10-01T02:08:09.796Z"
+          "last_checked": "2026-12-12T21:39:25.101Z"
         }
       ]
     },
@@ -774,7 +776,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:08:10.665Z"
+          "last_checked": "2026-12-12T21:39:26.083Z"
         },
         {
           "id": "xorcl-sismo-historic",
@@ -787,7 +789,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:08:12.450Z"
+          "last_checked": "2026-12-12T21:39:27.964Z"
         }
       ]
     },
@@ -809,7 +811,7 @@
           "format": "JSON",
           "description": "Convierte transferencias bancarias en pagos digitales",
           "status": "active",
-          "last_checked": "2026-10-01T02:08:13.023Z",
+          "last_checked": "2026-12-12T21:39:28.207Z",
           "last_status_code": 403,
           "last_response_format": "auth_required"
         },
@@ -822,7 +824,7 @@
           "format": "JSON",
           "description": "Automatiza cobros recurrentes",
           "status": "active",
-          "last_checked": "2026-10-01T02:08:14.861Z",
+          "last_checked": "2026-12-12T21:39:30.142Z",
           "last_status_code": 405,
           "last_response_format": "Other"
         },
@@ -835,7 +837,7 @@
           "format": "JSON",
           "description": "Open Finance Khipu: datos bancarios de empresas en Chile. Requiere credenciales de partner; el gateway solo enruta rutas exactas",
           "status": "active",
-          "last_checked": "2026-10-01T02:08:34.942Z",
+          "last_checked": "2026-12-12T21:39:30.228Z",
           "last_status_code": 404,
           "last_response_format": "auth_required",
           "last_error": "HTTP 404 (auth required)"
@@ -860,7 +862,7 @@
           "format": "JSON",
           "description": "Pagos con tarjetas de crédito y débito",
           "status": "active",
-          "last_checked": "2026-10-01T02:08:35.565Z",
+          "last_checked": "2026-12-12T21:39:30.941Z",
           "last_status_code": 301,
           "last_response_format": "redirect",
           "last_error": "HTTP 301"
@@ -885,7 +887,7 @@
           "format": "JSON",
           "description": "Pagos globales con múltiples medios de pago",
           "status": "active",
-          "last_checked": "2026-10-01T02:08:35.767Z",
+          "last_checked": "2026-12-12T21:39:31.417Z",
           "last_status_code": 403,
           "last_response_format": "auth_required"
         }
@@ -909,7 +911,7 @@
           "format": "JSON",
           "description": "Planes de suscripcion via POST con header Reveniu-Secret-Key. Verificado: sin key responde 401",
           "status": "active",
-          "last_checked": "2026-10-01T02:08:36.288Z",
+          "last_checked": "2026-12-12T21:39:32.066Z",
           "last_status_code": 301,
           "last_response_format": "redirect",
           "last_error": "HTTP 301"
@@ -933,7 +935,7 @@
           "format": "JSON",
           "description": "Intentos de pago via API v1. Requiere header Authorization Bearer con secret key; sin key responde 401",
           "status": "active",
-          "last_checked": "2026-10-01T02:08:36.690Z",
+          "last_checked": "2026-12-12T21:39:32.361Z",
           "last_status_code": 401,
           "last_response_format": "auth_required"
         }
@@ -958,7 +960,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:08:36.812Z"
+          "last_checked": "2026-12-12T21:39:32.700Z"
         }
       ]
     },
@@ -978,7 +980,7 @@
           "format": "JSON",
           "description": "Animales en adopción, perdidos y encontrados por región",
           "status": "active",
-          "last_checked": "2026-10-01T02:08:38.110Z",
+          "last_checked": "2026-12-12T21:39:33.540Z",
           "last_status_code": 200,
           "last_response_format": "JSON"
         }
@@ -1001,7 +1003,7 @@
           "format": "JSON",
           "description": "Múltiples APIs de uso libre",
           "status": "active",
-          "last_checked": "2026-10-01T02:08:38.336Z",
+          "last_checked": "2026-12-12T21:39:33.809Z",
           "last_status_code": 301,
           "last_response_format": "redirect",
           "last_error": "HTTP 301"
@@ -1017,7 +1019,7 @@
           "status": "active",
           "last_status_code": 403,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:08:40.197Z"
+          "last_checked": "2026-12-12T21:39:35.591Z"
         },
         {
           "id": "boostr-holidays",
@@ -1028,9 +1030,9 @@
           "format": "JSON",
           "description": "Todos los días feriados del año actual en Chile",
           "status": "active",
-          "last_status_code": 200,
-          "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:08:42.206Z"
+          "last_status_code": 403,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-12T21:39:37.611Z"
         },
         {
           "id": "boostr-sismos",
@@ -1043,7 +1045,7 @@
           "status": "active",
           "last_status_code": 403,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:08:44.213Z"
+          "last_checked": "2026-12-12T21:39:39.606Z"
         },
         {
           "id": "boostr-rut",
@@ -1056,7 +1058,7 @@
           "status": "active",
           "last_status_code": 403,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:08:46.222Z"
+          "last_checked": "2026-12-12T21:39:41.623Z"
         }
       ]
     },
@@ -1076,9 +1078,10 @@
           "format": "JSON",
           "description": "Retorna listado de todas las comunas con datos básicos. Filtros: region, search",
           "status": "active",
-          "last_status_code": 200,
-          "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:08:46.454Z"
+          "last_status_code": 301,
+          "last_response_format": "redirect",
+          "last_checked": "2026-12-12T21:39:41.738Z",
+          "last_error": "HTTP 301"
         },
         {
           "id": "chileabierto-comuna",
@@ -1089,9 +1092,10 @@
           "format": "JSON",
           "description": "Retorna datos de una comuna específica con todos sus indicadores. Parámetro: code",
           "status": "active",
-          "last_status_code": 200,
-          "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:08:48.303Z"
+          "last_status_code": 301,
+          "last_response_format": "redirect",
+          "last_checked": "2026-12-12T21:39:43.717Z",
+          "last_error": "HTTP 301"
         },
         {
           "id": "chileabierto-indicators",
@@ -1102,9 +1106,10 @@
           "format": "JSON",
           "description": "Retorna listado de todos los indicadores disponibles con metadatos. Filtro: category",
           "status": "active",
-          "last_status_code": 200,
-          "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:08:50.313Z"
+          "last_status_code": 301,
+          "last_response_format": "redirect",
+          "last_checked": "2026-12-12T21:39:45.682Z",
+          "last_error": "HTTP 301"
         },
         {
           "id": "chileabierto-indicator",
@@ -1115,9 +1120,10 @@
           "format": "JSON",
           "description": "Retorna metadatos de un indicador con valores de todas las comunas. Parámetro: code",
           "status": "active",
-          "last_status_code": 200,
-          "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:08:52.332Z"
+          "last_status_code": 301,
+          "last_response_format": "redirect",
+          "last_checked": "2026-12-12T21:39:47.663Z",
+          "last_error": "HTTP 301"
         },
         {
           "id": "chileabierto-compare",
@@ -1128,9 +1134,10 @@
           "format": "JSON",
           "description": "Compara 2+ comunas en múltiples indicadores. Parámetros: comunas, indicators",
           "status": "active",
-          "last_status_code": 200,
-          "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:08:54.328Z"
+          "last_status_code": 301,
+          "last_response_format": "redirect",
+          "last_checked": "2026-12-12T21:39:49.676Z",
+          "last_error": "HTTP 301"
         }
       ]
     },
@@ -1138,6 +1145,7 @@
       "id": "reqlut",
       "name": "Reqlut",
       "url": "https://reqlut.com/api/v3/doc",
+      "openapi": "https://reqlut.com/api/v3/doc.json",
       "category": "business",
       "pricing": "paid",
       "description": "API REST para integración con el ecosistema de empleabilidad universitaria Reqlut. Requiere API key para uso institucional",
@@ -1147,6 +1155,7 @@
       "id": "datos-resiliencia",
       "name": "Datos para Resiliencia ante Desastres - Itrend",
       "url": "https://guides.dataverse.org/en/latest/api/index.html",
+      "openapi": "https://datospararesiliencia.cl/openapi?format=json",
       "category": "environment",
       "description": "Repositorio de datos abiertos sobre desastres naturales en Chile: sismos, tsunamis, incendios, volcanes, meteorología y vulnerabilidad (Harvard Dataverse). Endpoints públicos y autenticados con API key",
       "endpoints": [
@@ -1161,7 +1170,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:08:55.401Z"
+          "last_checked": "2026-12-12T21:39:50.990Z"
         },
         {
           "id": "datos-resiliencia-native",
@@ -1174,7 +1183,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:08:56.477Z"
+          "last_checked": "2026-12-12T21:39:51.927Z"
         }
       ]
     },
@@ -1197,7 +1206,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:08:56.663Z"
+          "last_checked": "2026-12-12T21:39:52.654Z"
         },
         {
           "id": "super-salud-registro",
@@ -1210,7 +1219,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:08:58.501Z"
+          "last_checked": "2026-12-12T21:39:54.103Z"
         }
       ]
     },
@@ -1218,6 +1227,7 @@
       "id": "dataestado",
       "name": "DataEstado - API de Autoridades del Estado",
       "url": "https://dataestado.cl/docs",
+      "openapi": "https://api.dataestado.cl/swagger/json",
       "category": "government",
       "pricing": "free",
       "description": "API pública con datos históricos y actuales de autoridades del Estado chileno: ministros, subsecretarios, gobiernos, ministerios desde 1990. Sin autenticación",
@@ -1233,7 +1243,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:08:59.259Z"
+          "last_checked": "2026-12-12T21:39:55.094Z"
         },
         {
           "id": "dataestado-autoridades",
@@ -1246,7 +1256,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:09:01.198Z"
+          "last_checked": "2026-12-12T21:39:56.852Z"
         },
         {
           "id": "dataestado-gobiernos",
@@ -1259,7 +1269,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:09:02.777Z"
+          "last_checked": "2026-12-12T21:39:58.393Z"
         },
         {
           "id": "dataestado-ministerios",
@@ -1272,7 +1282,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:09:05.044Z"
+          "last_checked": "2026-12-12T21:40:00.650Z"
         },
         {
           "id": "dataestado-personas",
@@ -1285,7 +1295,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:09:06.792Z"
+          "last_checked": "2026-12-12T21:40:02.638Z"
         },
         {
           "id": "dataestado-estadisticas",
@@ -1298,7 +1308,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:09:08.795Z"
+          "last_checked": "2026-12-12T21:40:04.423Z"
         },
         {
           "id": "dataestado-search",
@@ -1311,7 +1321,7 @@
           "status": "active",
           "last_status_code": 400,
           "last_response_format": "Other",
-          "last_checked": "2026-10-01T02:09:10.798Z"
+          "last_checked": "2026-12-12T21:40:06.465Z"
         }
       ]
     },
@@ -1319,6 +1329,7 @@
       "id": "magnet-data",
       "name": "Magnet Data - API de Datos Públicos Chilenos",
       "url": "https://data.magnet.cl/",
+      "openapi": "https://data.magnet.cl/api/schema/",
       "category": "finance",
       "pricing": "free",
       "description": "API gratuita con datos públicos de Chile: monedas (UF, USD, EUR, CLF a CLP), feriados, días hábiles, Isapres y AFP. Sin autenticación",
@@ -1334,7 +1345,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:09:11.281Z"
+          "last_checked": "2026-12-12T21:40:07.007Z"
         },
         {
           "id": "magnet-data-holidays",
@@ -1347,7 +1358,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:09:13.000Z"
+          "last_checked": "2026-12-12T21:40:08.675Z"
         },
         {
           "id": "magnet-data-health",
@@ -1360,7 +1371,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:09:15.015Z"
+          "last_checked": "2026-12-12T21:40:10.688Z"
         },
         {
           "id": "magnet-data-pension",
@@ -1373,7 +1384,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:09:17.036Z"
+          "last_checked": "2026-12-12T21:40:12.765Z"
         }
       ]
     },
@@ -1396,7 +1407,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:09:17.140Z"
+          "last_checked": "2026-12-12T21:40:12.951Z"
         },
         {
           "id": "observatorio-metadata",
@@ -1409,7 +1420,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:09:19.093Z"
+          "last_checked": "2026-12-12T21:40:14.859Z"
         },
         {
           "id": "observatorio-data",
@@ -1422,7 +1433,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:09:21.117Z"
+          "last_checked": "2026-12-12T21:40:16.886Z"
         }
       ]
     },
@@ -1430,6 +1441,7 @@
       "id": "baseapi",
       "name": "BaseAPI - Infraestructura Tributaria",
       "url": "https://baseapi.cl",
+      "openapi": "https://api.baseapi.cl/openapi-client.json",
       "category": "government",
       "pricing": "paid",
       "pricing_url": "https://baseapi.cl#precios",
@@ -1446,7 +1458,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:21.922Z",
+          "last_checked": "2026-12-12T21:40:17.559Z",
           "last_error": "HTTP 404 (auth required)"
         },
         {
@@ -1460,7 +1472,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:23.268Z",
+          "last_checked": "2026-12-12T21:40:19.036Z",
           "last_error": "HTTP 404 (auth required)"
         },
         {
@@ -1474,7 +1486,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:25.280Z",
+          "last_checked": "2026-12-12T21:40:21.043Z",
           "last_error": "HTTP 404 (auth required)"
         },
         {
@@ -1488,7 +1500,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:27.286Z",
+          "last_checked": "2026-12-12T21:40:23.043Z",
           "last_error": "HTTP 404 (auth required)"
         },
         {
@@ -1502,7 +1514,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:29.286Z",
+          "last_checked": "2026-12-12T21:40:25.055Z",
           "last_error": "HTTP 404 (auth required)"
         },
         {
@@ -1516,7 +1528,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:31.287Z",
+          "last_checked": "2026-12-12T21:40:27.064Z",
           "last_error": "HTTP 404 (auth required)"
         },
         {
@@ -1530,7 +1542,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:33.297Z",
+          "last_checked": "2026-12-12T21:40:29.067Z",
           "last_error": "HTTP 404 (auth required)"
         },
         {
@@ -1544,7 +1556,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:35.304Z",
+          "last_checked": "2026-12-12T21:40:31.076Z",
           "last_error": "HTTP 404 (auth required)"
         },
         {
@@ -1558,7 +1570,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:37.302Z",
+          "last_checked": "2026-12-12T21:40:33.082Z",
           "last_error": "HTTP 404 (auth required)"
         },
         {
@@ -1572,7 +1584,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:39.306Z",
+          "last_checked": "2026-12-12T21:40:35.095Z",
           "last_error": "HTTP 404 (auth required)"
         },
         {
@@ -1586,7 +1598,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:41.308Z",
+          "last_checked": "2026-12-12T21:40:37.099Z",
           "last_error": "HTTP 404 (auth required)"
         }
       ]
@@ -1607,11 +1619,11 @@
           "auth": "api-key",
           "format": "JSON",
           "description": "Datos de estaciones de servicio y precios de combustibles vehiculares. Requiere registro gratuito en api.tramites.cne.cl/register",
-          "status": "active",
-          "last_status_code": 404,
-          "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:41.711Z",
-          "last_error": "HTTP 404 (auth required)"
+          "status": "offline",
+          "last_status_code": 0,
+          "last_response_format": "error",
+          "last_checked": "2026-12-12T21:40:38.624Z",
+          "last_error": "getaddrinfo ENOTFOUND api.tramites.cne.cl"
         }
       ]
     },
@@ -1635,7 +1647,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:42.144Z"
+          "last_checked": "2026-12-12T21:40:39.428Z"
         },
         {
           "id": "floid-get-credit-cards",
@@ -1648,7 +1660,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:43.889Z"
+          "last_checked": "2026-12-12T21:40:40.827Z"
         },
         {
           "id": "floid-consent-create",
@@ -1661,7 +1673,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:45.897Z"
+          "last_checked": "2026-12-12T21:40:42.834Z"
         },
         {
           "id": "floid-list-consents",
@@ -1674,7 +1686,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:47.900Z"
+          "last_checked": "2026-12-12T21:40:44.846Z"
         },
         {
           "id": "floid-revoke-consent",
@@ -1687,7 +1699,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:49.905Z"
+          "last_checked": "2026-12-12T21:40:46.857Z"
         },
         {
           "id": "floid-get-loans",
@@ -1700,7 +1712,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:51.900Z"
+          "last_checked": "2026-12-12T21:40:48.860Z"
         }
       ]
     },
@@ -1724,7 +1736,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:52.185Z"
+          "last_checked": "2026-12-12T21:40:49.014Z"
         },
         {
           "id": "feriados-io-holidays",
@@ -1737,7 +1749,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:53.996Z"
+          "last_checked": "2026-12-12T21:40:50.917Z"
         },
         {
           "id": "feriados-io-is-business-day",
@@ -1750,7 +1762,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:56.014Z"
+          "last_checked": "2026-12-12T21:40:52.917Z"
         },
         {
           "id": "feriados-io-next-holiday",
@@ -1763,7 +1775,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:09:58.021Z"
+          "last_checked": "2026-12-12T21:40:54.925Z"
         },
         {
           "id": "feriados-io-calendar",
@@ -1776,7 +1788,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:00.022Z"
+          "last_checked": "2026-12-12T21:40:56.929Z"
         },
         {
           "id": "feriados-io-business-days-add",
@@ -1789,7 +1801,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:02.020Z"
+          "last_checked": "2026-12-12T21:40:58.943Z"
         }
       ]
     },
@@ -1813,7 +1825,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:02.717Z"
+          "last_checked": "2026-12-12T21:40:59.520Z"
         },
         {
           "id": "getapi-appraisal",
@@ -1826,7 +1838,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:04.208Z"
+          "last_checked": "2026-12-12T21:41:01.099Z"
         },
         {
           "id": "getapi-vin",
@@ -1839,7 +1851,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:06.211Z"
+          "last_checked": "2026-12-12T21:41:03.118Z"
         },
         {
           "id": "getapi-recall",
@@ -1852,7 +1864,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:08.209Z"
+          "last_checked": "2026-12-12T21:41:05.218Z"
         },
         {
           "id": "getapi-stolen",
@@ -1865,7 +1877,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:10.220Z"
+          "last_checked": "2026-12-12T21:41:07.136Z"
         },
         {
           "id": "getapi-stolen-latest",
@@ -1878,7 +1890,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:12.231Z"
+          "last_checked": "2026-12-12T21:41:09.146Z"
         },
         {
           "id": "getapi-route-cost",
@@ -1891,7 +1903,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:14.238Z"
+          "last_checked": "2026-12-12T21:41:11.163Z"
         },
         {
           "id": "getapi-highways",
@@ -1904,7 +1916,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:16.240Z"
+          "last_checked": "2026-12-12T21:41:13.160Z"
         },
         {
           "id": "getapi-categories",
@@ -1917,7 +1929,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:18.250Z"
+          "last_checked": "2026-12-12T21:41:15.170Z"
         },
         {
           "id": "getapi-locations",
@@ -1930,7 +1942,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:20.254Z"
+          "last_checked": "2026-12-12T21:41:17.154Z"
         },
         {
           "id": "getapi-calculate-by-path",
@@ -1943,7 +1955,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:22.257Z",
+          "last_checked": "2026-12-12T21:41:19.167Z",
           "last_error": "HTTP 404 (auth required)"
         },
         {
@@ -1957,7 +1969,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:24.266Z",
+          "last_checked": "2026-12-12T21:41:21.181Z",
           "last_error": "HTTP 404 (auth required)"
         }
       ]
@@ -1981,7 +1993,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:10:24.812Z"
+          "last_checked": "2026-12-12T21:41:21.659Z"
         },
         {
           "id": "sismos-en-chile-estadisticas",
@@ -1994,7 +2006,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:10:26.648Z"
+          "last_checked": "2026-12-12T21:41:23.542Z"
         }
       ]
     },
@@ -2017,7 +2029,7 @@
           "status": "active",
           "last_status_code": 301,
           "last_response_format": "redirect",
-          "last_checked": "2026-10-01T02:10:34.685Z",
+          "last_checked": "2026-12-12T21:41:31.616Z",
           "last_error": "HTTP 301"
         }
       ]
@@ -2041,7 +2053,7 @@
           "status": "active",
           "last_status_code": 400,
           "last_response_format": "Other",
-          "last_checked": "2026-10-01T02:10:35.145Z"
+          "last_checked": "2026-12-12T21:41:31.913Z"
         }
       ]
     },
@@ -2065,7 +2077,7 @@
           "status": "active",
           "last_status_code": 403,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:35.531Z"
+          "last_checked": "2026-12-12T21:41:32.233Z"
         }
       ]
     },
@@ -2088,7 +2100,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:35.919Z",
+          "last_checked": "2026-12-12T21:41:32.530Z",
           "last_error": "HTTP 404 (auth required)"
         }
       ]
@@ -2112,7 +2124,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:10:38.404Z"
+          "last_checked": "2026-12-12T21:41:34.627Z"
         }
       ]
     },
@@ -2133,9 +2145,9 @@
           "format": "JSON",
           "description": "API del marketplace para Chile (MLC). Endpoints de items, categorías, pedidos, etc",
           "status": "active",
-          "last_status_code": 403,
-          "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:10:38.601Z"
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:41:35.240Z"
         }
       ]
     },
@@ -2158,7 +2170,7 @@
           "status": "active",
           "last_status_code": 302,
           "last_response_format": "redirect",
-          "last_checked": "2026-10-01T02:10:38.812Z",
+          "last_checked": "2026-12-12T21:41:35.392Z",
           "last_error": "HTTP 302"
         }
       ]
@@ -2182,7 +2194,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "HTML",
-          "last_checked": "2026-10-01T02:10:59.067Z"
+          "last_checked": "2026-12-12T21:41:36.011Z"
         }
       ]
     },
@@ -2205,7 +2217,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:11:19.688Z"
+          "last_checked": "2026-12-12T21:41:36.675Z"
         }
       ]
     },
@@ -2228,7 +2240,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:11:19.946Z",
+          "last_checked": "2026-12-12T21:41:37.381Z",
           "last_error": "HTTP 404 (auth required)"
         }
       ]
@@ -2252,7 +2264,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:11:20.526Z",
+          "last_checked": "2026-12-12T21:41:38.119Z",
           "last_error": "HTTP 404 (auth required)"
         }
       ]
@@ -2276,7 +2288,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:11:21.035Z",
+          "last_checked": "2026-12-12T21:41:38.389Z",
           "last_error": "HTTP 404 (auth required)"
         }
       ]
@@ -2300,7 +2312,7 @@
           "status": "active",
           "last_status_code": 403,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:11:21.129Z"
+          "last_checked": "2026-12-12T21:41:38.683Z"
         }
       ]
     },
@@ -2323,7 +2335,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:11:21.658Z",
+          "last_checked": "2026-12-12T21:41:39.284Z",
           "last_error": "HTTP 404 (auth required)"
         }
       ]
@@ -2347,7 +2359,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "HTML",
-          "last_checked": "2026-10-01T02:11:24.303Z"
+          "last_checked": "2026-12-12T21:41:40.035Z"
         }
       ]
     },
@@ -2370,7 +2382,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "HTML",
-          "last_checked": "2026-10-01T02:11:25.334Z"
+          "last_checked": "2026-12-12T21:41:40.545Z"
         }
       ]
     },
@@ -2393,7 +2405,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "HTML",
-          "last_checked": "2026-10-01T02:11:25.667Z"
+          "last_checked": "2026-12-12T21:41:40.871Z"
         }
       ]
     },
@@ -2416,7 +2428,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "HTML",
-          "last_checked": "2026-10-01T02:11:26.100Z"
+          "last_checked": "2026-12-12T21:41:41.599Z"
         }
       ]
     },
@@ -2439,7 +2451,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:11:26.499Z"
+          "last_checked": "2026-12-12T21:41:42.080Z"
         }
       ]
     },
@@ -2447,6 +2459,7 @@
       "id": "impish-api",
       "name": "Impish API - Vigencia Documento Identidad",
       "url": "https://impishapi.com/vigencia-documento-identidad/",
+      "openapi": "https://impishapi.com/assets/downloads/regcivil.yml",
       "category": "business",
       "pricing": "freemium",
       "description": "API SaaS para consultar vigencia de cédula de identidad o pasaporte chileno. Conexión directa con Registro Civil. CLP$5 por consulta, 10 gratis/hora",
@@ -2460,9 +2473,10 @@
           "format": "JSON",
           "description": "Vigencia de cedula/pasaporte via POST (run + tipo y numero de documento). Key por correo; tier gratuito limita 10 req/hora por IP. Verificado manualmente: POST sin key devuelve 400 INVALID_PARAM",
           "status": "active",
-          "last_status_code": 405,
-          "last_response_format": "Other",
-          "last_checked": "2026-10-01T02:22:37.361Z"
+          "last_status_code": 404,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-12T21:41:42.684Z",
+          "last_error": "HTTP 404 (auth required)"
         }
       ]
     },
@@ -2485,7 +2499,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:11:28.894Z",
+          "last_checked": "2026-12-12T21:41:43.891Z",
           "last_error": "HTTP 404 (auth required)"
         }
       ]
@@ -2509,7 +2523,7 @@
           "status": "broken",
           "last_status_code": 0,
           "last_response_format": "error",
-          "last_checked": "2026-10-01T02:22:06.550Z",
+          "last_checked": "2026-12-12T21:42:09.644Z",
           "last_error": "socket hang up"
         }
       ]
@@ -2533,7 +2547,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:11:31.168Z"
+          "last_checked": "2026-12-12T21:42:10.980Z"
         }
       ]
     },
@@ -2556,7 +2570,7 @@
           "status": "active",
           "last_status_code": 405,
           "last_response_format": "Other",
-          "last_checked": "2026-10-01T02:11:31.598Z"
+          "last_checked": "2026-12-12T21:42:11.542Z"
         }
       ]
     },
@@ -2579,7 +2593,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "HTML",
-          "last_checked": "2026-10-01T02:11:31.902Z"
+          "last_checked": "2026-12-12T21:42:12.377Z"
         }
       ]
     },
@@ -2587,6 +2601,7 @@
       "id": "clay",
       "name": "Clay - API Bancos, SII, Contabilidad e IA",
       "url": "https://www.clay.cl/apis-bancarias-y-sii",
+      "openapi": "https://api.clay.cl/openapi.json",
       "category": "finance",
       "pricing": "paid",
       "description": "API REST: movimientos bancarios (14 bancos), DTEs del SII, asientos contables. Compatible con LLMs y agentes IA. Actualización cada 2 horas",
@@ -2602,7 +2617,7 @@
           "status": "active",
           "last_status_code": 307,
           "last_response_format": "redirect",
-          "last_checked": "2026-10-01T02:11:32.484Z",
+          "last_checked": "2026-12-12T21:42:13.080Z",
           "last_error": "HTTP 307"
         }
       ]
@@ -2626,7 +2641,7 @@
           "status": "active",
           "last_status_code": 301,
           "last_response_format": "redirect",
-          "last_checked": "2026-10-01T02:11:32.915Z",
+          "last_checked": "2026-12-12T21:42:13.684Z",
           "last_error": "HTTP 301"
         },
         {
@@ -2640,7 +2655,7 @@
           "status": "active",
           "last_status_code": 301,
           "last_response_format": "redirect",
-          "last_checked": "2026-10-01T02:11:34.636Z",
+          "last_checked": "2026-12-12T21:42:15.226Z",
           "last_error": "HTTP 301"
         },
         {
@@ -2654,7 +2669,7 @@
           "status": "active",
           "last_status_code": 301,
           "last_response_format": "redirect",
-          "last_checked": "2026-10-01T02:11:36.635Z",
+          "last_checked": "2026-12-12T21:42:17.237Z",
           "last_error": "HTTP 301"
         }
       ]
@@ -2663,6 +2678,7 @@
       "id": "gears",
       "name": "Gears - API SII y Bancos",
       "url": "https://www.gears.cl/",
+      "openapi": "https://api.gears.cl/openapi.json",
       "category": "finance",
       "pricing": "paid",
       "description": "API para conectar al SII y bancos de Chile: Libro IVA, boletas honorarios, F22/F29 y movimientos bancarios",
@@ -2678,7 +2694,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:11:36.734Z",
+          "last_checked": "2026-12-12T21:42:17.323Z",
           "last_error": "HTTP 404 (auth required)"
         }
       ]
@@ -2702,7 +2718,7 @@
           "status": "active",
           "last_status_code": 403,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:11:36.847Z"
+          "last_checked": "2026-12-12T21:42:17.651Z"
         }
       ]
     },
@@ -2725,7 +2741,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:11:37.272Z"
+          "last_checked": "2026-12-12T21:42:18.469Z"
         }
       ]
     },
@@ -2748,7 +2764,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:11:37.615Z"
+          "last_checked": "2026-12-12T21:42:18.759Z"
         },
         {
           "id": "gael-monedas-codigo",
@@ -2761,7 +2777,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:11:39.450Z"
+          "last_checked": "2026-12-12T21:42:20.562Z"
         },
         {
           "id": "gael-clima",
@@ -2774,7 +2790,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:11:42.231Z"
+          "last_checked": "2026-12-12T21:42:22.581Z"
         },
         {
           "id": "gael-sismos",
@@ -2787,7 +2803,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:11:43.464Z"
+          "last_checked": "2026-12-12T21:42:24.562Z"
         },
         {
           "id": "gael-previred",
@@ -2800,7 +2816,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:11:45.473Z"
+          "last_checked": "2026-12-12T21:42:26.597Z"
         },
         {
           "id": "gael-impuesto-unico",
@@ -2813,7 +2829,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:11:47.484Z"
+          "last_checked": "2026-12-12T21:42:28.584Z"
         }
       ]
     },
@@ -2836,7 +2852,7 @@
           "status": "active",
           "last_status_code": 301,
           "last_response_format": "redirect",
-          "last_checked": "2026-10-01T02:11:47.865Z",
+          "last_checked": "2026-12-12T21:42:28.690Z",
           "last_error": "HTTP 301"
         }
       ]
@@ -2860,7 +2876,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:11:48.303Z",
+          "last_checked": "2026-12-12T21:42:28.950Z",
           "last_error": "HTTP 404 (auth required)"
         }
       ]
@@ -2884,7 +2900,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:11:48.989Z"
+          "last_checked": "2026-12-12T21:42:29.912Z"
         },
         {
           "id": "chilexpress-cotizador",
@@ -2897,7 +2913,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:11:50.450Z",
+          "last_checked": "2026-12-12T21:42:31.090Z",
           "last_error": "HTTP 404 (auth required)"
         },
         {
@@ -2911,7 +2927,7 @@
           "status": "active",
           "last_status_code": 400,
           "last_response_format": "Other",
-          "last_checked": "2026-10-01T02:11:52.458Z"
+          "last_checked": "2026-12-12T21:42:33.097Z"
         }
       ]
     },
@@ -2919,6 +2935,7 @@
       "id": "tupana",
       "name": "Tupana - API Facturación Electrónica SII",
       "url": "https://www.tupana.ai/api-factura",
+      "openapi": "https://docs.tupana.ai/api-reference/openapi-v2.json",
       "category": "business",
       "pricing": "paid",
       "description": "API REST que replica el facturador MiPyme del SII: emisión de facturas, boletas, notas de crédito y más. Multicredencial, webhooks, 100% programable",
@@ -2934,7 +2951,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:11:53.071Z",
+          "last_checked": "2026-12-12T21:42:33.747Z",
           "last_error": "HTTP 404 (auth required)"
         }
       ]
@@ -2958,7 +2975,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:12:13.663Z"
+          "last_checked": "2026-12-12T21:42:34.298Z"
         },
         {
           "id": "openfactura-dev",
@@ -2971,7 +2988,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:12:14.270Z"
+          "last_checked": "2026-12-12T21:42:34.880Z"
         }
       ]
     },
@@ -2994,7 +3011,7 @@
           "status": "active",
           "last_status_code": 403,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:12:34.530Z"
+          "last_checked": "2026-12-12T21:42:34.998Z"
         }
       ]
     },
@@ -3015,9 +3032,9 @@
           "format": "HTML",
           "description": "Descarga de datos abiertos legislativos: senadores, proyectos, votaciones y sesiones",
           "status": "active",
-          "last_status_code": 200,
-          "last_response_format": "HTML",
-          "last_checked": "2026-10-01T02:12:35.257Z"
+          "last_status_code": 403,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-12T21:42:35.265Z"
         }
       ]
     },
@@ -3040,7 +3057,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:12:35.748Z"
+          "last_checked": "2026-12-12T21:42:35.775Z"
         },
         {
           "id": "pulsando-rcv",
@@ -3053,7 +3070,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:12:37.458Z"
+          "last_checked": "2026-12-12T21:42:37.545Z"
         },
         {
           "id": "pulsando-contribuyentes",
@@ -3066,7 +3083,7 @@
           "status": "active",
           "last_status_code": 404,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:12:39.463Z",
+          "last_checked": "2026-12-12T21:42:39.564Z",
           "last_error": "HTTP 404 (auth required)"
         }
       ]
@@ -3090,7 +3107,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:12:40.625Z"
+          "last_checked": "2026-12-12T21:42:40.689Z"
         },
         {
           "id": "observa-download",
@@ -3103,7 +3120,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "HTML",
-          "last_checked": "2026-10-01T02:12:41.740Z"
+          "last_checked": "2026-12-12T21:42:41.893Z"
         },
         {
           "id": "observa-indicadores",
@@ -3116,7 +3133,7 @@
           "status": "active",
           "last_status_code": 301,
           "last_response_format": "redirect",
-          "last_checked": "2026-10-01T02:12:49.611Z",
+          "last_checked": "2026-12-12T21:42:49.233Z",
           "last_error": "HTTP 301"
         }
       ]
@@ -3140,7 +3157,7 @@
           "status": "active",
           "last_status_code": 401,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:12:49.824Z"
+          "last_checked": "2026-12-12T21:42:49.353Z"
         }
       ]
     },
@@ -3163,7 +3180,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "XML",
-          "last_checked": "2026-10-01T02:12:49.993Z"
+          "last_checked": "2026-12-12T21:42:49.527Z"
         },
         {
           "id": "ide-ciclovias-featureserver",
@@ -3176,7 +3193,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:12:50.355Z"
+          "last_checked": "2026-12-12T21:42:50.053Z"
         }
       ]
     },
@@ -3196,10 +3213,11 @@
           "auth": "none",
           "format": "JSON",
           "description": "Conteo de estaciones fluviométricas con nivel de alerta. Acepta parámetros where, outFields y returnGeometry para consultas completas",
-          "status": "active",
-          "last_status_code": 200,
-          "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:12:50.713Z"
+          "status": "offline",
+          "last_status_code": 0,
+          "last_response_format": "error",
+          "last_checked": "2026-12-12T21:42:51.654Z",
+          "last_error": "getaddrinfo ENOTFOUND rest-sit.mop.gob.cl"
         }
       ]
     },
@@ -3222,7 +3240,7 @@
           "status": "active",
           "last_status_code": 403,
           "last_response_format": "auth_required",
-          "last_checked": "2026-10-01T02:12:50.827Z"
+          "last_checked": "2026-12-12T21:42:51.839Z"
         }
       ]
     },
@@ -3245,7 +3263,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:12:51.247Z"
+          "last_checked": "2026-12-12T21:42:52.431Z"
         },
         {
           "id": "presupuesto-abierto-pagos",
@@ -3258,7 +3276,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:12:52.920Z"
+          "last_checked": "2026-12-12T21:42:54.141Z"
         }
       ]
     },
@@ -3281,7 +3299,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-10-01T02:12:54.166Z"
+          "last_checked": "2026-12-12T21:42:54.476Z"
         }
       ]
     },
@@ -3302,9 +3320,484 @@
           "format": "HTML",
           "description": "Consulta SPARQL sobre la ontología de la ley de lobby (~294M tripletas en el grafo http://datos.infolobby.cl/infolobby). Para resultados en JSON enviar `Accept: application/sparql-results+json`; un GET sin ese header devuelve el formulario HTML de Virtuoso. Documentación oficial: infolobby.cl/DatosAbiertos",
           "status": "active",
+          "last_status_code": 301,
+          "last_response_format": "redirect",
+          "last_checked": "2026-12-12T21:42:54.671Z",
+          "last_error": "HTTP 301"
+        }
+      ]
+    },
+    {
+      "id": "odepa-datos-abiertos",
+      "name": "ODEPA - Datos Abiertos Silvoagropecuarios",
+      "url": "https://datos.odepa.gob.cl",
+      "category": "government",
+      "pricing": "free",
+      "description": "Portal CKAN de datos abiertos de la Oficina de Estudios y Políticas Agrarias (ODEPA) con precios, comercio exterior y catastro frutícola del sector silvoagropecuario chileno",
+      "endpoints": [
+        {
+          "id": "odepa-package-list",
+          "name": "Listado de Conjuntos de Datos",
+          "url": "https://datos.odepa.gob.cl/api/3/action/package_list",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Lista todos los datasets publicados en el catálogo CKAN",
+          "status": "active",
           "last_status_code": 200,
-          "last_response_format": "HTML",
-          "last_checked": "2026-10-01T02:12:54.397Z"
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:42:54.757Z"
+        },
+        {
+          "id": "odepa-package-search",
+          "name": "Búsqueda de Conjuntos de Datos",
+          "url": "https://datos.odepa.gob.cl/api/3/action/package_search?q=precios",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Búsqueda en el catálogo con parámetros q, rows y start",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:42:56.855Z"
+        }
+      ]
+    },
+    {
+      "id": "cochid",
+      "name": "COCHID - Compañía Chilena de Inteligencia de Datos",
+      "url": "https://datos.cochid.cl/catalogo",
+      "openapi": "https://datos.cochid.cl/api/openapi.json",
+      "category": "community",
+      "pricing": "free",
+      "description": "API pública en JSON, sin registro, que normaliza más de 130 conjuntos de datos públicos chilenos (Banco Central, DIPRES, elecciones, salud, etc.) con límite de 120 consultas por minuto",
+      "endpoints": [
+        {
+          "id": "cochid-openapi",
+          "name": "Especificación OpenAPI",
+          "url": "https://datos.cochid.cl/api/openapi.json",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Especificación OpenAPI 3 con todas las rutas y parámetros de la API",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:42:58.237Z"
+        },
+        {
+          "id": "cochid-coverage",
+          "name": "Cobertura de Datos",
+          "url": "https://datos.cochid.cl/api/coverage/",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Cobertura y estado de los conjuntos de datos cargados",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:42:59.241Z"
+        }
+      ]
+    },
+    {
+      "id": "claveunica",
+      "name": "ClaveÚnica - Identidad Digital del Estado",
+      "url": "https://accounts.claveunica.gob.cl",
+      "category": "government",
+      "pricing": "free",
+      "description": "Proveedor de identidad digital OpenID Connect / OAuth 2.0 del Estado chileno para autenticar ciudadanos en servicios públicos y privados",
+      "endpoints": [
+        {
+          "id": "claveunica-authorize",
+          "name": "Autorización OIDC",
+          "url": "https://accounts.claveunica.gob.cl/openid/authorize",
+          "method": "GET",
+          "auth": "oauth",
+          "format": "HTML",
+          "description": "Inicio del flujo de autorización. Requiere client_id, response_type=code, scope y redirect_uri; redirige al login de ClaveÚnica",
+          "status": "active",
+          "last_status_code": 302,
+          "last_response_format": "redirect",
+          "last_checked": "2026-12-12T21:42:59.997Z",
+          "last_error": "HTTP 302"
+        },
+        {
+          "id": "claveunica-token",
+          "name": "Token OIDC",
+          "url": "https://accounts.claveunica.gob.cl/openid/token",
+          "method": "POST",
+          "auth": "oauth",
+          "format": "JSON",
+          "description": "Canjea el authorization code por access_token e id_token",
+          "status": "active",
+          "last_status_code": 405,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-12T21:43:01.469Z"
+        },
+        {
+          "id": "claveunica-userinfo",
+          "name": "Información del Usuario",
+          "url": "https://accounts.claveunica.gob.cl/openid/userinfo",
+          "method": "GET",
+          "auth": "bearer",
+          "format": "JSON",
+          "description": "Datos del usuario autenticado (RUN, nombre, correo) a partir del access token obtenido en /openid/token",
+          "status": "active",
+          "last_status_code": 401,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-12T21:43:03.481Z"
+        }
+      ]
+    },
+    {
+      "id": "wis-chile",
+      "name": "WIS-Chile - Clima y Agua",
+      "url": "https://wischile.meteochile.gob.cl/oapi",
+      "openapi": "https://wischile.meteochile.gob.cl/oapi/openapi",
+      "category": "weather",
+      "pricing": "free",
+      "description": "API OGC (OGC API - Features) de la Dirección Meteorológica de Chile con colecciones de datos climáticos, agroclimáticos y de estaciones de la red nacional",
+      "endpoints": [
+        {
+          "id": "wis-chile-openapi",
+          "name": "Especificación OpenAPI",
+          "url": "https://wischile.meteochile.gob.cl/oapi/openapi",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Documento OpenAPI de la API OGC",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:43:04.546Z"
+        },
+        {
+          "id": "wis-chile-collections",
+          "name": "Colecciones",
+          "url": "https://wischile.meteochile.gob.cl/oapi/collections",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Listado de colecciones de datos disponibles (observaciones, pronósticos, variables agroclimáticas)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:43:05.537Z"
+        }
+      ]
+    },
+    {
+      "id": "micodigopostal-fun",
+      "name": "MiCódigoPostal.Fun - Códigos Postales de Chile",
+      "url": "https://micodigopostal.fun/developers/",
+      "openapi": "https://micodigopostal.fun/v1/openapi.json",
+      "category": "maps",
+      "pricing": "free",
+      "description": "API pública y gratuita de códigos postales de Chile por comuna, calle y número, con búsqueda inversa desde coordenadas y listado de regiones y comunas; sin API key",
+      "endpoints": [
+        {
+          "id": "micodigopostal-openapi",
+          "name": "Especificación OpenAPI",
+          "url": "https://micodigopostal.fun/v1/openapi.json",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Especificación OpenAPI del servicio v1",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:43:06.608Z"
+        },
+        {
+          "id": "micodigopostal-regions",
+          "name": "Regiones y Comunas",
+          "url": "https://micodigopostal.fun/v1/regions",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Regiones de Chile con sus comunas",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:43:07.805Z"
+        },
+        {
+          "id": "micodigopostal-search",
+          "name": "Búsqueda de Código Postal",
+          "url": "https://micodigopostal.fun/v1/postal-codes/search?commune=Nunoa",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Código postal por comuna y, opcionalmente, calle y número (parámetros commune, street, number)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:43:09.783Z"
+        },
+        {
+          "id": "micodigopostal-health",
+          "name": "Estado del Servicio",
+          "url": "https://micodigopostal.fun/v1/health",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Health check del servicio",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:43:11.811Z"
+        }
+      ]
+    },
+    {
+      "id": "toolrail",
+      "name": "Toolrail - UF, UTM, RUT y Feriados",
+      "url": "https://toolrail.dev/es",
+      "openapi": "https://toolrail.dev/openapi.json",
+      "category": "finance",
+      "pricing": "freemium",
+      "description": "API HTTP chilena para UF, indicadores económicos, feriados, validación de RUT e IVA, con cuota gratuita diaria y MCP para agentes de IA",
+      "endpoints": [
+        {
+          "id": "toolrail-openapi",
+          "name": "Especificación OpenAPI",
+          "url": "https://toolrail.dev/openapi.json",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Especificación OpenAPI de los endpoints de Chile y LATAM",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:43:12.285Z"
+        },
+        {
+          "id": "toolrail-uf",
+          "name": "Conversión UF/CLP",
+          "url": "https://toolrail.dev/cl/uf?monto=50&direccion=uf-clp",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Convierte un monto en UF a pesos chilenos (o viceversa) con el valor y la fecha de la UF",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:43:14.015Z"
+        },
+        {
+          "id": "toolrail-feriados",
+          "name": "Feriados de Chile",
+          "url": "https://toolrail.dev/cl/feriados?year=2026",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Feriados nacionales de un año (parámetro year)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:43:16.049Z"
+        }
+      ]
+    },
+    {
+      "id": "sre",
+      "name": "SRE - Servicio de Registro de Empresas",
+      "url": "https://sre.cl",
+      "category": "business",
+      "pricing": "freemium",
+      "description": "API pública de consulta de empresas chilenas por RUT con datos publicados por el SII (razón social, actividades económicas, resolución y giro), con token gratuito de 200 consultas diarias",
+      "endpoints": [
+        {
+          "id": "sre-company-info",
+          "name": "Información de Empresa por RUT",
+          "url": "https://sre.cl/api/company_info?token=token_publico&rut=76883241-2&actualizado=False",
+          "method": "GET",
+          "auth": "api-key",
+          "format": "JSON",
+          "description": "Consulta individual por RUT. El token se envía como query param. También admite POST para consultas masivas (hasta 100 RUTs) y búsqueda por razón social",
+          "status": "active",
+          "last_status_code": 403,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-12T21:43:16.199Z"
+        }
+      ]
+    },
+    {
+      "id": "indicadores-cl",
+      "name": "Indicadores.cl - Indicadores Económicos",
+      "url": "https://indicadores.cl/api",
+      "category": "finance",
+      "pricing": "free",
+      "description": "API gratuita de indicadores económicos chilenos (UF, dólar, UTM, IPC y previsionales) en JSON y CSV con los valores oficiales del día",
+      "endpoints": [
+        {
+          "id": "indicadores-index",
+          "name": "Índice de Indicadores",
+          "url": "https://indicadores.cl/api/v1/index.json",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Índice con la metadata de cada indicador y su serie de valores",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:43:16.452Z"
+        }
+      ]
+    },
+    {
+      "id": "jumpseller",
+      "name": "Jumpseller - API de E-commerce",
+      "url": "https://jumpseller.com/support/api/",
+      "openapi": "https://api.jumpseller.com/swagger.json",
+      "category": "business",
+      "pricing": "paid",
+      "description": "API REST de la plataforma chilena de e-commerce Jumpseller para gestionar productos, pedidos, clientes, envíos y promociones; autenticación por API key o HTTP Basic",
+      "endpoints": [
+        {
+          "id": "jumpseller-openapi",
+          "name": "Especificación OpenAPI",
+          "url": "https://api.jumpseller.com/swagger.json",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Especificación Swagger/OpenAPI de la API v1",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:43:17.576Z"
+        },
+        {
+          "id": "jumpseller-products",
+          "name": "Listado de Productos",
+          "url": "https://api.jumpseller.com/v1/products.json",
+          "method": "GET",
+          "auth": "basic",
+          "format": "JSON",
+          "description": "Productos de la tienda. Requiere login y API token (o api key en query param)",
+          "status": "active",
+          "last_status_code": 403,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-12T21:43:18.670Z"
+        }
+      ]
+    },
+    {
+      "id": "nubox",
+      "name": "Nubox - API de Facturación y Gestión",
+      "url": "https://developers.nubox.com/",
+      "category": "business",
+      "pricing": "paid",
+      "description": "API REST de Nubox para emisión de documentos tributarios electrónicos, compras, boletas y recaudación, orientada a contadores y PYMES chilenas",
+      "endpoints": [
+        {
+          "id": "nubox-api",
+          "name": "API Pyme (producción)",
+          "url": "https://api.pyme.nubox.com/nbxpymapi-environment-pyme/v1",
+          "method": "GET",
+          "auth": "bearer",
+          "format": "JSON",
+          "description": "Base URL de producción de la API Pyme. Requiere token de autenticación",
+          "status": "active",
+          "last_status_code": 403,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-12T21:43:19.230Z"
+        },
+        {
+          "id": "nubox-ventas",
+          "name": "Documentos de Venta",
+          "url": "https://api.pyme.nubox.com/nbxpymapi-environment-pyme/v1/sales/",
+          "method": "GET",
+          "auth": "bearer",
+          "format": "JSON",
+          "description": "Listado y gestión de documentos de venta emitidos",
+          "status": "active",
+          "last_status_code": 401,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-12T21:43:20.823Z"
+        }
+      ]
+    },
+    {
+      "id": "tenotifico",
+      "name": "TeNotifico - Monitoreo de Normativa Chilena",
+      "url": "https://tenotifico.cl/api-docs",
+      "category": "business",
+      "pricing": "paid",
+      "description": "API REST para consultar desde software propio los temas monitoreados en SAG, Diario Oficial, Aduanas y SII, con historial y cambios detectados",
+      "endpoints": [
+        {
+          "id": "tenotifico-api",
+          "name": "API v1",
+          "url": "https://api.tenotifico.cl/v1",
+          "method": "GET",
+          "auth": "api-key",
+          "format": "JSON",
+          "description": "Base URL de la API. Requiere API key; la documentación está en tenotifico.cl/api-docs",
+          "status": "active",
+          "last_status_code": 403,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-12T21:43:21.777Z"
+        }
+      ]
+    },
+    {
+      "id": "subtel-geoportal",
+      "name": "SUBTEL - Servicios Geoespaciales",
+      "url": "https://licancabur.subtel.gob.cl/portal",
+      "category": "maps",
+      "pricing": "free",
+      "description": "Portal ArcGIS REST de la Subsecretaría de Telecomunicaciones con información geoespacial de infraestructura y cobertura de telecomunicaciones en Chile",
+      "endpoints": [
+        {
+          "id": "subtel-portal-info",
+          "name": "Información del Portal",
+          "url": "https://licancabur.subtel.gob.cl/portal/sharing/rest/portals/self?f=json",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Metadatos del portal ArcGIS (nombre, organización, servicios publicados)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:43:22.166Z"
+        },
+        {
+          "id": "subtel-search",
+          "name": "Búsqueda de Contenidos",
+          "url": "https://licancabur.subtel.gob.cl/portal/sharing/rest/search?q=*&f=json",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Búsqueda de capas, mapas y servicios publicados en el portal",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-12T21:43:23.800Z"
+        }
+      ]
+    },
+    {
+      "id": "sence",
+      "name": "SENCE - Servicio Nacional de Capacitación y Empleo",
+      "url": "https://www.sence.gob.cl",
+      "category": "government",
+      "pricing": "free",
+      "description": "Web service SOAP del SENCE para la interoperación con sistemas de capacitación (declaración jurada y gestor intermedio LMS-SIC)",
+      "endpoints": [
+        {
+          "id": "sence-wsdl",
+          "name": "WSDL Declaración Jurada",
+          "url": "https://srvinterop.sence.cl/WsDJO/WsGCAOtic.svc?wsdl",
+          "method": "GET",
+          "auth": "none",
+          "format": "XML",
+          "description": "Definición WSDL del servicio SOAP de Declaración Jurada. El consumo del servicio requiere credenciales institucionales",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "XML",
+          "last_checked": "2026-12-12T21:43:24.535Z"
         }
       ]
     }

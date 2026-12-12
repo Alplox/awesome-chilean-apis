@@ -2,31 +2,31 @@
 # 🇨🇱 Awesome Chilean APIs
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/alplox/awesome-chilean-apis)
-![APIs](https://img.shields.io/badge/apis-90-brightgreen)
-![Endpoints](https://img.shields.io/badge/endpoints-183-blue)
+![APIs](https://img.shields.io/badge/apis-103-brightgreen)
+![Endpoints](https://img.shields.io/badge/endpoints-209-blue)
 
-> Directorio curado de APIs chilenas públicas y privadas con endpoints verificados. **90 APIs** y **183 endpoints**, organizados por categoría y mantenidos activamente.
+> Directorio curado de APIs chilenas públicas y privadas con endpoints verificados. **103 APIs** y **209 endpoints**, organizados por categoría y mantenidos activamente.
 
 ## 📑 Índice
 
-- [🏛️ Gobierno y Datos Públicos](#cat-government) — 19 APIs
-- [💰 Finanzas e Impuestos](#cat-finance) — 18 APIs
+- [🏛️ Gobierno y Datos Públicos](#cat-government) — 22 APIs
+- [💰 Finanzas e Impuestos](#cat-finance) — 20 APIs
 - [🚌 Transporte y Tránsito](#cat-transport) — 9 APIs
-- [🌤️ Clima y Meteorología](#cat-weather) — 1 API
+- [🌤️ Clima y Meteorología](#cat-weather) — 2 APIs
 - [🌿 Medio Ambiente](#cat-environment) — 4 APIs
 - [📚 Educación](#cat-education) — 3 APIs
 - [🏥 Salud](#cat-health) — 1 API
-- [🗺️ Geografía y Mapas](#cat-maps) — 3 APIs
-- [💼 Negocios y Comercio](#cat-business) — 23 APIs
+- [🗺️ Geografía y Mapas](#cat-maps) — 5 APIs
+- [💼 Negocios y Comercio](#cat-business) — 27 APIs
 - [🔧 Servicios Básicos](#cat-utilities) — 2 APIs
 - [📢 Alertas y Notificaciones](#cat-notifications) — 4 APIs
-- [🤝 Comunidad y Otros](#cat-community) — 3 APIs
+- [🤝 Comunidad y Otros](#cat-community) — 4 APIs
 
-> Última actualización: 26 de septiembre de 2026
+> Última actualización: 12 de diciembre de 2026
 
 <a id="cat-government"></a>
 
-### 🏛️ Gobierno y Datos Públicos (19 APIs)
+### 🏛️ Gobierno y Datos Públicos (22 APIs)
 
 **APIs gubernamentales, datos abiertos y servicios del Estado**
 
@@ -39,20 +39,20 @@
     - ✅ `409` `Other` `GET` [`https://datos.gob.cl/api/action/datastore_search`](https://datos.gob.cl/api/action/datastore_search) — Consulta de datos de un recurso del DataStore. Parámetros: resource_id (obligatorio), limit, offset, q, records_format
     - ✅ `400` `Other` `GET` [`https://datos.gob.cl/api/action/datastore_search_sql`](https://datos.gob.cl/api/action/datastore_search_sql) — Consulta de datos del DataStore mediante SQL. Parámetro: sql (obligatorio)
     - ✅ `200` `JSON` `GET` [`https://datos.gob.cl/api/3/action/tag_list`](https://datos.gob.cl/api/3/action/tag_list) — Lista todas las etiquetas (tags) del catálogo de datos
-    - ✅ `200` `XML` `GET` [`https://datos.gob.cl/dataset/farmacias-en-chile`](https://datos.gob.cl/dataset/farmacias-en-chile) — Farmacias del país con turnos nocturnos
+    - ✅ `200` `HTML` `GET` [`https://datos.gob.cl/dataset/farmacias-en-chile`](https://datos.gob.cl/dataset/farmacias-en-chile) — Farmacias del país con turnos nocturnos
 
 - **Ley Chile - Biblioteca del Congreso Nacional** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://www.bcn.cl/leychile/leychile-api-doc/leychile-api-doc](https://www.bcn.cl/leychile/leychile-api-doc/leychile-api-doc)
   - 📜 [OpenAPI Spec](https://www.bcn.cl/leychile/leychile-api-doc/assets/leychile-api-doc-v1.yaml)
   - 📝 API REST de leyes, proyectos de ley y normas jurídicas chilenas del Congreso Nacional, con autenticación mediante API-Key
   - **Endpoints:**
-    - ✅ 🔑 `200` `XML` `GET` [`https://www.bcn.cl/leychile/api/v1`](https://www.bcn.cl/leychile/api/v1) — API REST con autenticación API-Key para acceder a normas, leyes y documentos jurídicos
+    - ✅ 🔑 `200` `HTML` `GET` [`https://www.bcn.cl/leychile/api/v1`](https://www.bcn.cl/leychile/api/v1) — API REST con autenticación API-Key para acceder a normas, leyes y documentos jurídicos
 
 - **Datos BCN - Linked Data Legislativo** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
   - 🌐 [https://datos.bcn.cl/es/documentacion](https://datos.bcn.cl/es/documentacion)
   - 📝 Datos abiertos de la Biblioteca del Congreso Nacional vía Linked Open Data: consultas SPARQL de leyes, proyectos de ley y sesiones parlamentarias, sin autenticación
   - **Endpoints:**
-    - ✅ `200` `XML` `GET` [`https://datos.bcn.cl/sparql`](https://datos.bcn.cl/sparql) — Consulta SPARQL de normas, proyectos de ley y sesiones parlamentarias (Accept: application/json)
+    - ✅ `200` `HTML` `GET` [`https://datos.bcn.cl/sparql`](https://datos.bcn.cl/sparql) — Consulta SPARQL de normas, proyectos de ley y sesiones parlamentarias (Accept: application/json)
     - ✅ `200` `JSON` `GET` [`https://datos.bcn.cl/recurso/cl/ley/330/datos.json`](https://datos.bcn.cl/recurso/cl/ley/330/datos.json) — Acceso directo a recursos en JSON/RDF. Patrón: /recurso/cl/{tipo}/{path}/datos.{format}
 
 - **ChileAtiende** ![Active](https://img.shields.io/badge/3_endpoints-active-brightgreen)
@@ -72,11 +72,11 @@
     - ✅ `200` `JSON` `GET` [`https://api.mercadopublico.cl/servicios/v1/publico/ordenesdecompra.json?codigo=2097-241-SE14&ticket=F8537A18-6766-4DEF-9E59-426B4FEE2844`](https://api.mercadopublico.cl/servicios/v1/publico/ordenesdecompra.json?codigo=2097-241-SE14&ticket=F8537A18-6766-4DEF-9E59-426B4FEE2844) — Órdenes de compra diarias, de compra por código, de compra diarias por estado, de compra por día, de compra por estado y día, de compra por código de organismo público o proveedor
     - ✅ `200` `JSON` `GET` [`https://api.mercadopublico.cl/servicios/v1/Publico/Empresas/BuscarComprador?ticket=F8537A18-6766-4DEF-9E59-426B4FEE2844`](https://api.mercadopublico.cl/servicios/v1/Publico/Empresas/BuscarComprador?ticket=F8537A18-6766-4DEF-9E59-426B4FEE2844) — Lista todos los organismos públicos de la plataforma Mercado Público
 
-- **Feriados Chile** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
+- **Feriados Chile** 
   - 🌐 [https://feriados-cl.netlify.app](https://feriados-cl.netlify.app)
   - 📝 API de feriados oficiales para Chile con datos actualizados
   - **Endpoints:**
-    - ✅ `200` `JSON` `GET` [`https://feriados-cl.netlify.app/holidays/2026`](https://feriados-cl.netlify.app/holidays/2026) — Feriados oficiales de Chile años 2026-2027
+    - ❌ `404` `empty` `GET` [`https://feriados-cl.netlify.app/holidays/2026`](https://feriados-cl.netlify.app/holidays/2026) — Feriados oficiales de Chile años 2026-2027
 
 - **INE - Instituto Nacional de Estadísticas** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://www.ine.gob.cl/simel/guia-de-uso](https://www.ine.gob.cl/simel/guia-de-uso)
@@ -88,14 +88,15 @@
   - 🌐 [https://www.chileabierto.cl/api](https://www.chileabierto.cl/api)
   - 📝 API pública con indicadores comunales de Chile: economía, demografía, educación, salud, seguridad, medio ambiente y gobierno. No requiere autenticación, 60 req/min
   - **Endpoints:**
-    - ✅ `200` `JSON` `GET` [`https://chileabierto.cl/api/v1/comunas`](https://chileabierto.cl/api/v1/comunas) — Retorna listado de todas las comunas con datos básicos. Filtros: region, search
-    - ✅ `200` `JSON` `GET` [`https://chileabierto.cl/api/v1/comunas/13101`](https://chileabierto.cl/api/v1/comunas/13101) — Retorna datos de una comuna específica con todos sus indicadores. Parámetro: code
-    - ✅ `200` `JSON` `GET` [`https://chileabierto.cl/api/v1/indicators`](https://chileabierto.cl/api/v1/indicators) — Retorna listado de todos los indicadores disponibles con metadatos. Filtro: category
-    - ✅ `200` `JSON` `GET` [`https://chileabierto.cl/api/v1/indicators/poverty_rate_pct`](https://chileabierto.cl/api/v1/indicators/poverty_rate_pct) — Retorna metadatos de un indicador con valores de todas las comunas. Parámetro: code
-    - ✅ `200` `JSON` `GET` [`https://chileabierto.cl/api/v1/compare?comunas=13101,13119&indicators=crime_rate_per_100k,poverty_rate_pct`](https://chileabierto.cl/api/v1/compare?comunas=13101,13119&indicators=crime_rate_per_100k,poverty_rate_pct) — Compara 2+ comunas en múltiples indicadores. Parámetros: comunas, indicators
+    - ✅ `301` `redirect` `GET` [`https://chileabierto.cl/api/v1/comunas`](https://chileabierto.cl/api/v1/comunas) — Retorna listado de todas las comunas con datos básicos. Filtros: region, search
+    - ✅ `301` `redirect` `GET` [`https://chileabierto.cl/api/v1/comunas/13101`](https://chileabierto.cl/api/v1/comunas/13101) — Retorna datos de una comuna específica con todos sus indicadores. Parámetro: code
+    - ✅ `301` `redirect` `GET` [`https://chileabierto.cl/api/v1/indicators`](https://chileabierto.cl/api/v1/indicators) — Retorna listado de todos los indicadores disponibles con metadatos. Filtro: category
+    - ✅ `301` `redirect` `GET` [`https://chileabierto.cl/api/v1/indicators/poverty_rate_pct`](https://chileabierto.cl/api/v1/indicators/poverty_rate_pct) — Retorna metadatos de un indicador con valores de todas las comunas. Parámetro: code
+    - ✅ `301` `redirect` `GET` [`https://chileabierto.cl/api/v1/compare?comunas=13101,13119&indicators=crime_rate_per_100k,poverty_rate_pct`](https://chileabierto.cl/api/v1/compare?comunas=13101,13119&indicators=crime_rate_per_100k,poverty_rate_pct) — Compara 2+ comunas en múltiples indicadores. Parámetros: comunas, indicators
 
 - **DataEstado - API de Autoridades del Estado** ![Active](https://img.shields.io/badge/7_endpoints-active-brightgreen)
   - 🌐 [https://dataestado.cl/docs](https://dataestado.cl/docs)
+  - 📜 [OpenAPI Spec](https://api.dataestado.cl/swagger/json)
   - 📝 API pública con datos históricos y actuales de autoridades del Estado chileno: ministros, subsecretarios, gobiernos, ministerios desde 1990. Sin autenticación
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://api.dataestado.cl/health`](https://api.dataestado.cl/health) — Devuelve estado de la API, nombre del servicio y timestamp en formato ISO 8601
@@ -108,6 +109,7 @@
 
 - **BaseAPI - Infraestructura Tributaria** ![Active](https://img.shields.io/badge/11_endpoints-active-brightgreen) [![paid](https://img.shields.io/badge/paid-red)](https://baseapi.cl#precios)
   - 🌐 [https://baseapi.cl](https://baseapi.cl)
+  - 📜 [OpenAPI Spec](https://api.baseapi.cl/openapi-client.json)
   - 📝 API REST tributaria con datos del SII, Previred y Tesorería: consulta RCV, DTEs, contribuyentes, cesiones; emisión de boletas de honorarios y facturación electrónica. Servicio disponible hasta el 11 de diciembre de 2026 solo para suscripciones de pago activas
   - **Endpoints:**
     - ✅ 🔑 `404` `auth_required` `GET` [`https://api.baseapi.cl/v1/sii/contribuyente/11111111-1`](https://api.baseapi.cl/v1/sii/contribuyente/11111111-1) — Razón social, giro, dirección y situación tributaria de un contribuyente
@@ -122,17 +124,17 @@
     - ✅ 🔑 `404` `auth_required` `GET` [`https://api.baseapi.cl/v1/riesgo/boletin-concursal`](https://api.baseapi.cl/v1/riesgo/boletin-concursal) — Procedimientos de insolvencia (Ley 20.720): búsqueda, detalle y PDF oficial
     - ✅ 🔑 `404` `auth_required` `POST` [`https://api.baseapi.cl/v1/dte/emitir`](https://api.baseapi.cl/v1/dte/emitir) — Emisión de facturas afectas (33), exentas (34) y guías de despacho (52)
 
-- **CNE - API de Combustibles** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
+- **CNE - API de Combustibles** 
   - 🌐 [https://apidocs.cne.cl/](https://apidocs.cne.cl/)
   - 📝 API gratuita (con registro) de la Comisión Nacional de Energía con datos de precios de combustibles en Chile: bencina, gas, parafina y estaciones de servicio a nivel nacional
   - **Endpoints:**
-    - ✅ 🔑 `404` `auth_required` `GET` [`https://api.tramites.cne.cl/api/v1/bencina`](https://api.tramites.cne.cl/api/v1/bencina) — Datos de estaciones de servicio y precios de combustibles vehiculares. Requiere registro gratuito en api.tramites.cne.cl/register
+    - ❌ 🔑 `0` `error` `GET` [`https://api.tramites.cne.cl/api/v1/bencina`](https://api.tramites.cne.cl/api/v1/bencina) — Datos de estaciones de servicio y precios de combustibles vehiculares. Requiere registro gratuito en api.tramites.cne.cl/register
 
 - **DataInnovación - InnovaChile CORFO** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://datainnovacion.cl/api](https://datainnovacion.cl/api)
   - 📝 API REST con datos públicos de más de 10.300 proyectos beneficiados por InnovaChile/CORFO. Permite consultar el portafolio de proyectos de I+D+i empresarial con filtros por código, beneficiario, tipo de intervención, estado y año
   - **Endpoints:**
-    - ✅ 🔑 `200` `JSON` `GET` [`https://datainnovacion.cl/api/v1/proyectos`](https://datainnovacion.cl/api/v1/proyectos) — Consulta del portafolio de proyectos. Parámetros: filter[codigo], filter[rut_beneficiario], filter[tipo_intervencion], filter[estado_data], filter[sostenible], filter[año_adjudicacion], limit. Requiere token JWT público en header Authorization
+    - ✅ 🔑 `400` `Other` `GET` [`https://datainnovacion.cl/api/v1/proyectos`](https://datainnovacion.cl/api/v1/proyectos) — Consulta del portafolio de proyectos. Parámetros: filter[codigo], filter[rut_beneficiario], filter[tipo_intervencion], filter[estado_data], filter[sostenible], filter[año_adjudicacion], limit. Requiere token JWT público en header Authorization
 
 - **BIDAT - Banco Integrado de Datos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://bidat.gob.cl/](https://bidat.gob.cl/)
@@ -144,7 +146,7 @@
   - 🌐 [http://energiaabierta.cl/](http://energiaabierta.cl/)
   - 📝 Plataforma de datos abiertos del sector energético de Chile de la Comisión Nacional de Energía: distribución geográfica de infraestructura, redes de distribución y datos de generación
   - **Endpoints:**
-    - ✅ `200` `XML` `GET` [`http://energiaabierta.cl/`](http://energiaabierta.cl/) — Acceso a datasets del sector energético: generación, distribución, subestaciones y redes
+    - ✅ `301` `redirect` `GET` [`http://energiaabierta.cl/`](http://energiaabierta.cl/) — Acceso a datasets del sector energético: generación, distribución, subestaciones y redes
 
 - **Cámara de Diputados - Datos Abiertos Legislativos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://www.camara.cl/transparencia/datosAbiertos.aspx](https://www.camara.cl/transparencia/datosAbiertos.aspx)
@@ -156,15 +158,15 @@
   - 🌐 [https://www.senado.cl/transparencia/datos-abiertos-legislativos](https://www.senado.cl/transparencia/datos-abiertos-legislativos)
   - 📝 Portal de datos abiertos del Senado de Chile: senadores, sesiones, proyectos de ley, votaciones y transparencia activa
   - **Endpoints:**
-    - ✅ `200` `XML` `GET` [`https://www.senado.cl/transparencia/datos-abiertos-legislativos`](https://www.senado.cl/transparencia/datos-abiertos-legislativos) — Descarga de datos abiertos legislativos: senadores, proyectos, votaciones y sesiones
+    - ✅ `403` `auth_required` `GET` [`https://www.senado.cl/transparencia/datos-abiertos-legislativos`](https://www.senado.cl/transparencia/datos-abiertos-legislativos) — Descarga de datos abiertos legislativos: senadores, proyectos, votaciones y sesiones
 
 - **Observa MinCiencia - Datos Abiertos del Ministerio de Ciencia** ![Active](https://img.shields.io/badge/3_endpoints-active-brightgreen)
   - 🌐 [https://observa.minciencia.gob.cl/](https://observa.minciencia.gob.cl/)
   - 📝 API pública de datos abiertos del Ministerio de Ciencia, Tecnología, Conocimiento e Innovación de Chile. Contiene conjuntos de datos de investigación, innovación e indicadores científicos. Sin autenticación
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://api.observa.minciencia.gob.cl/api/datosabiertos/`](https://api.observa.minciencia.gob.cl/api/datosabiertos/) — Listado de conjuntos de datos abiertos del Ministerio de Ciencia. Retorna metadata completa de cada dataset
-    - ✅ `200` `Other` `GET` [`https://api.observa.minciencia.gob.cl/api/datosabiertos/download/?uuid=337e0a01-4e23-4574-bd0c-02ab2f9606a0`](https://api.observa.minciencia.gob.cl/api/datosabiertos/download/?uuid=337e0a01-4e23-4574-bd0c-02ab2f9606a0) — Descarga directa de un dataset por UUID. Patrón: /api/datosabiertos/download/?uuid={uuid}
-    - ✅ `200` `JSON` `GET` [`https://api.observa.minciencia.gob.cl/api/indicadores/`](https://api.observa.minciencia.gob.cl/api/indicadores/) — Indicadores de ciencia, tecnología, conocimiento e innovación. Incluye datos de exportaciones, I+D, patentes y más
+    - ✅ `200` `HTML` `GET` [`https://api.observa.minciencia.gob.cl/api/datosabiertos/download/?uuid=337e0a01-4e23-4574-bd0c-02ab2f9606a0`](https://api.observa.minciencia.gob.cl/api/datosabiertos/download/?uuid=337e0a01-4e23-4574-bd0c-02ab2f9606a0) — Descarga directa de un dataset por UUID. Patrón: /api/datosabiertos/download/?uuid={uuid}
+    - ✅ `301` `redirect` `GET` [`https://api.observa.minciencia.gob.cl/api/indicadores/`](https://api.observa.minciencia.gob.cl/api/indicadores/) — Indicadores de ciencia, tecnología, conocimiento e innovación. Incluye datos de exportaciones, I+D, patentes y más
 
 - **Presupuesto Abierto - DIPRES** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
   - 🌐 [https://presupuestoabierto.gob.cl/](https://presupuestoabierto.gob.cl/)
@@ -177,13 +179,34 @@
   - 🌐 [https://www.infolobby.cl/DatosAbiertos](https://www.infolobby.cl/DatosAbiertos)
   - 📝 Datos abiertos de la Ley Nº 20.730 de Lobby, operados por el Consejo para la Transparencia: ontología RDF/SPARQL con audiencias, viajes y donativos del Estado bajo estándares W3C de Web Semántica
   - **Endpoints:**
-    - ✅ `200` `HTML` `GET` [`http://datos.infolobby.cl/sparql`](http://datos.infolobby.cl/sparql) — Consulta SPARQL sobre la ontología de la ley de lobby (~294M tripletas en el grafo http://datos.infolobby.cl/infolobby). Para resultados en JSON enviar `Accept: application/sparql-results+json`; un GET sin ese header devuelve el formulario HTML de Virtuoso. Documentación oficial: infolobby.cl/DatosAbiertos
+    - ✅ `301` `redirect` `GET` [`http://datos.infolobby.cl/sparql`](http://datos.infolobby.cl/sparql) — Consulta SPARQL sobre la ontología de la ley de lobby (~294M tripletas en el grafo http://datos.infolobby.cl/infolobby). Para resultados en JSON enviar `Accept: application/sparql-results+json`; un GET sin ese header devuelve el formulario HTML de Virtuoso. Documentación oficial: infolobby.cl/DatosAbiertos
+
+- **ODEPA - Datos Abiertos Silvoagropecuarios** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+  - 🌐 [https://datos.odepa.gob.cl](https://datos.odepa.gob.cl)
+  - 📝 Portal CKAN de datos abiertos de la Oficina de Estudios y Políticas Agrarias (ODEPA) con precios, comercio exterior y catastro frutícola del sector silvoagropecuario chileno
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://datos.odepa.gob.cl/api/3/action/package_list`](https://datos.odepa.gob.cl/api/3/action/package_list) — Lista todos los datasets publicados en el catálogo CKAN
+    - ✅ `200` `JSON` `GET` [`https://datos.odepa.gob.cl/api/3/action/package_search?q=precios`](https://datos.odepa.gob.cl/api/3/action/package_search?q=precios) — Búsqueda en el catálogo con parámetros q, rows y start
+
+- **ClaveÚnica - Identidad Digital del Estado** ![Active](https://img.shields.io/badge/3_endpoints-active-brightgreen)
+  - 🌐 [https://accounts.claveunica.gob.cl](https://accounts.claveunica.gob.cl)
+  - 📝 Proveedor de identidad digital OpenID Connect / OAuth 2.0 del Estado chileno para autenticar ciudadanos en servicios públicos y privados
+  - **Endpoints:**
+    - ✅ 🔑 `302` `redirect` `GET` [`https://accounts.claveunica.gob.cl/openid/authorize`](https://accounts.claveunica.gob.cl/openid/authorize) — Inicio del flujo de autorización. Requiere client_id, response_type=code, scope y redirect_uri; redirige al login de ClaveÚnica
+    - ✅ 🔑 `405` `Other` `POST` [`https://accounts.claveunica.gob.cl/openid/token`](https://accounts.claveunica.gob.cl/openid/token) — Canjea el authorization code por access_token e id_token
+    - ✅ 🔑 `401` `auth_required` `GET` [`https://accounts.claveunica.gob.cl/openid/userinfo`](https://accounts.claveunica.gob.cl/openid/userinfo) — Datos del usuario autenticado (RUN, nombre, correo) a partir del access token obtenido en /openid/token
+
+- **SENCE - Servicio Nacional de Capacitación y Empleo** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
+  - 🌐 [https://www.sence.gob.cl](https://www.sence.gob.cl)
+  - 📝 Web service SOAP del SENCE para la interoperación con sistemas de capacitación (declaración jurada y gestor intermedio LMS-SIC)
+  - **Endpoints:**
+    - ✅ `200` `XML` `GET` [`https://srvinterop.sence.cl/WsDJO/WsGCAOtic.svc?wsdl`](https://srvinterop.sence.cl/WsDJO/WsGCAOtic.svc?wsdl) — Definición WSDL del servicio SOAP de Declaración Jurada. El consumo del servicio requiere credenciales institucionales
 
   [⬆ Volver al índice](#top)
 
 <a id="cat-finance"></a>
 
-### 💰 Finanzas e Impuestos (18 APIs)
+### 💰 Finanzas e Impuestos (20 APIs)
 
 **APIs del sistema financiero, tributario y mercado de capitales**
 
@@ -213,6 +236,7 @@
 
 - **DolarApi.com** ![Active](https://img.shields.io/badge/7_endpoints-active-brightgreen)
   - 🌐 [https://cl.dolarapi.com](https://cl.dolarapi.com)
+  - 📜 [OpenAPI Spec](https://cl.dolarapi.com/openapi.json)
   - 📝 API gratuita para obtener el precio del dólar y otras monedas en Chile
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://cl.dolarapi.com/v1/cotizaciones`](https://cl.dolarapi.com/v1/cotizaciones) — Cotización de todas las monedas disponibles en Chile (USD, EUR, BRL, ARS, UYU, etc.)
@@ -241,10 +265,11 @@
   - 🌐 [https://www.quetalmiafp.cl/AccederCuotas](https://www.quetalmiafp.cl/AccederCuotas)
   - 📝 API de valores de cuotas de las AFP, gratuita y sin restricciones
   - **Endpoints:**
-    - ✅ 🔑 `200` `XML` `GET` [`https://www.quetalmiafp.cl/AccederCuotas`](https://www.quetalmiafp.cl/AccederCuotas) — Valores diarios de las cuotas de las AFP
+    - ✅ 🔑 `200` `HTML` `GET` [`https://www.quetalmiafp.cl/AccederCuotas`](https://www.quetalmiafp.cl/AccederCuotas) — Valores diarios de las cuotas de las AFP
 
 - **Magnet Data - API de Datos Públicos Chilenos** ![Active](https://img.shields.io/badge/4_endpoints-active-brightgreen)
   - 🌐 [https://data.magnet.cl/](https://data.magnet.cl/)
+  - 📜 [OpenAPI Spec](https://data.magnet.cl/api/schema/)
   - 📝 API gratuita con datos públicos de Chile: monedas (UF, USD, EUR, CLF a CLP), feriados, días hábiles, Isapres y AFP. Sin autenticación
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://data.magnet.cl/api/v1/currencies/usd/clp/`](https://data.magnet.cl/api/v1/currencies/usd/clp/) — Valor actual de monedas en CLP. Ej: usd/clp, eur/clp, clf/clp, utm/clp. Soporta consultas por fecha (/?YYYY/MM/DD)
@@ -267,22 +292,23 @@
   - 🌐 [https://boufin.com/](https://boufin.com/)
   - 📝 API de datos financieros para Chile: conecta bancos, SII, TGR y AFP a través de endpoints estandarizados. Open Banking API para bancos y fintechs
   - **Endpoints:**
-    - ✅ 🔑 `200` `JSON` `GET` [`https://api.boufin.com/`](https://api.boufin.com/) — API de datos financieros: cuentas bancarias, información tributaria (SII), TGR y AFP
+    - ✅ 🔑 `404` `auth_required` `GET` [`https://api.boufin.com/`](https://api.boufin.com/) — API de datos financieros: cuentas bancarias, información tributaria (SII), TGR y AFP
 
 - **Belvo - Open Finance API LATAM** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
   - 🌐 [https://belvo.com/](https://belvo.com/)
   - 📝 Open Banking API para Latinoamérica: datos bancarios, empleo y pagos. Soporta Chile, Brasil, México, Colombia
   - **Endpoints:**
-    - ✅ 🔑 `200` `JSON` `POST` [`https://api.belvo.com/`](https://api.belvo.com/) — Open Banking: aggregación de datos bancarios y pagos A2A
+    - ✅ 🔑 `403` `auth_required` `POST` [`https://api.belvo.com/`](https://api.belvo.com/) — Open Banking: aggregación de datos bancarios y pagos A2A
 
 - **Banco de Chile - API Store** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
   - 🌐 [https://sitiospublicos.bancochile.cl/api-store](https://sitiospublicos.bancochile.cl/api-store)
   - 📝 APIs del Banco de Chile: abonos en línea, saldos y movimientos. Transferencias 24/7 a otros bancos
   - **Endpoints:**
-    - ✅ 🔑 `200` `XML` `POST` [`https://sitiospublicos.bancochile.cl/api-store/abono-en-linea`](https://sitiospublicos.bancochile.cl/api-store/abono-en-linea) — Transferencias electrónicas automáticas desde cuentas de la empresa hacia clientes
+    - ✅ 🔑 `200` `HTML` `POST` [`https://sitiospublicos.bancochile.cl/api-store/abono-en-linea`](https://sitiospublicos.bancochile.cl/api-store/abono-en-linea) — Transferencias electrónicas automáticas desde cuentas de la empresa hacia clientes
 
 - **Clay - API Bancos, SII, Contabilidad e IA** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
   - 🌐 [https://www.clay.cl/apis-bancarias-y-sii](https://www.clay.cl/apis-bancarias-y-sii)
+  - 📜 [OpenAPI Spec](https://api.clay.cl/openapi.json)
   - 📝 API REST: movimientos bancarios (14 bancos), DTEs del SII, asientos contables. Compatible con LLMs y agentes IA. Actualización cada 2 horas
   - **Endpoints:**
     - ✅ 🔑 `307` `redirect` `GET` [`https://api.clay.cl/`](https://api.clay.cl/) — API de datos financieros: bancos, SII, contabilidad. Un token para todas las empresas
@@ -297,6 +323,7 @@
 
 - **Gears - API SII y Bancos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
   - 🌐 [https://www.gears.cl/](https://www.gears.cl/)
+  - 📜 [OpenAPI Spec](https://api.gears.cl/openapi.json)
   - 📝 API para conectar al SII y bancos de Chile: Libro IVA, boletas honorarios, F22/F29 y movimientos bancarios
   - **Endpoints:**
     - ✅ 🔑 `404` `auth_required` `GET` [`https://api.gears.cl/`](https://api.gears.cl/) — API de datos SII y bancarios: Libro IVA, honorarios, movimientos
@@ -305,13 +332,28 @@
   - 🌐 [https://banco.bice.cl/empresas/bice-connect](https://banco.bice.cl/empresas/bice-connect)
   - 📝 Banking as a Service del Banco BICE: APIs de pagos (payout), recaudación (payin) y datos financieros. Transferencias unitarias y masivas
   - **Endpoints:**
-    - ✅ 🔑 `400` `Other` `POST` [`https://connect.bice.cl/api/v1/payout`](https://connect.bice.cl/api/v1/payout) — Transferencias bancarias: pagos de sueldos, envíos de dinero programados, dispersión de pagos
+    - ✅ 🔑 `403` `auth_required` `POST` [`https://connect.bice.cl/api/v1/payout`](https://connect.bice.cl/api/v1/payout) — Transferencias bancarias: pagos de sueldos, envíos de dinero programados, dispersión de pagos
 
 - **Chipax - Automatización Financiera Pymes** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
   - 🌐 [https://www.chipax.com/](https://www.chipax.com/)
   - 📝 Software de automatización financiera para pymes: sincroniza bancos y SII, conciliación automática, reportes
   - **Endpoints:**
     - ✅ 🔑 `401` `auth_required` `GET` [`https://api.chipax.com/`](https://api.chipax.com/) — API de datos financieros: movimientos bancarios, DTEs del SII, conciliación
+
+- **Toolrail - UF, UTM, RUT y Feriados** ![Active](https://img.shields.io/badge/3_endpoints-active-brightgreen) ![freemium](https://img.shields.io/badge/freemium-orange)
+  - 🌐 [https://toolrail.dev/es](https://toolrail.dev/es)
+  - 📜 [OpenAPI Spec](https://toolrail.dev/openapi.json)
+  - 📝 API HTTP chilena para UF, indicadores económicos, feriados, validación de RUT e IVA, con cuota gratuita diaria y MCP para agentes de IA
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://toolrail.dev/openapi.json`](https://toolrail.dev/openapi.json) — Especificación OpenAPI de los endpoints de Chile y LATAM
+    - ✅ `200` `JSON` `GET` [`https://toolrail.dev/cl/uf?monto=50&direccion=uf-clp`](https://toolrail.dev/cl/uf?monto=50&direccion=uf-clp) — Convierte un monto en UF a pesos chilenos (o viceversa) con el valor y la fecha de la UF
+    - ✅ `200` `JSON` `GET` [`https://toolrail.dev/cl/feriados?year=2026`](https://toolrail.dev/cl/feriados?year=2026) — Feriados nacionales de un año (parámetro year)
+
+- **Indicadores.cl - Indicadores Económicos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
+  - 🌐 [https://indicadores.cl/api](https://indicadores.cl/api)
+  - 📝 API gratuita de indicadores económicos chilenos (UF, dólar, UTM, IPC y previsionales) en JSON y CSV con los valores oficiales del día
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://indicadores.cl/api/v1/index.json`](https://indicadores.cl/api/v1/index.json) — Índice con la metadata de cada indicador y su serie de valores
 
   [⬆ Volver al índice](#top)
 
@@ -394,7 +436,7 @@
 
 <a id="cat-weather"></a>
 
-### 🌤️ Clima y Meteorología (1 API)
+### 🌤️ Clima y Meteorología (2 APIs)
 
 **APIs del clima, meteorología y condiciones ambientales**
 
@@ -403,6 +445,14 @@
   - 📝 Datos meteorológicos en tiempo real y registros históricos de estaciones automáticas en Chile
   - **Endpoints:**
     - ✅ 🔑 `200` `JSON` `GET` [`https://climatologia.meteochile.gob.cl/application/servicios/getEstacion/330020?usuario=correo@correo.cl&token=apiKey_personal`](https://climatologia.meteochile.gob.cl/application/servicios/getEstacion/330020?usuario=correo@correo.cl&token=apiKey_personal) — Datos meteorológicos en tiempo real e históricos
+
+- **WIS-Chile - Clima y Agua** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+  - 🌐 [https://wischile.meteochile.gob.cl/oapi](https://wischile.meteochile.gob.cl/oapi)
+  - 📜 [OpenAPI Spec](https://wischile.meteochile.gob.cl/oapi/openapi)
+  - 📝 API OGC (OGC API - Features) de la Dirección Meteorológica de Chile con colecciones de datos climáticos, agroclimáticos y de estaciones de la red nacional
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://wischile.meteochile.gob.cl/oapi/openapi`](https://wischile.meteochile.gob.cl/oapi/openapi) — Documento OpenAPI de la API OGC
+    - ✅ `200` `JSON` `GET` [`https://wischile.meteochile.gob.cl/oapi/collections`](https://wischile.meteochile.gob.cl/oapi/collections) — Listado de colecciones de datos disponibles (observaciones, pronósticos, variables agroclimáticas)
 
   [⬆ Volver al índice](#top)
 
@@ -416,7 +466,7 @@
   - 🌐 [https://sinca.mma.gob.cl](https://sinca.mma.gob.cl)
   - 📝 API Pública (Sin Documentación) con información en tiempo real de calidad del aire de estaciones de monitoreo en todo Chile
   - **Endpoints:**
-    - ✅ `200` `JSON` `GET` [`https://sinca.mma.gob.cl/index.php/json/listadomapa2k19`](https://sinca.mma.gob.cl/index.php/json/listadomapa2k19) — Datos en tiempo real de estaciones de calidad del aire
+    - ✅ `403` `auth_required` `GET` [`https://sinca.mma.gob.cl/index.php/json/listadomapa2k19`](https://sinca.mma.gob.cl/index.php/json/listadomapa2k19) — Datos en tiempo real de estaciones de calidad del aire
 
 - **ARClim - Atlas de Riesgo Climático** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://arclim.mma.gob.cl/atlas/api](https://arclim.mma.gob.cl/atlas/api)
@@ -432,6 +482,7 @@
 
 - **Datos para Resiliencia ante Desastres - Itrend** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
   - 🌐 [https://guides.dataverse.org/en/latest/api/index.html](https://guides.dataverse.org/en/latest/api/index.html)
+  - 📜 [OpenAPI Spec](https://datospararesiliencia.cl/openapi?format=json)
   - 📝 Repositorio de datos abiertos sobre desastres naturales en Chile: sismos, tsunamis, incendios, volcanes, meteorología y vulnerabilidad (Harvard Dataverse). Endpoints públicos y autenticados con API key
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://datospararesiliencia.cl/api/search?q=sismo&type=dataset`](https://datospararesiliencia.cl/api/search?q=sismo&type=dataset) — Búsqueda pública de datasets. Parámetros: q, type, sort, order, fq, start, rows
@@ -449,19 +500,19 @@
   - 🌐 [https://datosabiertos.mineduc.cl/](https://datosabiertos.mineduc.cl/)
   - 📝 Plataforma de datos abiertos del Ministerio de Educación: 21+ conjuntos de datos sobre matrícula, docentes, establecimientos y sostenedores
   - **Endpoints:**
-    - ✅ `200` `XML` `GET` [`https://datosabiertos.mineduc.cl/`](https://datosabiertos.mineduc.cl/) — Bases de datos descargables: matrícula, docentes, establecimientos, asistentes de la educación
+    - ✅ `200` `HTML` `GET` [`https://datosabiertos.mineduc.cl/`](https://datosabiertos.mineduc.cl/) — Bases de datos descargables: matrícula, docentes, establecimientos, asistentes de la educación
 
 - **Superintendencia de Educación - Datos Abiertos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://www.supereduc.cl/datosabiertos/](https://www.supereduc.cl/datosabiertos/)
   - 📝 Repositorio de datos y estadísticas de la Superintendencia de Educación: denuncias, mediaciones, procesos administrativos sancionatorios
   - **Endpoints:**
-    - ✅ `200` `XML` `GET` [`https://www.supereduc.cl/datosabiertos/`](https://www.supereduc.cl/datosabiertos/) — Bases de datos descargables organizadas por año con esquemas de registros detallados
+    - ✅ `200` `HTML` `GET` [`https://www.supereduc.cl/datosabiertos/`](https://www.supereduc.cl/datosabiertos/) — Bases de datos descargables organizadas por año con esquemas de registros detallados
 
 - **Agencia de Calidad de la Educación - Bases de Datos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://informacionestadistica.agenciaeducacion.cl/](https://informacionestadistica.agenciaeducacion.cl/)
   - 📝 Bases de datos de resultados de acceso público de la Agencia de Calidad de la Educación
   - **Endpoints:**
-    - ✅ `200` `XML` `GET` [`https://informacionestadistica.agenciaeducacion.cl/`](https://informacionestadistica.agenciaeducacion.cl/) — Bases de datos de resultados educativos para descarga pública
+    - ✅ `200` `HTML` `GET` [`https://informacionestadistica.agenciaeducacion.cl/`](https://informacionestadistica.agenciaeducacion.cl/) — Bases de datos de resultados educativos para descarga pública
 
   [⬆ Volver al índice](#top)
 
@@ -482,7 +533,7 @@
 
 <a id="cat-maps"></a>
 
-### 🗺️ Geografía y Mapas (3 APIs)
+### 🗺️ Geografía y Mapas (5 APIs)
 
 **APIs geoespaciales, mapas y datos territoriales**
 
@@ -497,7 +548,7 @@
   - 🌐 [https://geoportal.cl/](https://geoportal.cl/)
   - 📝 Catálogo Nacional de Información Geoespacial del Estado de Chile. Servicios WMS/WFS de múltiples instituciones públicas
   - **Endpoints:**
-    - ✅ `200` `JSON` `GET` [`https://geoportal.cl/`](https://geoportal.cl/) — Acceso a metadatos y servicios geoespaciales del Estado
+    - ✅ `302` `redirect` `GET` [`https://geoportal.cl/`](https://geoportal.cl/) — Acceso a metadatos y servicios geoespaciales del Estado
 
 - **IDE Chile - Infraestructura de Datos Geoespaciales** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
   - 🌐 [https://www.ide.cl](https://www.ide.cl)
@@ -506,11 +557,28 @@
     - ✅ `200` `XML` `GET` [`https://geoportal.cl/csw?SERVICE=CSW&REQUEST=GetCapabilities`](https://geoportal.cl/csw?SERVICE=CSW&REQUEST=GetCapabilities) — Servicio OGC CSW del Catálogo Nacional de Información Geoespacial (pycsw). Responde XML con las operaciones GetCapabilities, GetRecords y GetRecordById
     - ✅ `200` `JSON` `GET` [`https://services6.arcgis.com/feQ9HId8vmgonvvD/ArcGIS/rest/services/CICLOV_validVisor_WFL1/FeatureServer?f=pjson`](https://services6.arcgis.com/feQ9HId8vmgonvvD/ArcGIS/rest/services/CICLOV_validVisor_WFL1/FeatureServer?f=pjson) — Capa de ejemplo del Catálogo Nacional de Información Geoespacial (ciclovías SECTRA). Metadata del FeatureServer en JSON
 
+- **MiCódigoPostal.Fun - Códigos Postales de Chile** ![Active](https://img.shields.io/badge/4_endpoints-active-brightgreen)
+  - 🌐 [https://micodigopostal.fun/developers/](https://micodigopostal.fun/developers/)
+  - 📜 [OpenAPI Spec](https://micodigopostal.fun/v1/openapi.json)
+  - 📝 API pública y gratuita de códigos postales de Chile por comuna, calle y número, con búsqueda inversa desde coordenadas y listado de regiones y comunas; sin API key
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://micodigopostal.fun/v1/openapi.json`](https://micodigopostal.fun/v1/openapi.json) — Especificación OpenAPI del servicio v1
+    - ✅ `200` `JSON` `GET` [`https://micodigopostal.fun/v1/regions`](https://micodigopostal.fun/v1/regions) — Regiones de Chile con sus comunas
+    - ✅ `200` `JSON` `GET` [`https://micodigopostal.fun/v1/postal-codes/search?commune=Nunoa`](https://micodigopostal.fun/v1/postal-codes/search?commune=Nunoa) — Código postal por comuna y, opcionalmente, calle y número (parámetros commune, street, number)
+    - ✅ `200` `JSON` `GET` [`https://micodigopostal.fun/v1/health`](https://micodigopostal.fun/v1/health) — Health check del servicio
+
+- **SUBTEL - Servicios Geoespaciales** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+  - 🌐 [https://licancabur.subtel.gob.cl/portal](https://licancabur.subtel.gob.cl/portal)
+  - 📝 Portal ArcGIS REST de la Subsecretaría de Telecomunicaciones con información geoespacial de infraestructura y cobertura de telecomunicaciones en Chile
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://licancabur.subtel.gob.cl/portal/sharing/rest/portals/self?f=json`](https://licancabur.subtel.gob.cl/portal/sharing/rest/portals/self?f=json) — Metadatos del portal ArcGIS (nombre, organización, servicios publicados)
+    - ✅ `200` `JSON` `GET` [`https://licancabur.subtel.gob.cl/portal/sharing/rest/search?q=*&f=json`](https://licancabur.subtel.gob.cl/portal/sharing/rest/search?q=*&f=json) — Búsqueda de capas, mapas y servicios publicados en el portal
+
   [⬆ Volver al índice](#top)
 
 <a id="cat-business"></a>
 
-### 💼 Negocios y Comercio (23 APIs)
+### 💼 Negocios y Comercio (27 APIs)
 
 **APIs de comercio, licitaciones, pagos y registro de empresas**
 
@@ -555,6 +623,7 @@
 
 - **Reqlut** ![paid](https://img.shields.io/badge/paid-red)
   - 🌐 [https://reqlut.com/api/v3/doc](https://reqlut.com/api/v3/doc)
+  - 📜 [OpenAPI Spec](https://reqlut.com/api/v3/doc.json)
   - 📝 API REST para integración con el ecosistema de empleabilidad universitaria Reqlut. Requiere API key para uso institucional
 
 - **feriados.io - Motor de Calendario Operativo LATAM** ![Active](https://img.shields.io/badge/6_endpoints-active-brightgreen) [![freemium](https://img.shields.io/badge/freemium-orange)](https://feriados.io/pricing)
@@ -572,7 +641,7 @@
   - 🌐 [https://www.simpleapi.cl/](https://www.simpleapi.cl/)
   - 📝 API REST y SDK .NET para integración con el SII: emisión de facturas, boletas, guías de despacho y cesiones. Gratuita hasta 500 req/mes
   - **Endpoints:**
-    - ✅ 🔑 `200` `JSON` `POST` [`https://www.simpleapi.cl/api/`](https://www.simpleapi.cl/api/) — Emisión de DTEs al SII. Requiere certificado digital y CAF autorizado
+    - ✅ 🔑 `403` `auth_required` `POST` [`https://www.simpleapi.cl/api/`](https://www.simpleapi.cl/api/) — Emisión de DTEs al SII. Requiere certificado digital y CAF autorizado
 
 - **SimpleFactura - API Facturación Electrónica** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
   - 🌐 [https://www.simplefactura.cl/soluciones/desarrolladores](https://www.simplefactura.cl/soluciones/desarrolladores)
@@ -602,7 +671,7 @@
   - 🌐 [https://apipay.cl/](https://apipay.cl/)
   - 📝 Startup chilena: orquestador de medios de pago, recargas telefónicas, criptomonedas y transferencias. API REST para integración
   - **Endpoints:**
-    - ✅ 🔑 `200` `JSON` `POST` [`https://api.apipay.cl/`](https://api.apipay.cl/) — Orquestador de pagos: múltiples medios de pago y transferencias
+    - ✅ 🔑 `404` `auth_required` `POST` [`https://api.apipay.cl/`](https://api.apipay.cl/) — Orquestador de pagos: múltiples medios de pago y transferencias
 
 - **Shinkansen Finance - Payouts API** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
   - 🌐 [https://shinkansen.finance/](https://shinkansen.finance/)
@@ -614,7 +683,7 @@
   - 🌐 [https://developers.payulatam.com/](https://developers.payulatam.com/)
   - 📝 API de procesamiento de pagos para Chile: tarjetas de crédito/débito, transferencias bancarias vía Khipu, y otros medios de pago
   - **Endpoints:**
-    - ✅ 🔑 `200` `JSON` `POST` [`https://sandbox.api.payulatam.com/payments-api/4.0/service/es/CHL`](https://sandbox.api.payulatam.com/payments-api/4.0/service/es/CHL) — Procesamiento de pagos: tarjetas, transferencias Khipu, y otros medios en Chile
+    - ✅ 🔑 `404` `auth_required` `POST` [`https://sandbox.api.payulatam.com/payments-api/4.0/service/es/CHL`](https://sandbox.api.payulatam.com/payments-api/4.0/service/es/CHL) — Procesamiento de pagos: tarjetas, transferencias Khipu, y otros medios en Chile
 
 - **Floid - API Registro Civil Chile** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
   - 🌐 [https://www.floid.io/servicios/api-registro-civil](https://www.floid.io/servicios/api-registro-civil)
@@ -624,9 +693,10 @@
 
 - **Impish API - Vigencia Documento Identidad** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![freemium](https://img.shields.io/badge/freemium-orange)
   - 🌐 [https://impishapi.com/vigencia-documento-identidad/](https://impishapi.com/vigencia-documento-identidad/)
+  - 📜 [OpenAPI Spec](https://impishapi.com/assets/downloads/regcivil.yml)
   - 📝 API SaaS para consultar vigencia de cédula de identidad o pasaporte chileno. Conexión directa con Registro Civil. CLP$5 por consulta, 10 gratis/hora
   - **Endpoints:**
-    - ✅ 🔑 `400` `JSON` `POST` [`https://regcivil.impish.top/query`](https://regcivil.impish.top/query) — Vigencia de cedula/pasaporte via POST (run + tipo y numero de documento). Key por correo; tier gratuito limita 10 req/hora por IP. Verificado manualmente: POST sin key devuelve 400 INVALID_PARAM
+    - ✅ 🔑 `404` `auth_required` `POST` [`https://regcivil.impish.top/query`](https://regcivil.impish.top/query) — Vigencia de cedula/pasaporte via POST (run + tipo y numero de documento). Key por correo; tier gratuito limita 10 req/hora por IP. Verificado manualmente: POST sin key devuelve 400 INVALID_PARAM
 
 - **Mercado Pago Chile - API de Pagos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![freemium](https://img.shields.io/badge/freemium-orange)
   - 🌐 [https://www.mercadopago.cl/developers/es](https://www.mercadopago.cl/developers/es)
@@ -642,6 +712,7 @@
 
 - **Tupana - API Facturación Electrónica SII** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
   - 🌐 [https://www.tupana.ai/api-factura](https://www.tupana.ai/api-factura)
+  - 📜 [OpenAPI Spec](https://docs.tupana.ai/api-reference/openapi-v2.json)
   - 📝 API REST que replica el facturador MiPyme del SII: emisión de facturas, boletas, notas de crédito y más. Multicredencial, webhooks, 100% programable
   - **Endpoints:**
     - ✅ 🔑 `404` `auth_required` `POST` [`https://api.tupana.ai/v1/`](https://api.tupana.ai/v1/) — Facturación electrónica al SII: emisión de DTEs, consultas y webhooks
@@ -661,6 +732,33 @@
     - ✅ 🔑 `401` `auth_required` `GET` [`https://api.facturador.pulsandotech.cl/api/public/v1/rcv`](https://api.facturador.pulsandotech.cl/api/public/v1/rcv) — Consulta y sincronización del Registro de Compras y Ventas desde el SII
     - ✅ 🔑 `404` `auth_required` `GET` [`https://api.facturador.pulsandotech.cl/api/public/v1/contribuyentes`](https://api.facturador.pulsandotech.cl/api/public/v1/contribuyentes) — Consulta de contribuyente en el padrón del SII
 
+- **SRE - Servicio de Registro de Empresas** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![freemium](https://img.shields.io/badge/freemium-orange)
+  - 🌐 [https://sre.cl](https://sre.cl)
+  - 📝 API pública de consulta de empresas chilenas por RUT con datos publicados por el SII (razón social, actividades económicas, resolución y giro), con token gratuito de 200 consultas diarias
+  - **Endpoints:**
+    - ✅ 🔑 `403` `auth_required` `GET` [`https://sre.cl/api/company_info?token=token_publico&rut=76883241-2&actualizado=False`](https://sre.cl/api/company_info?token=token_publico&rut=76883241-2&actualizado=False) — Consulta individual por RUT. El token se envía como query param. También admite POST para consultas masivas (hasta 100 RUTs) y búsqueda por razón social
+
+- **Jumpseller - API de E-commerce** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
+  - 🌐 [https://jumpseller.com/support/api/](https://jumpseller.com/support/api/)
+  - 📜 [OpenAPI Spec](https://api.jumpseller.com/swagger.json)
+  - 📝 API REST de la plataforma chilena de e-commerce Jumpseller para gestionar productos, pedidos, clientes, envíos y promociones; autenticación por API key o HTTP Basic
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://api.jumpseller.com/swagger.json`](https://api.jumpseller.com/swagger.json) — Especificación Swagger/OpenAPI de la API v1
+    - ✅ 🔑 `403` `auth_required` `GET` [`https://api.jumpseller.com/v1/products.json`](https://api.jumpseller.com/v1/products.json) — Productos de la tienda. Requiere login y API token (o api key en query param)
+
+- **Nubox - API de Facturación y Gestión** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
+  - 🌐 [https://developers.nubox.com/](https://developers.nubox.com/)
+  - 📝 API REST de Nubox para emisión de documentos tributarios electrónicos, compras, boletas y recaudación, orientada a contadores y PYMES chilenas
+  - **Endpoints:**
+    - ✅ 🔑 `403` `auth_required` `GET` [`https://api.pyme.nubox.com/nbxpymapi-environment-pyme/v1`](https://api.pyme.nubox.com/nbxpymapi-environment-pyme/v1) — Base URL de producción de la API Pyme. Requiere token de autenticación
+    - ✅ 🔑 `401` `auth_required` `GET` [`https://api.pyme.nubox.com/nbxpymapi-environment-pyme/v1/sales/`](https://api.pyme.nubox.com/nbxpymapi-environment-pyme/v1/sales/) — Listado y gestión de documentos de venta emitidos
+
+- **TeNotifico - Monitoreo de Normativa Chilena** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
+  - 🌐 [https://tenotifico.cl/api-docs](https://tenotifico.cl/api-docs)
+  - 📝 API REST para consultar desde software propio los temas monitoreados en SAG, Diario Oficial, Aduanas y SII, con historial y cambios detectados
+  - **Endpoints:**
+    - ✅ 🔑 `403` `auth_required` `GET` [`https://api.tenotifico.cl/v1`](https://api.tenotifico.cl/v1) — Base URL de la API. Requiere API key; la documentación está en tenotifico.cl/api-docs
+
   [⬆ Volver al índice](#top)
 
 <a id="cat-utilities"></a>
@@ -669,11 +767,11 @@
 
 **APIs de servicios básicos, energía y telecomunicaciones**
 
-- **DGA - Red Hidrométrica Nacional** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
+- **DGA - Red Hidrométrica Nacional** 
   - 🌐 [https://dga.mop.gob.cl/servicios-de-informacion](https://dga.mop.gob.cl/servicios-de-informacion)
   - 📝 Servicio de mapas ArcGIS de la Dirección General de Aguas con estaciones fluviométricas y niveles de alerta de caudales, actualizado cada 15-60 minutos. Sin autenticación
   - **Endpoints:**
-    - ✅ `200` `JSON` `GET` [`https://rest-sit.mop.gob.cl/arcgis/rest/services/DGA/ALERTAS/MapServer/0/query?where=1%3D1&returnCountOnly=true&f=pjson`](https://rest-sit.mop.gob.cl/arcgis/rest/services/DGA/ALERTAS/MapServer/0/query?where=1%3D1&returnCountOnly=true&f=pjson) — Conteo de estaciones fluviométricas con nivel de alerta. Acepta parámetros where, outFields y returnGeometry para consultas completas
+    - ❌ `0` `error` `GET` [`https://rest-sit.mop.gob.cl/arcgis/rest/services/DGA/ALERTAS/MapServer/0/query?where=1%3D1&returnCountOnly=true&f=pjson`](https://rest-sit.mop.gob.cl/arcgis/rest/services/DGA/ALERTAS/MapServer/0/query?where=1%3D1&returnCountOnly=true&f=pjson) — Conteo de estaciones fluviométricas con nivel de alerta. Acepta parámetros where, outFields y returnGeometry para consultas completas
 
 - **Coordinador Eléctrico Nacional** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://portal.api.coordinador.cl/](https://portal.api.coordinador.cl/)
@@ -693,9 +791,9 @@
   - 🌐 [https://eew.csn.uchile.cl/](https://eew.csn.uchile.cl/)
   - 📝 API FDSN Web Services del Centro Sismológico Nacional con datos sísmicos en tiempo real, estaciones y disponibilidad
   - **Endpoints:**
-    - ✅ `200` `XML` `GET` [`https://eew.csn.uchile.cl/fdsnws/station/1/`](https://eew.csn.uchile.cl/fdsnws/station/1/) — Información de estaciones sismológicas de la red del CSN vía FDSNWS
-    - ✅ `200` `XML` `GET` [`https://eew.csn.uchile.cl/fdsnws/dataselect/1/`](https://eew.csn.uchile.cl/fdsnws/dataselect/1/) — Descarga de datos sísmicos en formato MiniSEED vía FDSNWS
-    - ✅ `200` `XML` `GET` [`https://eew.csn.uchile.cl/fdsnws/availability/1/`](https://eew.csn.uchile.cl/fdsnws/availability/1/) — Disponibilidad de datos sísmicos por estación vía FDSNWS
+    - ✅ `200` `HTML` `GET` [`https://eew.csn.uchile.cl/fdsnws/station/1/`](https://eew.csn.uchile.cl/fdsnws/station/1/) — Información de estaciones sismológicas de la red del CSN vía FDSNWS
+    - ✅ `200` `HTML` `GET` [`https://eew.csn.uchile.cl/fdsnws/dataselect/1/`](https://eew.csn.uchile.cl/fdsnws/dataselect/1/) — Descarga de datos sísmicos en formato MiniSEED vía FDSNWS
+    - ✅ `200` `HTML` `GET` [`https://eew.csn.uchile.cl/fdsnws/availability/1/`](https://eew.csn.uchile.cl/fdsnws/availability/1/) — Disponibilidad de datos sísmicos por estación vía FDSNWS
 
 - **XORCL - API Sismología** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
   - 🌐 [https://github.com/xorcl/api-sismo](https://github.com/xorcl/api-sismo)
@@ -721,7 +819,7 @@
 
 <a id="cat-community"></a>
 
-### 🤝 Comunidad y Otros (3 APIs)
+### 🤝 Comunidad y Otros (4 APIs)
 
 **APIs comunitarias, adopción animal, feriados y utilidades varias**
 
@@ -737,7 +835,7 @@
   - **Endpoints:**
     - ✅ `301` `redirect` `GET` [`https://api.boostr.cl/`](https://api.boostr.cl/) — Múltiples APIs de uso libre
     - ✅ 🔑 `403` `auth_required` `GET` [`https://api.boostr.cl/vehicle/{patente}.json`](https://api.boostr.cl/vehicle/{patente}.json) — Información del vehículo: marca, modelo, año, motor, transmisión, tipo combustible
-    - ✅ `200` `JSON` `GET` [`https://api.boostr.cl/holidays.json`](https://api.boostr.cl/holidays.json) — Todos los días feriados del año actual en Chile
+    - ✅ `403` `auth_required` `GET` [`https://api.boostr.cl/holidays.json`](https://api.boostr.cl/holidays.json) — Todos los días feriados del año actual en Chile
     - ✅ `403` `auth_required` `GET` [`https://api.boostr.cl/sismos.json`](https://api.boostr.cl/sismos.json) — Información sísmológica reciente de Chile. Fuente: sismologia.cl
     - ✅ `403` `auth_required` `GET` [`https://api.boostr.cl/rut/{rut}.json`](https://api.boostr.cl/rut/{rut}.json) — Validación de RUT chileno con dígito verificador
 
@@ -751,6 +849,14 @@
     - ✅ `200` `JSON` `GET` [`https://api.gael.cloud/general/public/sismos`](https://api.gael.cloud/general/public/sismos) — Últimos sismos registrados en Chile. Fuente: CSN
     - ✅ `200` `JSON` `GET` [`https://api.gael.cloud/general/public/previred/082025`](https://api.gael.cloud/general/public/previred/082025) — Indicadores Previred para cálculo de remuneraciones. Parámetro: periodo en formato MMAAAA (ej: 082025)
     - ✅ `200` `JSON` `GET` [`https://api.gael.cloud/general/public/impunico/082025`](https://api.gael.cloud/general/public/impunico/082025) — Tablas de impuesto único 2da categoría. Parámetro: periodo en formato MMAAAA (ej: 082025)
+
+- **COCHID - Compañía Chilena de Inteligencia de Datos** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+  - 🌐 [https://datos.cochid.cl/catalogo](https://datos.cochid.cl/catalogo)
+  - 📜 [OpenAPI Spec](https://datos.cochid.cl/api/openapi.json)
+  - 📝 API pública en JSON, sin registro, que normaliza más de 130 conjuntos de datos públicos chilenos (Banco Central, DIPRES, elecciones, salud, etc.) con límite de 120 consultas por minuto
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://datos.cochid.cl/api/openapi.json`](https://datos.cochid.cl/api/openapi.json) — Especificación OpenAPI 3 con todas las rutas y parámetros de la API
+    - ✅ `200` `JSON` `GET` [`https://datos.cochid.cl/api/coverage/`](https://datos.cochid.cl/api/coverage/) — Cobertura y estado de los conjuntos de datos cargados
 
   [⬆ Volver al índice](#top)
 

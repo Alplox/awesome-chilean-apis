@@ -6,7 +6,7 @@
 
 Directorio curado de APIs chilenas públicas y privadas, con endpoints verificados, health checks automáticos y documentación centralizada.
 
-**Snapshot actual:** 90 APIs · 183 endpoints · 182 activos ✅ · 1 rotos ❌ · 0 offline 📡
+**Snapshot actual:** 103 APIs · 209 endpoints · 205 activos ✅ · 2 rotos ❌ · 2 offline 📡
 
 ## 📁 Estructura del repositorio
 
@@ -168,18 +168,18 @@ documentación que exige registro, acceso por correo, endpoints caídos, etc.
 
 | Categoría | Clave (`category`) | APIs |
 |-----------|--------------------|------|
-| 🏛️ Gobierno y Datos Públicos | `government` | 19 |
-| 💰 Finanzas e Impuestos | `finance` | 18 |
+| 🏛️ Gobierno y Datos Públicos | `government` | 22 |
+| 💰 Finanzas e Impuestos | `finance` | 20 |
 | 🚌 Transporte y Tránsito | `transport` | 9 |
-| 🌤️ Clima y Meteorología | `weather` | 1 |
+| 🌤️ Clima y Meteorología | `weather` | 2 |
 | 🌿 Medio Ambiente | `environment` | 4 |
 | 📚 Educación | `education` | 3 |
 | 🏥 Salud | `health` | 1 |
-| 🗺️ Geografía y Mapas | `maps` | 3 |
-| 💼 Negocios y Comercio | `business` | 23 |
+| 🗺️ Geografía y Mapas | `maps` | 5 |
+| 💼 Negocios y Comercio | `business` | 27 |
 | 🔧 Servicios Básicos | `utilities` | 2 |
 | 📢 Alertas y Notificaciones | `notifications` | 4 |
-| 🤝 Comunidad y Otros | `community` | 3 |
+| 🤝 Comunidad y Otros | `community` | 4 |
 
 ## 🌐 Regiones disponibles
 

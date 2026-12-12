@@ -306,5 +306,185 @@
     "description": "Servicio ArcGIS del SEA con la localización de proyectos EIA y DIA (capas ProyectosSEIA/EIA/DIA)",
     "reason": "Endpoint real pero con token restringido: responde 499 Token Required y no hay vía pública para obtener token (el /tokens/ exige usuario autorizado). Los datos se descargan desde la app web en CSV/KMZ/XLS",
     "endpoints": []
+  },
+  {
+    "id": "cryptomkt",
+    "name": "CryptoMKT - Exchange de Criptomonedas",
+    "url": "https://api.exchange.cryptomkt.com",
+    "category": "finance",
+    "description": "Exchange chileno de criptomonedas con API REST pública de mercado y trading.",
+    "reason": "El host de la API (api.exchange.cryptomkt.com) no resuelve DNS desde la red de verificación; api.cryptomkt.com solo redirige ahí. Re-chequear cuando el DNS esté disponible.",
+    "endpoints": [
+      {
+        "id": "cryptomkt-api",
+        "name": "API REST",
+        "url": "https://api.exchange.cryptomkt.com",
+        "method": "GET",
+        "auth": "none",
+        "format": "JSON",
+        "description": "API pública de mercado y trading del exchange",
+        "status": "offline",
+        "last_status_code": 0,
+        "last_response_format": "error",
+        "last_checked": "2026-12-12T21:10:55.618Z",
+        "last_error": "getaddrinfo ENOTFOUND"
+      }
+    ]
+  },
+  {
+    "id": "orionx",
+    "name": "OrionX - Exchange de Activos Digitales",
+    "url": "https://docs.orionx.com",
+    "category": "finance",
+    "description": "Exchange chileno de criptomonedas con API GraphQL documentada para trading y pagos.",
+    "reason": "El host GraphQL api2.orionx.com no resuelve DNS desde la red de verificación; la documentación existe en docs.orionx.com.",
+    "endpoints": [
+      {
+        "id": "orionx-graphql",
+        "name": "API GraphQL",
+        "url": "https://api2.orionx.com/graphql",
+        "method": "GET",
+        "auth": "api-key",
+        "format": "JSON",
+        "description": "Endpoint GraphQL del exchange",
+        "status": "offline",
+        "last_status_code": 0,
+        "last_response_format": "error",
+        "last_checked": "2026-12-12T21:10:55.618Z",
+        "last_error": "getaddrinfo ENOTFOUND"
+      }
+    ]
+  },
+  {
+    "id": "firmagob",
+    "name": "FirmaGob - Firma Electrónica Avanzada",
+    "url": "https://firma.digital.gob.cl",
+    "category": "government",
+    "description": "Firma electrónica avanzada del Estado de Chile con API de integración para instituciones.",
+    "reason": "La API es para instituciones del Estado y no hay endpoint público consumible sin convenio; solo se publica el manual de integración.",
+    "endpoints": []
+  },
+  {
+    "id": "pjud",
+    "name": "Poder Judicial - Consulta de Causas",
+    "url": "https://www.pjud.cl",
+    "category": "government",
+    "description": "Consulta pública de causas judiciales de Chile.",
+    "reason": "Sin API oficial documentada; la consulta web exige captcha. Las APIs de terceros (Nexulex, Khipu) son comerciales.",
+    "endpoints": []
+  },
+  {
+    "id": "contraloria",
+    "name": "Contraloría General de la República - Datos Abiertos",
+    "url": "https://contraloria.cl/multisite/datos-abiertos",
+    "category": "government",
+    "description": "Datos abiertos de la gestión institucional de la Contraloría (dictámenes, informes, obras).",
+    "reason": "El portal publica datos y descargas pero no una API REST documentada; solo hay servicios de terceros.",
+    "endpoints": []
+  },
+  {
+    "id": "sag",
+    "name": "SAG - Servicio Agrícola y Ganadero",
+    "url": "https://www.sag.gob.cl",
+    "category": "government",
+    "description": "Registros fitosanitarios y pecuarios, trazabilidad animal (SIPEC) y cuarentenas de Chile.",
+    "reason": "SIPECweb y los registros oficiales requieren autenticación; no hay API pública documentada.",
+    "endpoints": []
+  },
+  {
+    "id": "aduanas",
+    "name": "Servicio Nacional de Aduanas",
+    "url": "https://www.aduana.cl",
+    "category": "government",
+    "description": "Servicios web de Aduanas para declaraciones y trámites de comercio exterior (SICEX/DIPS).",
+    "reason": "Los web services SOAP requieren certificado digital y autorización; no hay endpoints públicos GET documentados.",
+    "endpoints": []
+  },
+  {
+    "id": "spensiones",
+    "name": "Superintendencia de Pensiones",
+    "url": "https://www.spensiones.cl",
+    "category": "finance",
+    "description": "Estadísticas y bases de datos del sistema de pensiones, AFP y seguros de cesantía.",
+    "reason": "Sin API pública documentada; las bases se publican como descargas CSV/XML.",
+    "endpoints": []
+  },
+  {
+    "id": "shoa",
+    "name": "SHOA - Servicio Hidrográfico y Oceanográfico",
+    "url": "https://www.shoa.cl",
+    "category": "environment",
+    "description": "Pronósticos de mareas, nivel del mar y datos oceanográficos de Chile.",
+    "reason": "Los datos se publican en páginas HTML y publicaciones; no hay API REST documentada.",
+    "endpoints": []
+  },
+  {
+    "id": "defontana",
+    "name": "Defontana - API ERP",
+    "url": "https://api-doc.defontana.com",
+    "category": "business",
+    "description": "API REST del ERP chileno Defontana para contabilidad, ventas, compras y documentos tributarios.",
+    "reason": "La especificación OpenAPI (api.defontana.com/swagger/v1/swagger.json) responde HTTP 502; solo la documentación HTML está disponible.",
+    "endpoints": [
+      {
+        "id": "defontana-swagger",
+        "name": "Especificación OpenAPI",
+        "url": "https://api.defontana.com/swagger/v1/swagger.json",
+        "method": "GET",
+        "auth": "none",
+        "format": "JSON",
+        "description": "Especificación OpenAPI de la API principal",
+        "status": "broken",
+        "last_status_code": 502,
+        "last_response_format": "error",
+        "last_checked": "2026-12-12T21:10:55.618Z",
+        "last_error": "HTTP 502"
+      }
+    ]
+  },
+  {
+    "id": "bancoestado",
+    "name": "BancoEstado - Open Banking",
+    "url": "https://www.bancoestado.cl",
+    "category": "finance",
+    "description": "Cuentas y movimientos de BancoEstado vía APIs bancarias.",
+    "reason": "Sin portal de desarrolladores público propio; el acceso se ofrece mediante agregadores como Khipu y Tupana.",
+    "endpoints": []
+  },
+  {
+    "id": "siss",
+    "name": "SISS - Superintendencia de Servicios Sanitarios",
+    "url": "https://datos.siss.cl",
+    "category": "utilities",
+    "description": "Datos abiertos sanitarios: calidad del agua, coberturas, sanciones y planes de desarrollo.",
+    "reason": "El portal de datos no expone una API JSON (sin CKAN/REST); los datos se descargan desde el sitio.",
+    "endpoints": []
+  },
+  {
+    "id": "fonasa-datos-abiertos",
+    "name": "FONASA - Datos Abiertos",
+    "url": "https://datosabiertos.fonasa.cl",
+    "category": "health",
+    "description": "Estadísticas de beneficiarios, cotizantes, prestaciones y financiamiento del seguro público.",
+    "reason": "Portal WordPress con datasets descargables; no hay API de datos documentada (solo la API del CMS).",
+    "endpoints": []
+  },
+  {
+    "id": "sec-puntos-carga",
+    "name": "SEC - Puntos de Carga Eléctricos",
+    "url": "https://www.sec.cl",
+    "category": "utilities",
+    "description": "Datos de la red pública de carga para vehículos eléctricos.",
+    "reason": "La SEC anunció una API pública de puntos de carga pero aún no está publicada.",
+    "endpoints": []
+  },
+  {
+    "id": "diario-oficial",
+    "name": "Diario Oficial de la República de Chile",
+    "url": "https://www.diariooficial.interior.gob.cl",
+    "category": "government",
+    "description": "Publicación oficial de leyes, decretos, avisos y sociedades constituidas, modificadas o disueltas.",
+    "reason": "Sin API oficial documentada; consulta web y verificación por CVE, con descargas PDF/ZIP. Existen servicios de terceros (Better Llama, CheckAuditor).",
+    "endpoints": []
   }
 ]
