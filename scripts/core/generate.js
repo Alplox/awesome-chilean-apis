@@ -7,6 +7,7 @@ import {
   ALLOWED_AUTH,
   ALLOWED_FORMATS,
   ALLOWED_PRICING,
+  ALLOWED_TYPES,
 } from '../../lib/api-utils.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -46,19 +47,23 @@ function formatAllowed(values) {
  * Calcula estadísticas agregadas del directorio para el snapshot.
  *
  * @param {{ apis: any[] }} database Base de datos completa.
- * @returns {{ totalApis: number, totalEndpoints: number, activeEndpoints: number, brokenEndpoints: number, offlineEndpoints: number, byCategory: Map<string, { apis: number, endpoints: number, active: number }> }}
+ * @returns {{ totalApis: number, typeCounts: { api: number, dataset: number, portal: number }, totalEndpoints: number, activeEndpoints: number, brokenEndpoints: number, offlineEndpoints: number, byCategory: Map<string, { apis: number, others: number, endpoints: number, active: number }> }}
  *   Totales globales y desglose por categoría.
  */
 function computeStats(database) {
-  /** @type {Map<string, { apis: number, endpoints: number, active: number }>} */
+  /** @type {Map<string, { apis: number, others: number, endpoints: number, active: number }>} */
   const byCategory = new Map();
+  const typeCounts = { api: 0, dataset: 0, portal: 0 };
   let activeEndpoints = 0;
   let brokenEndpoints = 0;
   let offlineEndpoints = 0;
 
   for (const api of database.apis) {
-    const entry = byCategory.get(api.category) || { apis: 0, endpoints: 0, active: 0 };
-    entry.apis++;
+    const type = normalizeType(api);
+    typeCounts[type]++;
+    const entry = byCategory.get(api.category) || { apis: 0, others: 0, endpoints: 0, active: 0 };
+    if (type === 'api') entry.apis++;
+    else entry.others++;
     for (const ep of api.endpoints) {
       entry.endpoints++;
       if (ep.status === 'active') {
@@ -74,13 +79,27 @@ function computeStats(database) {
   }
 
   return {
-    totalApis: database.apis.length,
+    totalApis: typeCounts.api,
+    typeCounts,
     totalEndpoints: database.apis.reduce((s, a) => s + a.endpoints.length, 0),
     activeEndpoints,
     brokenEndpoints,
     offlineEndpoints,
     byCategory,
   };
+}
+
+/**
+ * Formatea un resumen legible de entradas por tipo, omitiendo los tipos vacíos.
+ *
+ * @param {{ api: number, dataset: number, portal: number }} typeCounts Conteo por tipo.
+ * @returns {string} Resumen tipo ``24 APIs · 2 datasets · 5 portales``.
+ */
+function formatTypeSummary(typeCounts) {
+  const parts = [`${typeCounts.api} ${typeCounts.api === 1 ? 'API' : 'APIs'}`];
+  if (typeCounts.dataset) parts.push(`${typeCounts.dataset} ${typeCounts.dataset === 1 ? 'dataset' : 'datasets'}`);
+  if (typeCounts.portal) parts.push(`${typeCounts.portal} ${typeCounts.portal === 1 ? 'portal' : 'portales'}`);
+  return parts.join(' · ');
 }
 
 /** Descripción semántica de cada estado posible de un endpoint. */
@@ -91,6 +110,47 @@ const STATUS_DESCRIPTIONS = {
   offline: 'Host inaccesible: DNS no resuelve o conexión rechazada',
   endpoint_empty: 'Responde 2xx pero sin contenido',
 };
+
+/**
+ * Metadatos de presentación por forma de acceso (`type`).
+ * Separa el eje "cómo se accede" del eje temático (`category`).
+ */
+const ENTRY_TYPES = {
+  api: {
+    label: 'APIs pendientes de endpoint',
+    short: 'APIs',
+    emoji: '🔌',
+    order: 1,
+    color: 'lightgrey',
+    description: 'APIs reales o anunciadas sin endpoint público verificable: requieren credenciales o convenio, o su host está caído.',
+  },
+  dataset: {
+    label: 'Datasets descargables',
+    short: 'datasets',
+    emoji: '📦',
+    order: 2,
+    color: 'teal',
+    description: 'Sitios que publican datos como archivos descargables (CSV, XLSX, ZIP) sin una API REST documentada.',
+  },
+  portal: {
+    label: 'Portales de datos',
+    short: 'portales',
+    emoji: '🗂️',
+    order: 3,
+    color: 'purple',
+    description: 'Catálogos o portales HTML con información y datos, pero sin un endpoint de API verificable.',
+  },
+};
+
+/**
+ * Normaliza el `type` de una entrada, usando `api` como valor por defecto.
+ *
+ * @param {any} entry Entrada de la base de datos o del watchlist.
+ * @returns {'api'|'dataset'|'portal'} Tipo normalizado.
+ */
+function normalizeType(entry) {
+  return entry && ENTRY_TYPES[entry.type] ? entry.type : 'api';
+}
 
 /**
  * Regenera AGENTS.md con la estructura actual del repositorio,
@@ -116,7 +176,7 @@ function updateAgentsMd(tree, database, categories) {
     '',
     'Directorio curado de APIs chilenas públicas y privadas, con endpoints verificados, health checks automáticos y documentación centralizada.',
     '',
-    `**Snapshot actual:** ${stats.totalApis} APIs · ${stats.totalEndpoints} endpoints · ${stats.activeEndpoints} activos ✅ · ${stats.brokenEndpoints} rotos ❌ · ${stats.offlineEndpoints} offline 📡`,
+    `**Snapshot actual:** ${formatTypeSummary(stats.typeCounts)} · ${stats.totalEndpoints} endpoints · ${stats.activeEndpoints} activos ✅ · ${stats.brokenEndpoints} rotos ❌ · ${stats.offlineEndpoints} offline 📡`,
     '',
     '## 📁 Estructura del repositorio',
     '',
@@ -136,7 +196,7 @@ function updateAgentsMd(tree, database, categories) {
     'pnpm validate ───────► health checks HTTP; actualiza status/last_checked en la DB',
     '        │',
     '        ▼',
-    'pnpm generate ───────► regenera README.md y este archivo (AGENTS.md)',
+    'pnpm generate ───────► regenera README.md, listados, watchlist.md y este archivo (AGENTS.md)',
     '```',
     '',
     '- El CI (`.github/workflows/validate.yml`) ejecuta `validate:json` + `generate` y falla si hay cambios sin regenerar.',
@@ -146,7 +206,7 @@ function updateAgentsMd(tree, database, categories) {
     '',
     '| Comando | Descripción |',
     '|---------|-------------|',
-    '| `pnpm generate` | Regenera README.md, los listados por categoría en `dist/readme/categories/` y AGENTS.md desde `apis-database.json` + `categories.json` |',
+    '| `pnpm generate` | Regenera README.md, los listados por categoría en `dist/readme/categories/`, el listado del watchlist en `dist/readme/watchlist.md` y AGENTS.md desde `apis-database.json` + `watchlist.json` + `categories.json` |',
     '| `pnpm validate` | Health checks de los endpoints; con `--update` persiste resultados en la DB |',
     '| `pnpm validate:json` | Valida estructura de database + watchlist + categorías + regiones. Exit 1 si hay errores |',
     '| `pnpm find:duplicates` | Detecta IDs/URLs duplicados en database y watchlist (y cruces entre ambos). Exit 1 si encuentra |',
@@ -209,6 +269,7 @@ function updateAgentsMd(tree, database, categories) {
     `| \`format\` | ${formatAllowed(ALLOWED_FORMATS)} |`,
     `| \`pricing\` | ${formatAllowed(ALLOWED_PRICING)} |`,
     `| \`status\` | ${formatAllowed(ALLOWED_STATUSES)} |`,
+    `| \`type\` | ${formatAllowed(ALLOWED_TYPES)} (opcional, default \`api\`) |`,
     '',
     '**Significado de cada estado (`status`):**',
     '',
@@ -218,10 +279,12 @@ function updateAgentsMd(tree, database, categories) {
     '',
     '> Los IDs (`id` de API y de endpoint) deben ser únicos y en kebab-case.',
     '',
-    '## 🗂️ Cómo proponer una API (watchlist)',
+    '## 🗂️ Cómo proponer una entrada (watchlist)',
     '',
-    'Usa `watchlist.json` cuando la API/sitio **no tiene un endpoint público verificado**:',
-    'documentación que exige registro, acceso por correo, endpoints caídos, etc.',
+    'Usa `watchlist.json` cuando el recurso **no tenga nada consumible verificado**: endpoints caídos,',
+    'acceso solo por registro/correo/convenio, documentación sin servicio, etc. Los datasets y portales',
+    'con sitio público viven en `apis-database.json` con su `type`, aunque no tengan endpoint de API.',
+    'El watchlist se publica en `dist/readme/watchlist.md` agrupado por `type`.',
     '',
     '### Formato de entrada en watchlist.json',
     '',
@@ -238,6 +301,7 @@ function updateAgentsMd(tree, database, categories) {
     '```',
     '',
     '- El campo `reason` es **obligatorio** y debe explicar qué falta para promocionarla.',
+    '- El campo opcional `type` distingue la forma de acceso: `api` (default), `dataset` (archivos descargables) o `portal` (catálogo HTML). No reemplaza a `category`, que sigue siendo el eje temático.',
     '- Cuando exista un endpoint verificado, mueve la entrada a `apis-database.json` y elimínala del watchlist.',
     '- `pnpm find:duplicates` detecta entradas presentes en ambos archivos a la vez.',
     '',
@@ -307,7 +371,7 @@ function buildTree(dir, prefix = '') {
 function getDescription(name) {
   const descs = {
     'apis-database.json': '  ← Base de datos central de APIs (NO EDITABLE MANUALMENTE)',
-    'watchlist.json': '  ← APIs candidatas sin endpoints verificados',
+    'watchlist.json': '  ← Entradas pendientes sin nada válido verificado',
     'categories.json': '  ← Definición de categorías con slugs',
     'regions.json': '  ← Regiones de Chile',
     'cities.json': '  ← Ciudades por región',
@@ -318,7 +382,8 @@ function getDescription(name) {
     categories: '  ← Listados completos por categoría',
     'CONTRIBUTING.md': '  ← Guía de contribución',
     'CODE_OF_CONDUCT.md': '  ← Código de conducta',
-    'generate.js': '  ← Genera README.md y actualiza AGENTS.md',
+    'generate.js': '  ← Genera README, listados y watchlist; actualiza AGENTS.md',
+    'watchlist.md': '  ← Entradas sin endpoint verificado (generado)',
     'validate_apis.js': '  ← Health checks de endpoints',
     'validate-json.js': '  ← Valida estructura JSON (CI)',
     'find-duplicates.js': '  ← Detecta IDs/URLs duplicados',
@@ -365,6 +430,26 @@ function writeDoc(path, content) {
 }
 
 /**
+ * Renderiza las líneas Markdown de un listado de endpoints con su estado.
+ *
+ * @param {any[]} endpoints Endpoints a renderizar.
+ * @param {string} [indent='    '] Sangría inicial de cada línea.
+ * @returns {string[]} Líneas Markdown.
+ */
+function renderEndpointLines(endpoints, indent = '    ') {
+  const lines = [];
+  for (const ep of endpoints) {
+    const statusIcon = ep.status === 'active' ? '✅' : ep.status === 'stale' ? '⚠️' : '❌';
+    const authTag = ep.auth && ep.auth !== 'none' ? ' 🔑' : '';
+    const codeTag = ep.last_status_code !== null && ep.last_status_code !== undefined ? ` \`${ep.last_status_code}\`` : '';
+    const formatTag = ep.last_response_format && ep.last_response_format !== 'null' ? ` \`${ep.last_response_format}\`` : '';
+    const epDesc = ep.description ? ` — ${ep.description}` : '';
+    lines.push(`${indent}- ${statusIcon}${authTag}${codeTag}${formatTag} \`${ep.method}\` [\`${ep.url}\`](${ep.url})${epDesc}`);
+  }
+  return lines;
+}
+
+/**
  * Renderiza el bloque Markdown de una API (badges, enlaces, descripción y endpoints).
  *
  * @param {any} api Entrada de API de la base de datos.
@@ -377,6 +462,12 @@ function renderApiEntry(api) {
 
   if (apiActiveEndpoints > 0) {
     badges.push(`![Active](${`https://img.shields.io/badge/${apiActiveEndpoints}_endpoints-active-brightgreen`})`);
+  }
+
+  const type = normalizeType(api);
+  if (type !== 'api') {
+    const meta = ENTRY_TYPES[type];
+    badges.push(`![${type}](https://img.shields.io/badge/${type}-${meta.color})`);
   }
 
   if (api.pricing && api.pricing !== 'free') {
@@ -397,19 +488,75 @@ function renderApiEntry(api) {
   }
   lines.push(`  - 📝 ${api.description}`);
 
-  if (api.endpoints.length > 0) {
+  if (api.endpoints.length === 0) {
+    if (type === 'dataset') lines.push('  - 📥 Datos descargables desde el sitio (sin endpoint de API)');
+    else if (type === 'portal') lines.push('  - 🗂️ Catálogo web con datos (sin endpoint de API)');
+  } else {
     lines.push('  - **Endpoints:**');
-    for (const ep of api.endpoints) {
-      const statusIcon = ep.status === 'active' ? '✅' : ep.status === 'stale' ? '⚠️' : '❌';
-      const authTag = ep.auth && ep.auth !== 'none' ? ' 🔑' : '';
-      const codeTag = ep.last_status_code !== null && ep.last_status_code !== undefined ? ` \`${ep.last_status_code}\`` : '';
-      const formatTag = ep.last_response_format && ep.last_response_format !== 'null' ? ` \`${ep.last_response_format}\`` : '';
-      const epDesc = ep.description ? ` — ${ep.description}` : '';
-      lines.push(`    - ${statusIcon}${authTag}${codeTag}${formatTag} \`${ep.method}\` [\`${ep.url}\`](${ep.url})${epDesc}`);
-    }
+    lines.push(...renderEndpointLines(api.endpoints));
   }
 
   return lines;
+}
+
+/**
+ * Renderiza el documento Markdown del watchlist (entradas sin endpoint verificado),
+ * agrupadas por forma de acceso (`type`) para no confundir APIs caídas con datasets
+ * o portales que sí ofrecen datos.
+ *
+ * @param {any[]} watchlist Entradas del watchlist.
+ * @param {Record<string, { label: string }>} categories Categorías definidas.
+ * @returns {string} Documento Markdown terminado en salto de línea.
+ */
+function renderWatchlistDoc(watchlist, categories) {
+  /** @type {Map<string, any[]>} */
+  const grouped = new Map();
+  for (const entry of watchlist) {
+    const type = normalizeType(entry);
+    if (!grouped.has(type)) grouped.set(type, []);
+    grouped.get(type).push(entry);
+  }
+
+  const typesOrdered = Object.entries(ENTRY_TYPES).sort((a, b) => a[1].order - b[1].order);
+  const lines = [];
+
+  lines.push('<a id="watchlist"></a>');
+  lines.push('');
+  lines.push(`# 🗂️ Sin endpoint verificado (${watchlist.length} entradas)`);
+  lines.push('');
+  lines.push('[⬅ Volver al índice](../../../README.md)');
+  lines.push('');
+  lines.push('Sitios y servicios **útiles** que todavía no cumplen el estándar de la base de datos: no tienen un endpoint de API público y verificable. Se listan para no perderlos de vista; cuando aparezca uno se promueven a `apis-database.json`.');
+  lines.push('');
+  lines.push(typesOrdered
+    .filter(([type]) => grouped.has(type))
+    .map(([type, meta]) => `${meta.emoji} ${grouped.get(type).length} ${meta.short}`)
+    .join(' · '));
+  lines.push('');
+
+  for (const [type, meta] of typesOrdered) {
+    const entries = grouped.get(type);
+    if (!entries || entries.length === 0) continue;
+    lines.push(`## ${meta.emoji} ${meta.label} (${entries.length})`);
+    lines.push('');
+    lines.push(meta.description);
+    lines.push('');
+    for (const entry of entries) {
+      const cat = categories[entry.category];
+      lines.push(`- **${entry.name}**${cat ? ` · ${cat.label}` : ''}`);
+      lines.push(`  - 🌐 [${entry.url}](${entry.url})`);
+      lines.push(`  - 📝 ${entry.description}`);
+      lines.push(`  - ⏳ ${entry.reason}`);
+      if (Array.isArray(entry.endpoints) && entry.endpoints.length > 0) {
+        lines.push('  - **Endpoints conocidos:**');
+        lines.push(...renderEndpointLines(entry.endpoints));
+      }
+    }
+    lines.push('');
+  }
+
+  lines.push('[⬆ Volver al índice](../../../README.md)');
+  return lines.join('\n') + '\n';
 }
 
 /**
@@ -422,18 +569,24 @@ function renderApiEntry(api) {
  */
 function renderCategoryDoc(key, cat, apiList) {
   const endpointCount = apiList.reduce((sum, api) => sum + api.endpoints.length, 0);
+  const typeCounts = { api: 0, dataset: 0, portal: 0 };
+  for (const api of apiList) typeCounts[normalizeType(api)]++;
+  const ordered = [
+    ...apiList.filter((api) => normalizeType(api) === 'api'),
+    ...apiList.filter((api) => normalizeType(api) !== 'api'),
+  ];
   const lines = [];
 
   lines.push(`<a id="cat-${key}"></a>`);
   lines.push('');
-  lines.push(`# ${cat.label} (${apiList.length} ${apiList.length === 1 ? 'API' : 'APIs'}, ${endpointCount} ${endpointCount === 1 ? 'endpoint' : 'endpoints'})`);
+  lines.push(`# ${cat.label} (${formatTypeSummary(typeCounts)} · ${endpointCount} ${endpointCount === 1 ? 'endpoint' : 'endpoints'})`);
   lines.push('');
   lines.push('[⬅ Volver al índice](../../../README.md)');
   lines.push('');
   lines.push(`**${cat.description}**`);
   lines.push('');
 
-  for (const api of apiList) {
+  for (const api of ordered) {
     lines.push(...renderApiEntry(api));
     lines.push('');
   }
@@ -450,11 +603,14 @@ function renderCategoryDoc(key, cat, apiList) {
  *
  * @param {{ apis: any[], total_endpoints?: number, last_updated?: string }} database Base de datos completa.
  * @param {Record<string, { label: string, description: string, order: number }>} categories Mapa de categorías definidas.
- * @returns {void} Escribe `README.md` y los documentos por categoría en disco.
+ * @param {any[]} watchlist Entradas del watchlist (sin endpoint verificado).
+ * @returns {void} Escribe `README.md`, los documentos por categoría y el listado del watchlist en disco.
  */
-function generateReadme(database, categories) {
+function generateReadme(database, categories, watchlist = []) {
   database.total_endpoints = database.apis.reduce((s, a) => s + a.endpoints.length, 0);
   const { apis, total_endpoints, last_updated } = database;
+  const stats = computeStats(database);
+  const sinEndpoint = stats.typeCounts.dataset + stats.typeCounts.portal;
 
   /** @type {[string, { label: string, description: string, order: number }][]} */
   const categoriesOrdered = Object.entries(categories).sort((a, b) => a[1].order - b[1].order);
@@ -472,10 +628,12 @@ function generateReadme(database, categories) {
   lines.push('# 🇨🇱 Awesome Chilean APIs');
   lines.push('');
   lines.push(`[![Awesome](https://awesome.re/badge.svg)](https://github.com/alplox/awesome-chilean-apis)`);
-  lines.push(`![APIs](https://img.shields.io/badge/apis-${apis.length}-brightgreen)`);
+  lines.push(`![APIs](https://img.shields.io/badge/apis-${stats.typeCounts.api}-brightgreen)`);
   lines.push(`![Endpoints](https://img.shields.io/badge/endpoints-${total_endpoints}-blue)`);
+  if (stats.typeCounts.dataset) lines.push(`![Datasets](https://img.shields.io/badge/datasets-${stats.typeCounts.dataset}-teal)`);
+  if (stats.typeCounts.portal) lines.push(`![Portales](https://img.shields.io/badge/portales-${stats.typeCounts.portal}-purple)`);
   lines.push('');
-  lines.push(`> Directorio curado de APIs chilenas públicas y privadas con endpoints verificados. **${apis.length} APIs** y **${total_endpoints} endpoints**, organizados por categoría y mantenidos activamente.`);
+  lines.push(`> Directorio curado de APIs chilenas públicas y privadas con endpoints verificados. **${stats.typeCounts.api} APIs** y **${total_endpoints} endpoints**${sinEndpoint ? `, más **${sinEndpoint} datasets/portales** sin endpoint de API` : ''}, organizados por categoría y mantenidos activamente.`);
   lines.push('');
   lines.push('## 📑 Índice');
   lines.push('');
@@ -488,8 +646,18 @@ function generateReadme(database, categories) {
     const apiList = apisByCategory[key] || [];
     if (apiList.length === 0) continue;
     const endpointCount = apiList.reduce((sum, api) => sum + api.endpoints.length, 0);
-    lines.push(`- <a id="cat-${key}"></a>[${cat.label}](dist/readme/categories/${key}.md) — ${apiList.length} ${apiList.length === 1 ? 'API' : 'APIs'} · ${endpointCount} ${endpointCount === 1 ? 'endpoint' : 'endpoints'}`);
+    const typeCounts = { api: 0, dataset: 0, portal: 0 };
+    for (const api of apiList) typeCounts[normalizeType(api)]++;
+    lines.push(`- <a id="cat-${key}"></a>[${cat.label}](dist/readme/categories/${key}.md) — ${formatTypeSummary(typeCounts)} · ${endpointCount} ${endpointCount === 1 ? 'endpoint' : 'endpoints'}`);
     categoryDocs.push({ key, content: renderCategoryDoc(key, cat, apiList) });
+  }
+
+  if (watchlist.length > 0) {
+    const typeCounts = Object.entries(ENTRY_TYPES)
+      .map(([type, meta]) => [meta, watchlist.filter((entry) => normalizeType(entry) === type).length])
+      .filter(([, count]) => count > 0)
+      .map(([meta, count]) => `${count} ${meta.short}`);
+    lines.push(`- 🗂️ [Sin endpoint verificado (watchlist)](dist/readme/watchlist.md) — ${watchlist.length} entradas: ${typeCounts.join(' · ')}`);
   }
 
   lines.push('');
@@ -515,17 +683,24 @@ function generateReadme(database, categories) {
 
   const readmeBytes = writeDoc('README.md', lines.join('\n') + '\n');
 
-  console.log(`✅ README.md generado: ${apis.length} APIs, ${total_endpoints} endpoints (${(readmeBytes / 1024).toFixed(1)} KB)`);
+  console.log(`✅ README.md generado: ${formatTypeSummary(stats.typeCounts)}, ${total_endpoints} endpoints (${(readmeBytes / 1024).toFixed(1)} KB)`);
   console.log(`✅ ${sizes.length} listados por categoría en dist/readme/categories/ (mayor: ${largest.key}.md, ${(largest.bytes / 1024).toFixed(1)} KB)`);
+
+  if (watchlist.length > 0) {
+    const watchlistBytes = writeDoc(join('dist', 'readme', 'watchlist.md'), renderWatchlistDoc(watchlist, categories));
+    console.log(`✅ dist/readme/watchlist.md generado: ${watchlist.length} entradas (${(watchlistBytes / 1024).toFixed(1)} KB)`);
+  }
 }
 
 /** Punto de entrada: regenera README.md y AGENTS.md. */
 function main() {
   const database = readJson('apis-database.json');
   const categories = readJson('categories.json');
+  const watchlistData = readJson('watchlist.json');
+  const watchlist = Array.isArray(watchlistData) ? watchlistData : watchlistData.apis || [];
   readJson('regions.json'); // Validado por validate-json.js; se lee aquí para fallar temprano si falta.
 
-  generateReadme(database, categories);
+  generateReadme(database, categories, watchlist);
   updateAgentsMd('/\n' + buildTree(ROOT), database, categories);
 
   console.log('✅ AGENTS.md actualizado con estructura del proyecto');

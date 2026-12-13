@@ -1,6 +1,6 @@
 <a id="cat-environment"></a>
 
-# 🌿 Medio Ambiente (4 APIs, 5 endpoints)
+# 🌿 Medio Ambiente (4 APIs · 1 portal · 5 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -31,5 +31,10 @@
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://datospararesiliencia.cl/api/search?q=sismo&type=dataset`](https://datospararesiliencia.cl/api/search?q=sismo&type=dataset) — Búsqueda pública de datasets. Parámetros: q, type, sort, order, fq, start, rows
     - ✅ 🔑 `200` `JSON` `GET` [`https://datospararesiliencia.cl/api/dataverses/inicio`](https://datospararesiliencia.cl/api/dataverses/inicio) — Info de colecciones, datasets y administración. Usa header X-Dataverse-key para autenticación
+
+- **SHOA - Servicio Hidrográfico y Oceanográfico** ![portal](https://img.shields.io/badge/portal-purple)
+  - 🌐 [https://www.shoa.cl](https://www.shoa.cl)
+  - 📝 Sitio del Servicio Hidrográfico y Oceanográfico de la Armada: pronósticos de mareas, nivel del mar y datos oceanográficos.
+  - 🗂️ Catálogo web con datos (sin endpoint de API)
 
 [⬆ Volver al índice](../../../README.md)

@@ -6,7 +6,7 @@
 
 Directorio curado de APIs chilenas públicas y privadas, con endpoints verificados, health checks automáticos y documentación centralizada.
 
-**Snapshot actual:** 111 APIs · 222 endpoints · 218 activos ✅ · 2 rotos ❌ · 2 offline 📡
+**Snapshot actual:** 108 APIs · 10 datasets · 13 portales · 229 endpoints · 225 activos ✅ · 2 rotos ❌ · 2 offline 📡
 
 ## 📁 Estructura del repositorio
 
@@ -14,19 +14,20 @@ Directorio curado de APIs chilenas públicas y privadas, con endpoints verificad
 /
 ├── dist  ← Artefactos generados (no editar a mano)
 │   └── readme  ← Documentación extendida del README
-│       └── categories  ← Listados completos por categoría
-│           ├── business.md
-│           ├── community.md
-│           ├── education.md
-│           ├── environment.md
-│           ├── finance.md
-│           ├── government.md
-│           ├── health.md
-│           ├── maps.md
-│           ├── notifications.md
-│           ├── transport.md
-│           ├── utilities.md
-│           └── weather.md
+│       ├── categories  ← Listados completos por categoría
+│       │   ├── business.md
+│       │   ├── community.md
+│       │   ├── education.md
+│       │   ├── environment.md
+│       │   ├── finance.md
+│       │   ├── government.md
+│       │   ├── health.md
+│       │   ├── maps.md
+│       │   ├── notifications.md
+│       │   ├── transport.md
+│       │   ├── utilities.md
+│       │   └── weather.md
+│       └── watchlist.md  ← Entradas sin endpoint verificado (generado)
 ├── lib
 │   ├── api-utils.js  ← Utilidades compartidas
 │   ├── api-validator.js  ← Validación de endpoints REST
@@ -36,7 +37,7 @@ Directorio curado de APIs chilenas públicas y privadas, con endpoints verificad
 │   └── rate-limiter.js  ← Control de concurrencia
 ├── scripts
 │   ├── core
-│   │   ├── generate.js  ← Genera README.md y actualiza AGENTS.md
+│   │   ├── generate.js  ← Genera README, listados y watchlist; actualiza AGENTS.md
 │   │   └── validate_apis.js  ← Health checks de endpoints
 │   ├── utils
 │   │   └── find-duplicates.js  ← Detecta IDs/URLs duplicados
@@ -54,7 +55,7 @@ Directorio curado de APIs chilenas públicas y privadas, con endpoints verificad
 ├── README.md  ← Generado por scripts/core/generate.js
 ├── regions.json  ← Regiones de Chile
 ├── scripts-readme.md  ← Documentación de los scripts
-└── watchlist.json  ← APIs candidatas sin endpoints verificados
+└── watchlist.json  ← Entradas pendientes sin nada válido verificado
 
 ```
 
@@ -70,7 +71,7 @@ pnpm validate:json ──► valida estructura de todos los JSON
 pnpm validate ───────► health checks HTTP; actualiza status/last_checked en la DB
         │
         ▼
-pnpm generate ───────► regenera README.md y este archivo (AGENTS.md)
+pnpm generate ───────► regenera README.md, listados, watchlist.md y este archivo (AGENTS.md)
 ```
 
 - El CI (`.github/workflows/validate.yml`) ejecuta `validate:json` + `generate` y falla si hay cambios sin regenerar.
@@ -80,7 +81,7 @@ pnpm generate ───────► regenera README.md y este archivo (AGENTS
 
 | Comando | Descripción |
 |---------|-------------|
-| `pnpm generate` | Regenera README.md, los listados por categoría en `dist/readme/categories/` y AGENTS.md desde `apis-database.json` + `categories.json` |
+| `pnpm generate` | Regenera README.md, los listados por categoría en `dist/readme/categories/`, el listado del watchlist en `dist/readme/watchlist.md` y AGENTS.md desde `apis-database.json` + `watchlist.json` + `categories.json` |
 | `pnpm validate` | Health checks de los endpoints; con `--update` persiste resultados en la DB |
 | `pnpm validate:json` | Valida estructura de database + watchlist + categorías + regiones. Exit 1 si hay errores |
 | `pnpm find:duplicates` | Detecta IDs/URLs duplicados en database y watchlist (y cruces entre ambos). Exit 1 si encuentra |
@@ -143,6 +144,7 @@ Si no hay endpoints comprobables, usa el watchlist (ver sección siguiente).
 | `format` | `JSON`, `XML`, `HTML`, `CSV`, `Other` |
 | `pricing` | `free`, `freemium`, `paid` |
 | `status` | `active`, `stale`, `broken`, `offline`, `no_endpoint`, `endpoint_empty` |
+| `type` | `api`, `dataset`, `portal` (opcional, default `api`) |
 
 **Significado de cada estado (`status`):**
 
@@ -156,10 +158,12 @@ Si no hay endpoints comprobables, usa el watchlist (ver sección siguiente).
 
 > Los IDs (`id` de API y de endpoint) deben ser únicos y en kebab-case.
 
-## 🗂️ Cómo proponer una API (watchlist)
+## 🗂️ Cómo proponer una entrada (watchlist)
 
-Usa `watchlist.json` cuando la API/sitio **no tiene un endpoint público verificado**:
-documentación que exige registro, acceso por correo, endpoints caídos, etc.
+Usa `watchlist.json` cuando el recurso **no tenga nada consumible verificado**: endpoints caídos,
+acceso solo por registro/correo/convenio, documentación sin servicio, etc. Los datasets y portales
+con sitio público viven en `apis-database.json` con su `type`, aunque no tengan endpoint de API.
+El watchlist se publica en `dist/readme/watchlist.md` agrupado por `type`.
 
 ### Formato de entrada en watchlist.json
 
@@ -176,6 +180,7 @@ documentación que exige registro, acceso por correo, endpoints caídos, etc.
 ```
 
 - El campo `reason` es **obligatorio** y debe explicar qué falta para promocionarla.
+- El campo opcional `type` distingue la forma de acceso: `api` (default), `dataset` (archivos descargables) o `portal` (catálogo HTML). No reemplaza a `category`, que sigue siendo el eje temático.
 - Cuando exista un endpoint verificado, mueve la entrada a `apis-database.json` y elimínala del watchlist.
 - `pnpm find:duplicates` detecta entradas presentes en ambos archivos a la vez.
 
@@ -183,14 +188,14 @@ documentación que exige registro, acceso por correo, endpoints caídos, etc.
 
 | Categoría | Clave (`category`) | APIs |
 |-----------|--------------------|------|
-| 🏛️ Gobierno y Datos Públicos | `government` | 24 |
+| 🏛️ Gobierno y Datos Públicos | `government` | 23 |
 | 💰 Finanzas e Impuestos | `finance` | 22 |
 | 🚌 Transporte y Tránsito | `transport` | 9 |
 | 🌤️ Clima y Meteorología | `weather` | 2 |
 | 🌿 Medio Ambiente | `environment` | 4 |
-| 📚 Educación | `education` | 3 |
+| 📚 Educación | `education` | 2 |
 | 🏥 Salud | `health` | 1 |
-| 🗺️ Geografía y Mapas | `maps` | 5 |
+| 🗺️ Geografía y Mapas | `maps` | 4 |
 | 💼 Negocios y Comercio | `business` | 29 |
 | 🔧 Servicios Básicos | `utilities` | 2 |
 | 📢 Alertas y Notificaciones | `notifications` | 4 |

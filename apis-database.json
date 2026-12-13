@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T21:54:19.046Z",
-  "total_endpoints": 222,
+  "last_updated": "2026-12-13T22:51:03.441Z",
+  "total_endpoints": 229,
   "apis": [
     {
       "id": "datos-gob",
@@ -542,28 +542,6 @@
       ]
     },
     {
-      "id": "bci-apimarket",
-      "name": "BCI API Market",
-      "url": "https://www.bci.cl/apimarket",
-      "category": "finance",
-      "description": "APIs públicas del Banco de Crédito e Inversiones: cuentas, indicadores económicos e información del banco",
-      "endpoints": [
-        {
-          "id": "bci-apimarket-api",
-          "name": "API Market BCI",
-          "url": "https://www.bci.cl/apimarket",
-          "method": "GET",
-          "auth": "api-key",
-          "format": "JSON",
-          "description": "APIs financieras del Banco BCI",
-          "status": "active",
-          "last_checked": "2026-12-12T21:39:14.586Z",
-          "last_status_code": 403,
-          "last_response_format": "auth_required"
-        }
-      ]
-    },
-    {
       "id": "quetalmiafp",
       "name": "queTalMiAFP",
       "url": "https://www.quetalmiafp.cl/AccederCuotas",
@@ -572,16 +550,16 @@
       "endpoints": [
         {
           "id": "quetalmiafp-cuotas",
-          "name": "Valores de Cuotas",
-          "url": "https://www.quetalmiafp.cl/AccederCuotas",
+          "name": "API de Valores de Cuotas",
+          "url": "https://www.quetalmiafp.cl/api/Cuota/ObtenerCuotas",
           "method": "GET",
           "auth": "api-key",
-          "format": "HTML",
-          "description": "Valores diarios de las cuotas de las AFP",
+          "format": "JSON",
+          "description": "Valores diarios de cuotas de las AFP por rango de fechas y fondos; requiere cabecera X-API-Key",
           "status": "active",
-          "last_checked": "2026-12-12T21:39:16.732Z",
-          "last_status_code": 200,
-          "last_response_format": "HTML"
+          "last_status_code": 400,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-13T20:00:35.011Z"
         }
       ]
     },
@@ -2152,49 +2130,38 @@
       ]
     },
     {
-      "id": "geoportal-chile",
-      "name": "Geoportal de Chile",
-      "url": "https://geoportal.cl/",
-      "category": "maps",
+      "id": "gtfs-red-metropolitana",
+      "name": "Red Metropolitana de Movilidad",
+      "url": "https://www.red.cl/",
+      "category": "transport",
       "pricing": "free",
-      "description": "Catálogo Nacional de Información Geoespacial del Estado de Chile. Servicios WMS/WFS de múltiples instituciones públicas",
+      "description": "API REST pública del sistema de transporte Red Metropolitana de Santiago: servicios de bus y paradas; complementa los datos abiertos GTFS del transporte público (~380 servicios, 136 estaciones de Metro, 11.000+ paraderos)",
       "endpoints": [
         {
-          "id": "geoportal-catalogo",
-          "name": "Catálogo Geoespacial",
-          "url": "https://geoportal.cl/",
+          "id": "red-servicios",
+          "name": "Servicios de la Red (REST)",
+          "url": "https://www.red.cl/restservice_v2/rest/getservicios/all",
           "method": "GET",
           "auth": "none",
           "format": "JSON",
-          "description": "Acceso a metadatos y servicios geoespaciales del Estado",
-          "status": "active",
-          "last_status_code": 302,
-          "last_response_format": "redirect",
-          "last_checked": "2026-12-12T21:41:35.392Z",
-          "last_error": "HTTP 302"
-        }
-      ]
-    },
-    {
-      "id": "gtfs-red-metropolitana",
-      "name": "GTFS Red Metropolitana de Movilidad",
-      "url": "https://www.dtpm.cl/index.php/noticias/gtfs-vigente",
-      "category": "transport",
-      "pricing": "free",
-      "description": "Datos abiertos GTFS del transporte público de Santiago: ~380 servicios de bus, 136 estaciones de Metro, 11.000+ paraderos",
-      "endpoints": [
-        {
-          "id": "gtfs-feed",
-          "name": "GTFS Feed",
-          "url": "https://www.dtpm.cl/index.php/noticias/gtfs-vigente",
-          "method": "GET",
-          "auth": "none",
-          "format": "HTML",
-          "description": "Descarga del feed GTFS con horarios, rutas, paradas y shapes del transporte público",
+          "description": "Listado JSON con los códigos de todos los servicios de bus de la Red Metropolitana de Movilidad",
           "status": "active",
           "last_status_code": 200,
-          "last_response_format": "HTML",
-          "last_checked": "2026-12-12T21:41:36.011Z"
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-13T20:04:20.858Z"
+        },
+        {
+          "id": "red-paradas",
+          "name": "Paraderos de la Red (REST)",
+          "url": "https://www.red.cl/restservice_v2/rest/getparadas/all",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Listado JSON de paraderos del sistema con sus coordenadas y servicios asociados",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-13T20:04:22.897Z"
         }
       ]
     },
@@ -2373,39 +2340,16 @@
       "endpoints": [
         {
           "id": "mineduc-datos-abiertos",
-          "name": "Datos Abiertos Mineduc",
-          "url": "https://datosabiertos.mineduc.cl/",
+          "name": "Resumen de Matrícula por Establecimiento 2026",
+          "url": "https://datosabiertos.mineduc.cl/wp-content/uploads/2026/10/Resumen-de-Matricula-EE-2026.rar",
           "method": "GET",
           "auth": "none",
-          "format": "HTML",
-          "description": "Bases de datos descargables: matrícula, docentes, establecimientos, asistentes de la educación",
+          "format": "Other",
+          "description": "Base de datos comprimida (RAR) con el resumen de matrícula por establecimiento educacional, año 2026",
           "status": "active",
           "last_status_code": 200,
-          "last_response_format": "HTML",
-          "last_checked": "2026-12-12T21:41:40.545Z"
-        }
-      ]
-    },
-    {
-      "id": "supereduc-datos",
-      "name": "Superintendencia de Educación - Datos Abiertos",
-      "url": "https://www.supereduc.cl/datosabiertos/",
-      "category": "education",
-      "pricing": "free",
-      "description": "Repositorio de datos y estadísticas de la Superintendencia de Educación: denuncias, mediaciones, procesos administrativos sancionatorios",
-      "endpoints": [
-        {
-          "id": "supereduc-catalogo",
-          "name": "Catálogo de Datos Supereduc",
-          "url": "https://www.supereduc.cl/datosabiertos/",
-          "method": "GET",
-          "auth": "none",
-          "format": "HTML",
-          "description": "Bases de datos descargables organizadas por año con esquemas de registros detallados",
-          "status": "active",
-          "last_status_code": 200,
-          "last_response_format": "HTML",
-          "last_checked": "2026-12-12T21:41:40.871Z"
+          "last_response_format": "Other",
+          "last_checked": "2026-12-13T20:00:32.820Z"
         }
       ]
     },
@@ -2419,16 +2363,16 @@
       "endpoints": [
         {
           "id": "agencia-calidad-bases",
-          "name": "Bases de Datos Agencia Calidad",
-          "url": "https://informacionestadistica.agenciaeducacion.cl/",
+          "name": "Familias de Bases de Datos (REST)",
+          "url": "https://informacionestadistica.agenciaeducacion.cl/rest/familia/getAllByClasificador/0",
           "method": "GET",
           "auth": "none",
-          "format": "HTML",
-          "description": "Bases de datos de resultados educativos para descarga pública",
+          "format": "JSON",
+          "description": "Listado JSON de familias de bases de datos nacionales disponibles (SIMCE, indicadores, categorías de desempeño)",
           "status": "active",
           "last_status_code": 200,
-          "last_response_format": "HTML",
-          "last_checked": "2026-12-12T21:41:41.599Z"
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-13T20:00:33.866Z"
         }
       ]
     },
@@ -2834,30 +2778,6 @@
       ]
     },
     {
-      "id": "energia-abierta",
-      "name": "Energía Abierta - CNE",
-      "url": "http://energiaabierta.cl/",
-      "category": "government",
-      "pricing": "free",
-      "description": "Plataforma de datos abiertos del sector energético de Chile de la Comisión Nacional de Energía: distribución geográfica de infraestructura, redes de distribución y datos de generación",
-      "endpoints": [
-        {
-          "id": "energia-abierta-catalogo",
-          "name": "Catálogo de Datos Abiertos Energéticos",
-          "url": "http://energiaabierta.cl/",
-          "method": "GET",
-          "auth": "none",
-          "format": "XML",
-          "description": "Acceso a datasets del sector energético: generación, distribución, subestaciones y redes",
-          "status": "active",
-          "last_status_code": 301,
-          "last_response_format": "redirect",
-          "last_checked": "2026-12-12T21:42:28.690Z",
-          "last_error": "HTTP 301"
-        }
-      ]
-    },
-    {
       "id": "duodte",
       "name": "DUODTE - API Facturación Electrónica SII",
       "url": "https://duodte.cl/api-docs.html",
@@ -3002,16 +2922,16 @@
       "endpoints": [
         {
           "id": "camara-diputados-api",
-          "name": "API Cámara de Diputados",
-          "url": "https://www.camara.cl/transparencia/datosAbiertos.aspx",
+          "name": "Web Service Diputados (SOAP)",
+          "url": "https://opendata.camara.cl/wscamaradiputados.asmx?WSDL",
           "method": "GET",
           "auth": "none",
-          "format": "JSON",
-          "description": "Catalogo de metodos SOAP/REST de datos abiertos: sesiones, votaciones, proyectos de ley y datos de diputados",
+          "format": "XML",
+          "description": "WSDL del servicio SOAP de datos abiertos de la Cámara: diputados vigentes, períodos y votaciones",
           "status": "active",
-          "last_status_code": 403,
-          "last_response_format": "auth_required",
-          "last_checked": "2026-12-12T21:42:34.998Z"
+          "last_status_code": 200,
+          "last_response_format": "XML",
+          "last_checked": "2026-12-13T20:00:35.738Z"
         }
       ]
     },
@@ -3025,16 +2945,16 @@
       "endpoints": [
         {
           "id": "senado-datos-abiertos",
-          "name": "Datos Abiertos Senado",
-          "url": "https://www.senado.cl/transparencia/datos-abiertos-legislativos",
+          "name": "Web Service Senadores Vigentes",
+          "url": "https://tramitacion.senado.cl/wspublico/senadores_vigentes.php",
           "method": "GET",
           "auth": "none",
-          "format": "HTML",
-          "description": "Descarga de datos abiertos legislativos: senadores, proyectos, votaciones y sesiones",
+          "format": "XML",
+          "description": "Servicio público XML con el listado de senadores vigentes; protegido por WAF Cloudflare frente a clientes automatizados",
           "status": "active",
           "last_status_code": 403,
           "last_response_format": "auth_required",
-          "last_checked": "2026-12-12T21:42:35.265Z"
+          "last_checked": "2026-12-13T20:00:36.359Z"
         }
       ]
     },
@@ -3373,19 +3293,6 @@
       "description": "API pública en JSON, sin registro, que normaliza más de 130 conjuntos de datos públicos chilenos (Banco Central, DIPRES, elecciones, salud, etc.) con límite de 120 consultas por minuto",
       "endpoints": [
         {
-          "id": "cochid-openapi",
-          "name": "Especificación OpenAPI",
-          "url": "https://datos.cochid.cl/api/openapi.json",
-          "method": "GET",
-          "auth": "none",
-          "format": "JSON",
-          "description": "Especificación OpenAPI 3 con todas las rutas y parámetros de la API",
-          "status": "active",
-          "last_status_code": 200,
-          "last_response_format": "JSON",
-          "last_checked": "2026-12-12T21:42:58.237Z"
-        },
-        {
           "id": "cochid-coverage",
           "name": "Cobertura de Datos",
           "url": "https://datos.cochid.cl/api/coverage/",
@@ -3460,19 +3367,6 @@
       "description": "API OGC (OGC API - Features) de la Dirección Meteorológica de Chile con colecciones de datos climáticos, agroclimáticos y de estaciones de la red nacional",
       "endpoints": [
         {
-          "id": "wis-chile-openapi",
-          "name": "Especificación OpenAPI",
-          "url": "https://wischile.meteochile.gob.cl/oapi/openapi",
-          "method": "GET",
-          "auth": "none",
-          "format": "JSON",
-          "description": "Documento OpenAPI de la API OGC",
-          "status": "active",
-          "last_status_code": 200,
-          "last_response_format": "JSON",
-          "last_checked": "2026-12-12T21:43:04.546Z"
-        },
-        {
           "id": "wis-chile-collections",
           "name": "Colecciones",
           "url": "https://wischile.meteochile.gob.cl/oapi/collections",
@@ -3496,19 +3390,6 @@
       "pricing": "free",
       "description": "API pública y gratuita de códigos postales de Chile por comuna, calle y número, con búsqueda inversa desde coordenadas y listado de regiones y comunas; sin API key",
       "endpoints": [
-        {
-          "id": "micodigopostal-openapi",
-          "name": "Especificación OpenAPI",
-          "url": "https://micodigopostal.fun/v1/openapi.json",
-          "method": "GET",
-          "auth": "none",
-          "format": "JSON",
-          "description": "Especificación OpenAPI del servicio v1",
-          "status": "active",
-          "last_status_code": 200,
-          "last_response_format": "JSON",
-          "last_checked": "2026-12-12T21:43:06.608Z"
-        },
         {
           "id": "micodigopostal-regions",
           "name": "Regiones y Comunas",
@@ -3559,19 +3440,6 @@
       "pricing": "freemium",
       "description": "API HTTP chilena para UF, indicadores económicos, feriados, validación de RUT e IVA, con cuota gratuita diaria y MCP para agentes de IA",
       "endpoints": [
-        {
-          "id": "toolrail-openapi",
-          "name": "Especificación OpenAPI",
-          "url": "https://toolrail.dev/openapi.json",
-          "method": "GET",
-          "auth": "none",
-          "format": "JSON",
-          "description": "Especificación OpenAPI de los endpoints de Chile y LATAM",
-          "status": "active",
-          "last_status_code": 200,
-          "last_response_format": "JSON",
-          "last_checked": "2026-12-12T21:43:12.285Z"
-        },
         {
           "id": "toolrail-uf",
           "name": "Conversión UF/CLP",
@@ -3655,19 +3523,6 @@
       "pricing": "paid",
       "description": "API REST de la plataforma chilena de e-commerce Jumpseller para gestionar productos, pedidos, clientes, envíos y promociones; autenticación por API key o HTTP Basic",
       "endpoints": [
-        {
-          "id": "jumpseller-openapi",
-          "name": "Especificación OpenAPI",
-          "url": "https://api.jumpseller.com/swagger.json",
-          "method": "GET",
-          "auth": "none",
-          "format": "JSON",
-          "description": "Especificación Swagger/OpenAPI de la API v1",
-          "status": "active",
-          "last_status_code": 200,
-          "last_response_format": "JSON",
-          "last_checked": "2026-12-12T21:43:17.576Z"
-        },
         {
           "id": "jumpseller-products",
           "name": "Listado de Productos",
@@ -4051,6 +3906,445 @@
           "last_status_code": 200,
           "last_response_format": "JSON",
           "last_checked": "2026-12-12T21:54:19.045Z"
+        }
+      ]
+    },
+    {
+      "id": "consejo-transparencia-datos",
+      "name": "Consejo para la Transparencia - Datos Abiertos",
+      "url": "https://www.consejotransparencia.cl/datos-abiertos/",
+      "category": "government",
+      "type": "dataset",
+      "pricing": "free",
+      "description": "Repositorio de datos abiertos del Consejo para la Transparencia (CPLT): casos, reclamos, estudios y bases de fiscalización en CSV y XML",
+      "endpoints": [
+        {
+          "id": "consejo-enf-2019",
+          "name": "Encuesta Nacional de Funcionarios 2019 (CSV)",
+          "url": "https://consejotransparencia.cl/transparencia_activa/datoabierto/archivosFiscalizacion/BBDD_ENF_2019.csv",
+          "method": "GET",
+          "auth": "none",
+          "format": "CSV",
+          "description": "Base de datos de la Encuesta Nacional de Funcionarios del sector público, edición 2019 (~1 MB)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "CSV",
+          "last_checked": "2026-12-13T20:48:16.382Z"
+        }
+      ]
+    },
+    {
+      "id": "energia-abierta",
+      "name": "Energía Abierta - CNE",
+      "url": "https://energiaabierta.cl/",
+      "category": "government",
+      "type": "dataset",
+      "pricing": "free",
+      "description": "Plataforma de datos abiertos del sector energético de Chile de la Comisión Nacional de Energía (CNE): estadísticas de electricidad, hidrocarburos, ERNC y balance energético, con descargas públicas en ZIP y SharePoint",
+      "endpoints": [
+        {
+          "id": "energia-datasets",
+          "name": "Catálogo de Datasets (REST)",
+          "url": "https://energiaabierta.cl/wp-json/wp/v2/datasets-estadistica",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Listado JSON de los datasets estadísticos publicados por la plataforma, con su categoría, organismo y enlace a cada ficha",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-13T20:55:57.126Z"
+        }
+      ]
+    },
+    {
+      "id": "ministerio-salud",
+      "name": "MINSAL - Ministerio de Salud",
+      "url": "https://www.minsal.cl",
+      "category": "health",
+      "type": "portal",
+      "description": "Sitio institucional del Ministerio de Salud: información epidemiológica, campañas y servicios de salud pública. Incluye el repositorio de datos de DEIS.",
+      "endpoints": [
+        {
+          "id": "minsal-deis-establecimientos-2025",
+          "name": "Base de Establecimientos de Salud 2025 (XLSX)",
+          "url": "https://repositoriodeis.minsal.cl/ContenidoSitioWeb2020/Establecimientos/Base%20de%20Establecimientos%202025.xlsx",
+          "method": "GET",
+          "auth": "none",
+          "format": "XML",
+          "description": "Registro de establecimientos de salud del país, año 2025 (XLSX, ~1 MB), desde el repositorio de datos de DEIS",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "XML",
+          "last_checked": "2026-12-13T22:42:15.124Z"
+        }
+      ]
+    },
+    {
+      "id": "onemi-senapred",
+      "name": "SENAPRED - Servicio Nacional de Prevención y Respuesta ante Desastres (ex-ONEMI)",
+      "url": "https://www.senapred.gob.cl",
+      "category": "notifications",
+      "type": "portal",
+      "description": "Portal de alertas y emergencias del sistema nacional de protección civil de Chile. Sucesor de ONEMI (Ley 21.364).",
+      "reason": "Sin endpoint API público verificado. ONEMI fue renombrado a SENAPRED en 2022",
+      "endpoints": []
+    },
+    {
+      "id": "meteochile",
+      "name": "Dirección Meteorológica de Chile",
+      "url": "https://www.meteochile.gob.cl",
+      "category": "weather",
+      "type": "portal",
+      "description": "Portal de la Dirección Meteorológica de Chile: pronósticos, estaciones meteorológicas y alertas climáticas.",
+      "reason": "Sin endpoint API público verificado",
+      "endpoints": []
+    },
+    {
+      "id": "carabineros-transito",
+      "name": "Carabineros de Chile - Tránsito",
+      "url": "https://www.carabineros.cl/transparencia-proactiva/seguridad-vial",
+      "category": "transport",
+      "type": "portal",
+      "description": "Transparencia Proactiva de Carabineros de Chile: reportes mensuales de siniestros viales, accidentes, personas y vehículos en XLSX.",
+      "endpoints": [
+        {
+          "id": "carabineros-siniestros-viales",
+          "name": "Siniestros Viales (XLSX)",
+          "url": "https://www.carabineros.cl/documentos/85/descargar",
+          "method": "GET",
+          "auth": "none",
+          "format": "XML",
+          "description": "Reporte OS2 de siniestros viales de octubre 2026 en XLSX (~205 KB); el enlace cambia con cada publicación mensual",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "XML",
+          "last_checked": "2026-12-13T22:25:33.100Z"
+        }
+      ]
+    },
+    {
+      "id": "tgr",
+      "name": "TGR - Tesorería General de la República",
+      "url": "https://www.tgr.cl",
+      "category": "finance",
+      "type": "portal",
+      "description": "Portal de la Tesorería General de la República: trámites de pagos, devoluciones e indicadores económicos.",
+      "reason": "Sin endpoint API público verificado",
+      "endpoints": []
+    },
+    {
+      "id": "biblioteca-nacional",
+      "name": "Biblioteca Nacional de Chile",
+      "url": "https://www.bibliotecanacional.cl",
+      "category": "education",
+      "type": "portal",
+      "description": "Catálogo digital y colecciones de la Biblioteca Nacional de Chile: patrimonio bibliográfico y documentos digitalizados.",
+      "reason": "Sin endpoint API público verificado",
+      "endpoints": []
+    },
+    {
+      "id": "serviu",
+      "name": "SERVIU - Servicios de Vivienda y Urbanización",
+      "url": "https://www.serviu.cl",
+      "category": "government",
+      "type": "portal",
+      "description": "Portales de los Servicios de Vivienda y Urbanización (SERVIU), dentro del sitio del Ministerio de Vivienda y Urbanismo.",
+      "reason": "Sin endpoint API público verificado",
+      "endpoints": []
+    },
+    {
+      "id": "ley-lobby",
+      "name": "Plataforma Ley de Lobby",
+      "url": "https://www.leylobby.gob.cl",
+      "category": "government",
+      "type": "portal",
+      "description": "Plataforma pública de la Ley de Lobby: audiencias, viajes y donativos registrados por los organismos del Estado.",
+      "reason": "Sitio en mantenimiento, solo hay documentación sin API verificable",
+      "endpoints": []
+    },
+    {
+      "id": "registro-civil",
+      "name": "Registro Civil e Identificación",
+      "url": "https://www.registrocivil.cl",
+      "category": "government",
+      "type": "portal",
+      "description": "Sitio del Registro Civil e Identificación: obtención de certificados y trámites en línea.",
+      "endpoints": [],
+      "reason": "Sin endpoint API público verificado"
+    },
+    {
+      "id": "interoperabilidad-minsal",
+      "name": "Interoperabilidad MINSAL",
+      "url": "https://interoperabilidad.minsal.cl/",
+      "category": "health",
+      "type": "portal",
+      "description": "Arquitectura nacional de interoperabilidad en salud: guías HL7 FHIR del Índice Maestro de Pacientes (MPI) y Directorio de Prestadores (HPD) para integradores.",
+      "reason": "No hay servidor FHIR publico consumible; el sitio publica guias de implementacion HL7 FHIR para integradores",
+      "endpoints": []
+    },
+    {
+      "id": "servel",
+      "name": "Servel - Servicio Electoral",
+      "url": "https://www.servel.cl",
+      "category": "government",
+      "type": "dataset",
+      "description": "Resultados electorales preliminares e históricos, consulta de datos electorales y padrones, publicados como archivos descargables",
+      "endpoints": [
+        {
+          "id": "servel-padron-1988-2009",
+          "name": "Padrón Electoral Definitivo 1988-2009 (XLSX)",
+          "url": "https://www.servel.cl/wp-content/uploads/2026/10/DATOS_PADRON_DEFINITIVO_1988-2009.xlsx",
+          "method": "GET",
+          "auth": "none",
+          "format": "XML",
+          "description": "Datos del padrón electoral definitivo 1988-2009 en XLSX (~62 KB)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "XML",
+          "last_checked": "2026-12-13T22:51:03.438Z"
+        }
+      ]
+    },
+    {
+      "id": "pjud",
+      "name": "Poder Judicial - Consulta de Causas",
+      "url": "https://www.pjud.cl",
+      "category": "government",
+      "type": "portal",
+      "description": "Consulta pública de causas judiciales de Chile en el sitio del Poder Judicial.",
+      "reason": "Sin API oficial documentada; la consulta web exige captcha. Las APIs de terceros (Nexulex, Khipu) son comerciales.",
+      "endpoints": []
+    },
+    {
+      "id": "contraloria",
+      "name": "Contraloría General de la República - Datos Abiertos",
+      "url": "https://contraloria.cl/multisite/datos-abiertos",
+      "category": "government",
+      "type": "dataset",
+      "description": "Datos abiertos de la gestión institucional de la Contraloría: bases de auditorías y fiscalizaciones, contabilidad del Estado y personal, descargables en ZIP.",
+      "endpoints": [
+        {
+          "id": "cgr-municipalidades-2020-2024",
+          "name": "Bases de Auditorías a Municipalidades 2020-2024 (ZIP)",
+          "url": "https://www.contraloria.cl/multisite/datos-abiertos/reportes/auditorias-fiscalizaciones/bases/Municipalidades_2020_2024_04022025.zip",
+          "method": "GET",
+          "auth": "none",
+          "format": "Other",
+          "description": "Base de auditorías y fiscalizaciones a municipalidades 2020-2024 (ZIP, ~3,8 MB)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-13T21:59:17.452Z"
+        },
+        {
+          "id": "cgr-no-municipales-2020-2025",
+          "name": "Bases de Auditorías No Municipales 2020-2025 (ZIP)",
+          "url": "https://www.contraloria.cl/multisite/datos-abiertos/reportes/auditorias-fiscalizaciones/bases/No_Municipales_2020_2025_04022025.zip",
+          "method": "GET",
+          "auth": "none",
+          "format": "Other",
+          "description": "Base de auditorías y fiscalizaciones a organismos no municipales 2020-2025 (ZIP, ~4,6 MB)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-13T21:59:19.238Z"
+        }
+      ]
+    },
+    {
+      "id": "spensiones",
+      "name": "Superintendencia de Pensiones",
+      "url": "https://www.spensiones.cl",
+      "category": "finance",
+      "type": "dataset",
+      "description": "Estadísticas y bases de datos del sistema de pensiones, AFP y seguros de cesantía.",
+      "reason": "Sin API pública documentada; las bases se publican como descargas CSV/XML.",
+      "endpoints": []
+    },
+    {
+      "id": "shoa",
+      "name": "SHOA - Servicio Hidrográfico y Oceanográfico",
+      "url": "https://www.shoa.cl",
+      "category": "environment",
+      "type": "portal",
+      "description": "Sitio del Servicio Hidrográfico y Oceanográfico de la Armada: pronósticos de mareas, nivel del mar y datos oceanográficos.",
+      "reason": "Los datos se publican en páginas HTML y publicaciones; no hay API REST documentada.",
+      "endpoints": []
+    },
+    {
+      "id": "siss",
+      "name": "SISS - Superintendencia de Servicios Sanitarios",
+      "url": "https://datos.siss.cl",
+      "category": "utilities",
+      "type": "dataset",
+      "description": "Datos abiertos sanitarios: calidad del agua, coberturas, sanciones y planes de desarrollo.",
+      "reason": "El portal de datos no expone una API JSON (sin CKAN/REST); los datos se descargan desde el sitio.",
+      "endpoints": []
+    },
+    {
+      "id": "fonasa-datos-abiertos",
+      "name": "FONASA - Datos Abiertos",
+      "url": "https://datosabiertos.fonasa.cl",
+      "category": "health",
+      "type": "dataset",
+      "description": "Estadísticas de beneficiarios, cotizantes, prestaciones y financiamiento del seguro público.",
+      "reason": "Portal WordPress con datasets descargables; no hay API de datos documentada (solo la API del CMS).",
+      "endpoints": []
+    },
+    {
+      "id": "diario-oficial",
+      "name": "Diario Oficial de la República de Chile",
+      "url": "https://www.diariooficial.interior.gob.cl",
+      "category": "government",
+      "type": "dataset",
+      "description": "Publicación oficial de leyes, decretos, avisos y sociedades constituidas, modificadas o disueltas.",
+      "reason": "Sin API oficial documentada; consulta web y verificación por CVE, con descargas PDF/ZIP. Existen servicios de terceros (Better Llama, CheckAuditor).",
+      "endpoints": []
+    },
+    {
+      "id": "sinim",
+      "name": "SINIM - Sistema Nacional de Información Municipal",
+      "url": "https://datos.sinim.gov.cl",
+      "category": "government",
+      "type": "dataset",
+      "description": "Datos municipales de Chile: finanzas, gasto, personal y gestión de las municipalidades, usado por proyectos como Chile en Cifras.",
+      "endpoints": [
+        {
+          "id": "sinim-evolucion-presupuestaria",
+          "name": "Evolución Presupuestaria Municipal (ZIP)",
+          "url": "https://datos.sinim.gov.cl/download/evolucion_presupuestaria_antes_de_nuble.zip",
+          "method": "GET",
+          "auth": "none",
+          "format": "Other",
+          "description": "Datos de evolución presupuestaria municipal (ZIP, ~75 KB)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-13T22:15:30.519Z"
+        }
+      ]
+    },
+    {
+      "id": "geoportal-chile",
+      "name": "Geoportal de Chile",
+      "url": "https://geoportal.cl/",
+      "category": "maps",
+      "type": "portal",
+      "description": "Catálogo Nacional de Información Geoespacial del Estado de Chile: metadatos y servicios geográficos de múltiples instituciones públicas.",
+      "endpoints": [
+        {
+          "id": "geoportal-arcgis-relaves",
+          "name": "Servicio ArcGIS - Catastro de Relaves (JSON)",
+          "url": "https://services1.arcgis.com/OyjvVdFTl5hfSdX3/ArcGIS/rest/services/Catastro_Relaves_Dashboard/FeatureServer/31?f=json",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Capa 31 del Catastro de Relaves 2026 de SERNAGEOMIN como ArcGIS FeatureServer (metadatos JSON), descubierta desde la ficha del catálogo",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-13T22:33:05.698Z"
+        },
+        {
+          "id": "geoportal-metadata-xml",
+          "name": "Metadatos ISO 19115 (XML)",
+          "url": "https://geoportal.cl/geoportal/catalog/xml?identifier=%7Be8959eae-1b2a-4b32-a78e-99693345f97c%7D",
+          "method": "GET",
+          "auth": "none",
+          "format": "XML",
+          "description": "Ficha de metadatos ISO 19115 del catálogo en XML (ejemplo: Depósitos de Relaves)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "XML",
+          "last_checked": "2026-12-13T22:33:05.989Z"
+        }
+      ]
+    },
+    {
+      "id": "supereduc-datos",
+      "name": "Superintendencia de Educación - Datos Abiertos",
+      "url": "https://www.supereduc.cl/datosabiertos/",
+      "category": "education",
+      "type": "dataset",
+      "description": "Repositorio de datos y estadísticas de la Superintendencia de Educación: denuncias, gestión colaborativa de conflictos y procesos administrativos sancionatorios, descargables por año en ZIP (CSV + estadísticas)",
+      "endpoints": [
+        {
+          "id": "supereduc-denuncias-2025",
+          "name": "Denuncias 2025 (ZIP)",
+          "url": "https://www.supereduc.cl/wp-content/uploads/2026/10/DEN_2025.zip",
+          "method": "GET",
+          "auth": "none",
+          "format": "Other",
+          "description": "Base de denuncias ingresadas 2025 en CSV con estadísticas descriptivas (ZIP, ~1,8 MB)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-13T22:14:21.299Z"
+        },
+        {
+          "id": "supereduc-gcc-2025",
+          "name": "Gestión Colaborativa de Conflictos 2025 (ZIP)",
+          "url": "https://www.supereduc.cl/wp-content/uploads/2026/07/Gestion-colaborativa-de-conflictos-2025.zip",
+          "method": "GET",
+          "auth": "none",
+          "format": "Other",
+          "description": "Base de solicitudes de gestión colaborativa de conflictos 2025 (ZIP, ~250 KB)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-13T22:14:23.079Z"
+        },
+        {
+          "id": "supereduc-pas-2026",
+          "name": "Procesos Administrativos Sancionatorios 2026 (ZIP)",
+          "url": "https://www.supereduc.cl/wp-content/uploads/2026/12/BD-PA-Finalizados-2026.zip",
+          "method": "GET",
+          "auth": "none",
+          "format": "Other",
+          "description": "Base de procesos administrativos sancionatorios finalizados 2026 (ZIP, ~1,1 MB)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-13T22:14:25.129Z"
+        }
+      ]
+    },
+    {
+      "id": "bci-apimarket",
+      "name": "BCI API Market",
+      "url": "https://www.bci.cl/apimarket",
+      "category": "finance",
+      "pricing": "paid",
+      "description": "API Market del Banco BCI: APIs para notificaciones de movimientos en cuentas corrientes empresariales y widgets de consumo; requiere registro en el Portal de Desarrolladores y una subscription key",
+      "endpoints": [
+        {
+          "id": "bci-notifications-subscription",
+          "name": "Crear suscripción de notificaciones",
+          "url": "https://apipartner.bci.cl/sandbox/v2/api-business-notifications/subscription",
+          "method": "POST",
+          "auth": "api-key",
+          "format": "JSON",
+          "description": "Crea la suscripción del webhook de notificaciones de transferencias para una cuenta corriente empresarial (sandbox)",
+          "status": "active",
+          "last_status_code": 404,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-13T21:21:15.760Z",
+          "last_error": "HTTP 404 (auth required)"
+        },
+        {
+          "id": "bci-notifications-simulations",
+          "name": "Simular notificación",
+          "url": "https://apipartner.bci.cl/sandbox/v2/api-business-notifications/simulations",
+          "method": "POST",
+          "auth": "api-key",
+          "format": "JSON",
+          "description": "Simula una notificación de transferencia para probar el webhook en el entorno sandbox",
+          "status": "active",
+          "last_status_code": 404,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-13T21:21:17.718Z",
+          "last_error": "HTTP 404 (auth required)"
         }
       ]
     }

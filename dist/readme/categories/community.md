@@ -1,6 +1,6 @@
 <a id="cat-community"></a>
 
-# 🤝 Comunidad y Otros (6 APIs, 18 endpoints)
+# 🤝 Comunidad y Otros (6 APIs · 17 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -33,12 +33,11 @@
     - ✅ `200` `JSON` `GET` [`https://api.gael.cloud/general/public/previred/082025`](https://api.gael.cloud/general/public/previred/082025) — Indicadores Previred para cálculo de remuneraciones. Parámetro: periodo en formato MMAAAA (ej: 082025)
     - ✅ `200` `JSON` `GET` [`https://api.gael.cloud/general/public/impunico/082025`](https://api.gael.cloud/general/public/impunico/082025) — Tablas de impuesto único 2da categoría. Parámetro: periodo en formato MMAAAA (ej: 082025)
 
-- **COCHID - Compañía Chilena de Inteligencia de Datos** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+- **COCHID - Compañía Chilena de Inteligencia de Datos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://datos.cochid.cl/catalogo](https://datos.cochid.cl/catalogo)
   - 📜 [OpenAPI Spec](https://datos.cochid.cl/api/openapi.json)
   - 📝 API pública en JSON, sin registro, que normaliza más de 130 conjuntos de datos públicos chilenos (Banco Central, DIPRES, elecciones, salud, etc.) con límite de 120 consultas por minuto
   - **Endpoints:**
-    - ✅ `200` `JSON` `GET` [`https://datos.cochid.cl/api/openapi.json`](https://datos.cochid.cl/api/openapi.json) — Especificación OpenAPI 3 con todas las rutas y parámetros de la API
     - ✅ `200` `JSON` `GET` [`https://datos.cochid.cl/api/coverage/`](https://datos.cochid.cl/api/coverage/) — Cobertura y estado de los conjuntos de datos cargados
 
 - **MarketData Chile - API Pública** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)

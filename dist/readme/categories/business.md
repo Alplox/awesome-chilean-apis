@@ -1,6 +1,6 @@
 <a id="cat-business"></a>
 
-# 💼 Negocios y Comercio (29 APIs, 41 endpoints)
+# 💼 Negocios y Comercio (29 APIs · 40 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -162,12 +162,11 @@
   - **Endpoints:**
     - ✅ 🔑 `403` `auth_required` `GET` [`https://sre.cl/api/company_info?token=token_publico&rut=76883241-2&actualizado=False`](https://sre.cl/api/company_info?token=token_publico&rut=76883241-2&actualizado=False) — Consulta individual por RUT. El token se envía como query param. También admite POST para consultas masivas (hasta 100 RUTs) y búsqueda por razón social
 
-- **Jumpseller - API de E-commerce** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
+- **Jumpseller - API de E-commerce** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
   - 🌐 [https://jumpseller.com/support/api/](https://jumpseller.com/support/api/)
   - 📜 [OpenAPI Spec](https://api.jumpseller.com/swagger.json)
   - 📝 API REST de la plataforma chilena de e-commerce Jumpseller para gestionar productos, pedidos, clientes, envíos y promociones; autenticación por API key o HTTP Basic
   - **Endpoints:**
-    - ✅ `200` `JSON` `GET` [`https://api.jumpseller.com/swagger.json`](https://api.jumpseller.com/swagger.json) — Especificación Swagger/OpenAPI de la API v1
     - ✅ 🔑 `403` `auth_required` `GET` [`https://api.jumpseller.com/v1/products.json`](https://api.jumpseller.com/v1/products.json) — Productos de la tienda. Requiere login y API token (o api key en query param)
 
 - **Nubox - API de Facturación y Gestión** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)

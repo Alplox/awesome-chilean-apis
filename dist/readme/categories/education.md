@@ -1,6 +1,6 @@
 <a id="cat-education"></a>
 
-# 📚 Educación (3 APIs, 3 endpoints)
+# 📚 Educación (2 APIs · 1 dataset · 1 portal · 5 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -10,18 +10,25 @@
   - 🌐 [https://datosabiertos.mineduc.cl/](https://datosabiertos.mineduc.cl/)
   - 📝 Plataforma de datos abiertos del Ministerio de Educación: 21+ conjuntos de datos sobre matrícula, docentes, establecimientos y sostenedores
   - **Endpoints:**
-    - ✅ `200` `HTML` `GET` [`https://datosabiertos.mineduc.cl/`](https://datosabiertos.mineduc.cl/) — Bases de datos descargables: matrícula, docentes, establecimientos, asistentes de la educación
-
-- **Superintendencia de Educación - Datos Abiertos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
-  - 🌐 [https://www.supereduc.cl/datosabiertos/](https://www.supereduc.cl/datosabiertos/)
-  - 📝 Repositorio de datos y estadísticas de la Superintendencia de Educación: denuncias, mediaciones, procesos administrativos sancionatorios
-  - **Endpoints:**
-    - ✅ `200` `HTML` `GET` [`https://www.supereduc.cl/datosabiertos/`](https://www.supereduc.cl/datosabiertos/) — Bases de datos descargables organizadas por año con esquemas de registros detallados
+    - ✅ `200` `Other` `GET` [`https://datosabiertos.mineduc.cl/wp-content/uploads/2026/10/Resumen-de-Matricula-EE-2026.rar`](https://datosabiertos.mineduc.cl/wp-content/uploads/2026/10/Resumen-de-Matricula-EE-2026.rar) — Base de datos comprimida (RAR) con el resumen de matrícula por establecimiento educacional, año 2026
 
 - **Agencia de Calidad de la Educación - Bases de Datos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://informacionestadistica.agenciaeducacion.cl/](https://informacionestadistica.agenciaeducacion.cl/)
   - 📝 Bases de datos de resultados de acceso público de la Agencia de Calidad de la Educación
   - **Endpoints:**
-    - ✅ `200` `HTML` `GET` [`https://informacionestadistica.agenciaeducacion.cl/`](https://informacionestadistica.agenciaeducacion.cl/) — Bases de datos de resultados educativos para descarga pública
+    - ✅ `200` `JSON` `GET` [`https://informacionestadistica.agenciaeducacion.cl/rest/familia/getAllByClasificador/0`](https://informacionestadistica.agenciaeducacion.cl/rest/familia/getAllByClasificador/0) — Listado JSON de familias de bases de datos nacionales disponibles (SIMCE, indicadores, categorías de desempeño)
+
+- **Biblioteca Nacional de Chile** ![portal](https://img.shields.io/badge/portal-purple)
+  - 🌐 [https://www.bibliotecanacional.cl](https://www.bibliotecanacional.cl)
+  - 📝 Catálogo digital y colecciones de la Biblioteca Nacional de Chile: patrimonio bibliográfico y documentos digitalizados.
+  - 🗂️ Catálogo web con datos (sin endpoint de API)
+
+- **Superintendencia de Educación - Datos Abiertos** ![Active](https://img.shields.io/badge/3_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://www.supereduc.cl/datosabiertos/](https://www.supereduc.cl/datosabiertos/)
+  - 📝 Repositorio de datos y estadísticas de la Superintendencia de Educación: denuncias, gestión colaborativa de conflictos y procesos administrativos sancionatorios, descargables por año en ZIP (CSV + estadísticas)
+  - **Endpoints:**
+    - ✅ `200` `Other` `GET` [`https://www.supereduc.cl/wp-content/uploads/2026/10/DEN_2025.zip`](https://www.supereduc.cl/wp-content/uploads/2026/10/DEN_2025.zip) — Base de denuncias ingresadas 2025 en CSV con estadísticas descriptivas (ZIP, ~1,8 MB)
+    - ✅ `200` `Other` `GET` [`https://www.supereduc.cl/wp-content/uploads/2026/07/Gestion-colaborativa-de-conflictos-2025.zip`](https://www.supereduc.cl/wp-content/uploads/2026/07/Gestion-colaborativa-de-conflictos-2025.zip) — Base de solicitudes de gestión colaborativa de conflictos 2025 (ZIP, ~250 KB)
+    - ✅ `200` `Other` `GET` [`https://www.supereduc.cl/wp-content/uploads/2026/12/BD-PA-Finalizados-2026.zip`](https://www.supereduc.cl/wp-content/uploads/2026/12/BD-PA-Finalizados-2026.zip) — Base de procesos administrativos sancionatorios finalizados 2026 (ZIP, ~1,1 MB)
 
 [⬆ Volver al índice](../../../README.md)

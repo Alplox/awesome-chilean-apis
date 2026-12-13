@@ -1,6 +1,6 @@
 <a id="cat-finance"></a>
 
-# 💰 Finanzas e Impuestos (22 APIs, 43 endpoints)
+# 💰 Finanzas e Impuestos (22 APIs · 1 dataset · 1 portal · 43 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -51,17 +51,11 @@
     - ✅ `200` `JSON` `GET` [`https://www.buda.com/api/v2/tickers`](https://www.buda.com/api/v2/tickers) — Entrega la varianción del precio en el último día y en la última semana, junto con el precio de la última transacción (last_price) para cada mercado
     - ✅ 🔑 `403` `auth_required` `GET` [`https://www.buda.com/api/`](https://www.buda.com/api/) — Las llamadas privadas consisten en endpoints que acceden a información privada del usuario que las invocan, les permiten crear o cancelar órdenes o les permiten abonar o retirar dinero hacia o desde el exchange
 
-- **BCI API Market** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
-  - 🌐 [https://www.bci.cl/apimarket](https://www.bci.cl/apimarket)
-  - 📝 APIs públicas del Banco de Crédito e Inversiones: cuentas, indicadores económicos e información del banco
-  - **Endpoints:**
-    - ✅ 🔑 `403` `auth_required` `GET` [`https://www.bci.cl/apimarket`](https://www.bci.cl/apimarket) — APIs financieras del Banco BCI
-
 - **queTalMiAFP** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://www.quetalmiafp.cl/AccederCuotas](https://www.quetalmiafp.cl/AccederCuotas)
   - 📝 API de valores de cuotas de las AFP, gratuita y sin restricciones
   - **Endpoints:**
-    - ✅ 🔑 `200` `HTML` `GET` [`https://www.quetalmiafp.cl/AccederCuotas`](https://www.quetalmiafp.cl/AccederCuotas) — Valores diarios de las cuotas de las AFP
+    - ✅ 🔑 `400` `Other` `GET` [`https://www.quetalmiafp.cl/api/Cuota/ObtenerCuotas`](https://www.quetalmiafp.cl/api/Cuota/ObtenerCuotas) — Valores diarios de cuotas de las AFP por rango de fechas y fondos; requiere cabecera X-API-Key
 
 - **Magnet Data - API de Datos Públicos Chilenos** ![Active](https://img.shields.io/badge/4_endpoints-active-brightgreen)
   - 🌐 [https://data.magnet.cl/](https://data.magnet.cl/)
@@ -136,12 +130,11 @@
   - **Endpoints:**
     - ✅ 🔑 `401` `auth_required` `GET` [`https://api.chipax.com/`](https://api.chipax.com/) — API de datos financieros: movimientos bancarios, DTEs del SII, conciliación
 
-- **Toolrail - UF, UTM, RUT y Feriados** ![Active](https://img.shields.io/badge/3_endpoints-active-brightgreen) ![freemium](https://img.shields.io/badge/freemium-orange)
+- **Toolrail - UF, UTM, RUT y Feriados** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen) ![freemium](https://img.shields.io/badge/freemium-orange)
   - 🌐 [https://toolrail.dev/es](https://toolrail.dev/es)
   - 📜 [OpenAPI Spec](https://toolrail.dev/openapi.json)
   - 📝 API HTTP chilena para UF, indicadores económicos, feriados, validación de RUT e IVA, con cuota gratuita diaria y MCP para agentes de IA
   - **Endpoints:**
-    - ✅ `200` `JSON` `GET` [`https://toolrail.dev/openapi.json`](https://toolrail.dev/openapi.json) — Especificación OpenAPI de los endpoints de Chile y LATAM
     - ✅ `200` `JSON` `GET` [`https://toolrail.dev/cl/uf?monto=50&direccion=uf-clp`](https://toolrail.dev/cl/uf?monto=50&direccion=uf-clp) — Convierte un monto en UF a pesos chilenos (o viceversa) con el valor y la fecha de la UF
     - ✅ `200` `JSON` `GET` [`https://toolrail.dev/cl/feriados?year=2026`](https://toolrail.dev/cl/feriados?year=2026) — Feriados nacionales de un año (parámetro year)
 
@@ -164,5 +157,22 @@
   - 📝 API pública JSON gratuita y sin API key con indicadores del Banco Central, parámetros laborales, tasas tributarias, comisiones de las AFP y feriados oficiales de Chile, bajo licencia CC BY 4.0
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://calculadorachile.cl/api/v1/parametros`](https://calculadorachile.cl/api/v1/parametros) — UF, UTM, dólar y euro observado, IPC, sueldo mínimo, topes imponibles, gratificación, IVA, retenciones de honorarios, comisiones AFP y próximo feriado
+
+- **BCI API Market** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
+  - 🌐 [https://www.bci.cl/apimarket](https://www.bci.cl/apimarket)
+  - 📝 API Market del Banco BCI: APIs para notificaciones de movimientos en cuentas corrientes empresariales y widgets de consumo; requiere registro en el Portal de Desarrolladores y una subscription key
+  - **Endpoints:**
+    - ✅ 🔑 `404` `auth_required` `POST` [`https://apipartner.bci.cl/sandbox/v2/api-business-notifications/subscription`](https://apipartner.bci.cl/sandbox/v2/api-business-notifications/subscription) — Crea la suscripción del webhook de notificaciones de transferencias para una cuenta corriente empresarial (sandbox)
+    - ✅ 🔑 `404` `auth_required` `POST` [`https://apipartner.bci.cl/sandbox/v2/api-business-notifications/simulations`](https://apipartner.bci.cl/sandbox/v2/api-business-notifications/simulations) — Simula una notificación de transferencia para probar el webhook en el entorno sandbox
+
+- **TGR - Tesorería General de la República** ![portal](https://img.shields.io/badge/portal-purple)
+  - 🌐 [https://www.tgr.cl](https://www.tgr.cl)
+  - 📝 Portal de la Tesorería General de la República: trámites de pagos, devoluciones e indicadores económicos.
+  - 🗂️ Catálogo web con datos (sin endpoint de API)
+
+- **Superintendencia de Pensiones** ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://www.spensiones.cl](https://www.spensiones.cl)
+  - 📝 Estadísticas y bases de datos del sistema de pensiones, AFP y seguros de cesantía.
+  - 📥 Datos descargables desde el sitio (sin endpoint de API)
 
 [⬆ Volver al índice](../../../README.md)

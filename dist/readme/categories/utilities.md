@@ -1,6 +1,6 @@
 <a id="cat-utilities"></a>
 
-# 🔧 Servicios Básicos (2 APIs, 2 endpoints)
+# 🔧 Servicios Básicos (2 APIs · 1 dataset · 2 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -17,5 +17,10 @@
   - 📝 APIs del Coordinador Eléctrico Nacional (operación, SIP, mercados, medidas). Requiere registro gratuito en el portal y API Key u OpenID; las APIs públicas (SIP) se activan de inmediato sin aprobación
   - **Endpoints:**
     - ✅ 🔑 `403` `auth_required` `GET` [`https://operacion.api.coordinador.cl/reportes/v3/generation`](https://operacion.api.coordinador.cl/reportes/v3/generation) — Clasificación de generación del sistema OpReal (Gerencia de Operaciones). Requiere API Key del portal
+
+- **SISS - Superintendencia de Servicios Sanitarios** ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://datos.siss.cl](https://datos.siss.cl)
+  - 📝 Datos abiertos sanitarios: calidad del agua, coberturas, sanciones y planes de desarrollo.
+  - 📥 Datos descargables desde el sitio (sin endpoint de API)
 
 [⬆ Volver al índice](../../../README.md)

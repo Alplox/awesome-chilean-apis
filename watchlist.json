@@ -1,85 +1,13 @@
 [
-  {
-    "id": "ministerio-salud",
-    "name": "MINSAL - Ministerio de Salud",
-    "url": "https://www.minsal.cl",
-    "category": "health",
-    "description": "API del Ministerio de Salud con datos epidemiológicos y campañas",
-    "reason": "Sin endpoint API público verificado",
-    "endpoints": []
-  },
-  {
-    "id": "onemi-senapred",
-    "name": "SENAPRED - Servicio Nacional de Prevención y Respuesta ante Desastres (ex-ONEMI)",
-    "url": "https://www.senapred.gob.cl",
-    "category": "notifications",
-    "description": "API de alertas y emergencias del sistema nacional de protección civil. Sucesor de ONEMI (Ley 21.364)",
-    "reason": "Sin endpoint API público verificado. ONEMI fue renombrado a SENAPRED en 2022",
-    "endpoints": []
-  },
-  {
-    "id": "meteochile",
-    "name": "Dirección Meteorológica de Chile",
-    "url": "https://www.meteochile.gob.cl",
-    "category": "weather",
-    "description": "API meteorológica con pronósticos, estaciones y alertas climáticas",
-    "reason": "Sin endpoint API público verificado",
-    "endpoints": []
-  },
-  {
-    "id": "carabineros-transito",
-    "name": "Carabineros de Chile - Tránsito",
-    "url": "https://www.carabineros.cl",
-    "category": "transport",
-    "description": "API de información de tránsito y seguridad vial de Carabineros",
-    "reason": "Sin endpoint API público verificado",
-    "endpoints": []
-  },
-  {
-    "id": "super-salud",
-    "name": "Superintendencia de Salud",
-    "url": "https://www.supersalud.gob.cl",
-    "category": "health",
-    "description": "API de la Superintendencia de Salud con indicadores Isapres y Fonasa",
-    "reason": "Sin endpoint API público verificado",
-    "endpoints": []
-  },
-  {
-    "id": "tgr",
-    "name": "TGR - Tesorería General de la República",
-    "url": "https://www.tgr.cl",
-    "category": "finance",
-    "description": "API de la Tesorería General de la República para pagos y devoluciones",
-    "reason": "Sin endpoint API público verificado",
-    "endpoints": []
-  },
-  {
-    "id": "biblioteca-nacional",
-    "name": "Biblioteca Nacional de Chile",
-    "url": "https://www.bibliotecanacional.cl",
-    "category": "education",
-    "description": "API del catálogo digital de la Biblioteca Nacional de Chile",
-    "reason": "Sin endpoint API público verificado",
-    "endpoints": []
-  },
-  {
-    "id": "serviu",
-    "name": "SERVIU - Servicios de Vivienda y Urbanización",
-    "url": "https://www.serviu.cl",
-    "category": "government",
-    "description": "API de los Servicios de Vivienda y Urbanización",
-    "reason": "Sin endpoint API público verificado",
-    "endpoints": []
-  },
-  {
-    "id": "ley-lobby",
-    "name": "Plataforma Ley de Lobby",
-    "url": "https://www.leylobby.gob.cl",
-    "category": "government",
-    "description": "API de la plataforma de lobby del Gobierno de Chile",
-    "reason": "Sitio en mantenimiento, solo hay documentación sin API verificable",
-    "endpoints": []
-  },
+
+
+
+
+
+
+
+
+
   {
     "id": "queafp",
     "name": "queAFP",
@@ -128,53 +56,7 @@
     ],
     "reason": "Endpoint sin respuesta (timeout) en la última verificación; pendiente de re-chequeo"
   },
-  {
-    "id": "registro-civil",
-    "name": "Registro Civil e Identificación",
-    "url": "https://www.registrocivil.cl",
-    "category": "government",
-    "description": "Servicios del Registro Civil para obtención de certificados y trámites en línea",
-    "endpoints": [],
-    "reason": "Sin endpoint API público verificado"
-  },
-  {
-    "id": "red-metropolitana",
-    "name": "Red Metropolitana de Movilidad",
-    "url": "https://www.red.cl",
-    "category": "transport",
-    "description": "API del transporte público de Santiago: paraderos, recorridos y estado del servicio",
-    "endpoints": [
-      {
-        "id": "red-paraderos",
-        "name": "Paraderos Cercanos",
-        "url": "https://www.red.cl/restservice_v2/rest/conocedor/paraderosCercanos",
-        "method": "GET",
-        "auth": "none",
-        "format": "JSON",
-        "description": "Paraderos cercanos a una ubicación geográfica",
-        "status": "broken",
-        "last_status_code": 404,
-        "last_response_format": "empty",
-        "last_checked": "2026-06-26T22:08:38.293Z",
-        "last_error": "HTTP 404"
-      },
-      {
-        "id": "red-estado-servicio",
-        "name": "Estado del Servicio",
-        "url": "https://www.red.cl/restservice_v2/rest/mensaje",
-        "method": "GET",
-        "auth": "none",
-        "format": "JSON",
-        "description": "Estado operacional del servicio de transporte",
-        "status": "broken",
-        "last_status_code": 404,
-        "last_response_format": "empty",
-        "last_checked": "2026-06-26T22:08:40.142Z",
-        "last_error": "HTTP 404"
-      }
-    ],
-    "reason": "Endpoints caídos en la última verificación; requieren revisión antes de promocionar a la base de datos"
-  },
+
   {
     "id": "roison-cl",
     "name": "api.roison.cl",
@@ -208,15 +90,7 @@
     "reason": "Sin endpoint público verificado: el acceso se solicita por correo según su documentación",
     "endpoints": []
   },
-  {
-    "id": "interoperabilidad-minsal",
-    "name": "Interoperabilidad MINSAL",
-    "url": "https://interoperabilidad.minsal.cl/",
-    "category": "health",
-    "description": "Arquitectura nacional de interoperabilidad en salud: guias HL7 FHIR del Indice Maestro de Pacientes (MPI) y Directorio de Prestadores (HPD)",
-    "reason": "No hay servidor FHIR publico consumible; el sitio publica guias de implementacion HL7 FHIR para integradores",
-    "endpoints": []
-  },
+
   {
     "id": "dpa-subdere",
     "name": "API División Político Administrativa - SUBDERE",
@@ -289,15 +163,7 @@
     "reason": "El host no resuelve DNS desde la red de verificación (getaddrinfo ENOENT, sep 2026). Re-chequear y promover cuando resuelva; el endpoint actual vive en api.tramites.cne.cl",
     "endpoints": []
   },
-  {
-    "id": "servel",
-    "name": "Servel - Servicio Electoral",
-    "url": "https://www.servel.cl",
-    "category": "government",
-    "description": "Resultados electorales preliminares e históricos, consulta de datos electorales y padrones",
-    "reason": "Sin endpoint API público documentado: resultados en ZIP descargables y app web (provisorios.servel.cl); consulta.servel.cl exige RUN con captcha",
-    "endpoints": []
-  },
+
   {
     "id": "sea-seia",
     "name": "SEA - Proyectos sometidos al SEIA (ArcGIS)",
@@ -364,24 +230,8 @@
     "reason": "La API es para instituciones del Estado y no hay endpoint público consumible sin convenio; solo se publica el manual de integración.",
     "endpoints": []
   },
-  {
-    "id": "pjud",
-    "name": "Poder Judicial - Consulta de Causas",
-    "url": "https://www.pjud.cl",
-    "category": "government",
-    "description": "Consulta pública de causas judiciales de Chile.",
-    "reason": "Sin API oficial documentada; la consulta web exige captcha. Las APIs de terceros (Nexulex, Khipu) son comerciales.",
-    "endpoints": []
-  },
-  {
-    "id": "contraloria",
-    "name": "Contraloría General de la República - Datos Abiertos",
-    "url": "https://contraloria.cl/multisite/datos-abiertos",
-    "category": "government",
-    "description": "Datos abiertos de la gestión institucional de la Contraloría (dictámenes, informes, obras).",
-    "reason": "El portal publica datos y descargas pero no una API REST documentada; solo hay servicios de terceros.",
-    "endpoints": []
-  },
+
+
   {
     "id": "sag",
     "name": "SAG - Servicio Agrícola y Ganadero",
@@ -400,24 +250,8 @@
     "reason": "Los web services SOAP requieren certificado digital y autorización; no hay endpoints públicos GET documentados.",
     "endpoints": []
   },
-  {
-    "id": "spensiones",
-    "name": "Superintendencia de Pensiones",
-    "url": "https://www.spensiones.cl",
-    "category": "finance",
-    "description": "Estadísticas y bases de datos del sistema de pensiones, AFP y seguros de cesantía.",
-    "reason": "Sin API pública documentada; las bases se publican como descargas CSV/XML.",
-    "endpoints": []
-  },
-  {
-    "id": "shoa",
-    "name": "SHOA - Servicio Hidrográfico y Oceanográfico",
-    "url": "https://www.shoa.cl",
-    "category": "environment",
-    "description": "Pronósticos de mareas, nivel del mar y datos oceanográficos de Chile.",
-    "reason": "Los datos se publican en páginas HTML y publicaciones; no hay API REST documentada.",
-    "endpoints": []
-  },
+
+
   {
     "id": "defontana",
     "name": "Defontana - API ERP",
@@ -451,24 +285,8 @@
     "reason": "Sin portal de desarrolladores público propio; el acceso se ofrece mediante agregadores como Khipu y Tupana.",
     "endpoints": []
   },
-  {
-    "id": "siss",
-    "name": "SISS - Superintendencia de Servicios Sanitarios",
-    "url": "https://datos.siss.cl",
-    "category": "utilities",
-    "description": "Datos abiertos sanitarios: calidad del agua, coberturas, sanciones y planes de desarrollo.",
-    "reason": "El portal de datos no expone una API JSON (sin CKAN/REST); los datos se descargan desde el sitio.",
-    "endpoints": []
-  },
-  {
-    "id": "fonasa-datos-abiertos",
-    "name": "FONASA - Datos Abiertos",
-    "url": "https://datosabiertos.fonasa.cl",
-    "category": "health",
-    "description": "Estadísticas de beneficiarios, cotizantes, prestaciones y financiamiento del seguro público.",
-    "reason": "Portal WordPress con datasets descargables; no hay API de datos documentada (solo la API del CMS).",
-    "endpoints": []
-  },
+
+
   {
     "id": "sec-puntos-carga",
     "name": "SEC - Puntos de Carga Eléctricos",
@@ -478,15 +296,7 @@
     "reason": "La SEC anunció una API pública de puntos de carga pero aún no está publicada.",
     "endpoints": []
   },
-  {
-    "id": "diario-oficial",
-    "name": "Diario Oficial de la República de Chile",
-    "url": "https://www.diariooficial.interior.gob.cl",
-    "category": "government",
-    "description": "Publicación oficial de leyes, decretos, avisos y sociedades constituidas, modificadas o disueltas.",
-    "reason": "Sin API oficial documentada; consulta web y verificación por CVE, con descargas PDF/ZIP. Existen servicios de terceros (Better Llama, CheckAuditor).",
-    "endpoints": []
-  },
+
   {
     "id": "propiteq",
     "name": "Propiteq - API Inmobiliaria",
@@ -512,24 +322,6 @@
     "category": "business",
     "description": "APIs para cotizar y confirmar seguros de más de 12 compañías en Chile e identificar al cliente.",
     "reason": "Portal Azure API Management con suscripción; no hay endpoint público sin credenciales.",
-    "endpoints": []
-  },
-  {
-    "id": "sinim",
-    "name": "SINIM - Sistema Nacional de Información Municipal",
-    "url": "https://datos.sinim.gov.cl",
-    "category": "government",
-    "description": "Datos municipales de Chile: finanzas, gasto, personal y gestión de las municipalidades, usado por proyectos como Chile en Cifras.",
-    "reason": "Sin API REST documentada; los datos se publican en el portal y se consumen por descargas o scraping.",
-    "endpoints": []
-  },
-  {
-    "id": "consejo-transparencia-datos",
-    "name": "Consejo para la Transparencia - Datos Abiertos",
-    "url": "https://www.consejotransparencia.cl/datos-abiertos/",
-    "category": "government",
-    "description": "Catálogo de datos abiertos del CPLT: casos, reclamos, estudios nacionales y datos de portales de transparencia en CSV, XML, JSON y XLSX.",
-    "reason": "Publica descargas de archivos pero no una API REST documentada.",
     "endpoints": []
   }
 ]

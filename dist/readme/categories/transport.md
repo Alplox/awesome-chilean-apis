@@ -1,6 +1,6 @@
 <a id="cat-transport"></a>
 
-# 🚌 Transporte y Tránsito (9 APIs, 24 endpoints)
+# 🚌 Transporte y Tránsito (9 APIs · 1 portal · 26 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -31,11 +31,12 @@
     - ✅ 🔑 `404` `auth_required` `POST` [`https://chile.getapi.cl/v1/tollroutes/api/calculate-by-path`](https://chile.getapi.cl/v1/tollroutes/api/calculate-by-path) — Calcula peajes desde un recorrido GPS
     - ✅ 🔑 `404` `auth_required` `POST` [`https://chile.getapi.cl/v1/tollroutes/api/route-cost-by-coords`](https://chile.getapi.cl/v1/tollroutes/api/route-cost-by-coords) — Calcula peajes entre dos coordenadas GPS
 
-- **GTFS Red Metropolitana de Movilidad** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
-  - 🌐 [https://www.dtpm.cl/index.php/noticias/gtfs-vigente](https://www.dtpm.cl/index.php/noticias/gtfs-vigente)
-  - 📝 Datos abiertos GTFS del transporte público de Santiago: ~380 servicios de bus, 136 estaciones de Metro, 11.000+ paraderos
+- **Red Metropolitana de Movilidad** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+  - 🌐 [https://www.red.cl/](https://www.red.cl/)
+  - 📝 API REST pública del sistema de transporte Red Metropolitana de Santiago: servicios de bus y paradas; complementa los datos abiertos GTFS del transporte público (~380 servicios, 136 estaciones de Metro, 11.000+ paraderos)
   - **Endpoints:**
-    - ✅ `200` `HTML` `GET` [`https://www.dtpm.cl/index.php/noticias/gtfs-vigente`](https://www.dtpm.cl/index.php/noticias/gtfs-vigente) — Descarga del feed GTFS con horarios, rutas, paradas y shapes del transporte público
+    - ✅ `200` `JSON` `GET` [`https://www.red.cl/restservice_v2/rest/getservicios/all`](https://www.red.cl/restservice_v2/rest/getservicios/all) — Listado JSON con los códigos de todos los servicios de bus de la Red Metropolitana de Movilidad
+    - ✅ `200` `JSON` `GET` [`https://www.red.cl/restservice_v2/rest/getparadas/all`](https://www.red.cl/restservice_v2/rest/getparadas/all) — Listado JSON de paraderos del sistema con sus coordenadas y servicios asociados
 
 - **Shipit - API de Logística** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
   - 🌐 [https://developers.shipit.cl/](https://developers.shipit.cl/)
@@ -74,5 +75,11 @@
   - 📝 API comunitaria (Go, GPL-3.0) que consulta los sitios oficiales de Red y Metro. Solo el estado de la red de Metro responde actualmente; paraderos (400) y saldo bip! (500) fallan por cambios en los sitios de origen. Sin autenticación
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://api.xor.cl/red/metro-network`](https://api.xor.cl/red/metro-network) — Estado en vivo de la red de Metro según la página oficial (issues, time, lines por línea; 0 operativa, 1 cerrada temporal, 2 no habilitada, 3 accesos cerrados). lines viene vacío cuando no hay incidentes
+
+- **Carabineros de Chile - Tránsito** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![portal](https://img.shields.io/badge/portal-purple)
+  - 🌐 [https://www.carabineros.cl/transparencia-proactiva/seguridad-vial](https://www.carabineros.cl/transparencia-proactiva/seguridad-vial)
+  - 📝 Transparencia Proactiva de Carabineros de Chile: reportes mensuales de siniestros viales, accidentes, personas y vehículos en XLSX.
+  - **Endpoints:**
+    - ✅ `200` `XML` `GET` [`https://www.carabineros.cl/documentos/85/descargar`](https://www.carabineros.cl/documentos/85/descargar) — Reporte OS2 de siniestros viales de octubre 2026 en XLSX (~205 KB); el enlace cambia con cada publicación mensual
 
 [⬆ Volver al índice](../../../README.md)

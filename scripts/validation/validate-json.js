@@ -8,6 +8,7 @@ import {
   ALLOWED_FORMATS,
   ALLOWED_RESPONSE_FORMATS,
   ALLOWED_PRICING,
+  ALLOWED_TYPES,
 } from '../../lib/api-utils.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -168,6 +169,10 @@ function validateApiCommon(api, apiPath) {
 
   if (!api.description || typeof api.description !== 'string') {
     error(`${apiPath}.description`, 'Must be a non-empty string');
+  }
+
+  if (api.type !== undefined && !ALLOWED_TYPES.includes(api.type)) {
+    error(`${apiPath}.type`, `Unknown type "${api.type}". Allowed: ${ALLOWED_TYPES.join(', ')}`);
   }
 
   return true;

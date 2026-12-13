@@ -1,6 +1,6 @@
 <a id="cat-government"></a>
 
-# 🏛️ Gobierno y Datos Públicos (24 APIs, 62 endpoints)
+# 🏛️ Gobierno y Datos Públicos (23 APIs · 6 datasets · 4 portales · 67 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -118,23 +118,17 @@
   - **Endpoints:**
     - ✅ `200` `HTML` `GET` [`https://bidat.gob.cl/datos-abiertos`](https://bidat.gob.cl/datos-abiertos) — Descarga de datos sociales y de inversión pública del Ministerio
 
-- **Energía Abierta - CNE** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
-  - 🌐 [http://energiaabierta.cl/](http://energiaabierta.cl/)
-  - 📝 Plataforma de datos abiertos del sector energético de Chile de la Comisión Nacional de Energía: distribución geográfica de infraestructura, redes de distribución y datos de generación
-  - **Endpoints:**
-    - ✅ `301` `redirect` `GET` [`http://energiaabierta.cl/`](http://energiaabierta.cl/) — Acceso a datasets del sector energético: generación, distribución, subestaciones y redes
-
 - **Cámara de Diputados - Datos Abiertos Legislativos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://www.camara.cl/transparencia/datosAbiertos.aspx](https://www.camara.cl/transparencia/datosAbiertos.aspx)
   - 📝 Portal de datos abiertos de la Cámara de Diputados de Chile: sesiones, votaciones, proyectos de ley, diputados y transparencia activa. API SOAP/REST
   - **Endpoints:**
-    - ✅ `403` `auth_required` `GET` [`https://www.camara.cl/transparencia/datosAbiertos.aspx`](https://www.camara.cl/transparencia/datosAbiertos.aspx) — Catalogo de metodos SOAP/REST de datos abiertos: sesiones, votaciones, proyectos de ley y datos de diputados
+    - ✅ `200` `XML` `GET` [`https://opendata.camara.cl/wscamaradiputados.asmx?WSDL`](https://opendata.camara.cl/wscamaradiputados.asmx?WSDL) — WSDL del servicio SOAP de datos abiertos de la Cámara: diputados vigentes, períodos y votaciones
 
 - **Senado de Chile - Datos Abiertos Legislativos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://www.senado.cl/transparencia/datos-abiertos-legislativos](https://www.senado.cl/transparencia/datos-abiertos-legislativos)
   - 📝 Portal de datos abiertos del Senado de Chile: senadores, sesiones, proyectos de ley, votaciones y transparencia activa
   - **Endpoints:**
-    - ✅ `403` `auth_required` `GET` [`https://www.senado.cl/transparencia/datos-abiertos-legislativos`](https://www.senado.cl/transparencia/datos-abiertos-legislativos) — Descarga de datos abiertos legislativos: senadores, proyectos, votaciones y sesiones
+    - ✅ `403` `auth_required` `GET` [`https://tramitacion.senado.cl/wspublico/senadores_vigentes.php`](https://tramitacion.senado.cl/wspublico/senadores_vigentes.php) — Servicio público XML con el listado de senadores vigentes; protegido por WAF Cloudflare frente a clientes automatizados
 
 - **Observa MinCiencia - Datos Abiertos del Ministerio de Ciencia** ![Active](https://img.shields.io/badge/3_endpoints-active-brightgreen)
   - 🌐 [https://observa.minciencia.gob.cl/](https://observa.minciencia.gob.cl/)
@@ -192,5 +186,61 @@
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://observatoriopublico.cl/api/v1/index.json`](https://observatoriopublico.cl/api/v1/index.json) — Lista de recursos publicados y fecha de generación
     - ✅ `200` `JSON` `GET` [`https://observatoriopublico.cl/api/v1/chile.json`](https://observatoriopublico.cl/api/v1/chile.json) — Todos los indicadores con dato para Chile y su serie completa
+
+- **Consejo para la Transparencia - Datos Abiertos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://www.consejotransparencia.cl/datos-abiertos/](https://www.consejotransparencia.cl/datos-abiertos/)
+  - 📝 Repositorio de datos abiertos del Consejo para la Transparencia (CPLT): casos, reclamos, estudios y bases de fiscalización en CSV y XML
+  - **Endpoints:**
+    - ✅ `200` `CSV` `GET` [`https://consejotransparencia.cl/transparencia_activa/datoabierto/archivosFiscalizacion/BBDD_ENF_2019.csv`](https://consejotransparencia.cl/transparencia_activa/datoabierto/archivosFiscalizacion/BBDD_ENF_2019.csv) — Base de datos de la Encuesta Nacional de Funcionarios del sector público, edición 2019 (~1 MB)
+
+- **Energía Abierta - CNE** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://energiaabierta.cl/](https://energiaabierta.cl/)
+  - 📝 Plataforma de datos abiertos del sector energético de Chile de la Comisión Nacional de Energía (CNE): estadísticas de electricidad, hidrocarburos, ERNC y balance energético, con descargas públicas en ZIP y SharePoint
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://energiaabierta.cl/wp-json/wp/v2/datasets-estadistica`](https://energiaabierta.cl/wp-json/wp/v2/datasets-estadistica) — Listado JSON de los datasets estadísticos publicados por la plataforma, con su categoría, organismo y enlace a cada ficha
+
+- **SERVIU - Servicios de Vivienda y Urbanización** ![portal](https://img.shields.io/badge/portal-purple)
+  - 🌐 [https://www.serviu.cl](https://www.serviu.cl)
+  - 📝 Portales de los Servicios de Vivienda y Urbanización (SERVIU), dentro del sitio del Ministerio de Vivienda y Urbanismo.
+  - 🗂️ Catálogo web con datos (sin endpoint de API)
+
+- **Plataforma Ley de Lobby** ![portal](https://img.shields.io/badge/portal-purple)
+  - 🌐 [https://www.leylobby.gob.cl](https://www.leylobby.gob.cl)
+  - 📝 Plataforma pública de la Ley de Lobby: audiencias, viajes y donativos registrados por los organismos del Estado.
+  - 🗂️ Catálogo web con datos (sin endpoint de API)
+
+- **Registro Civil e Identificación** ![portal](https://img.shields.io/badge/portal-purple)
+  - 🌐 [https://www.registrocivil.cl](https://www.registrocivil.cl)
+  - 📝 Sitio del Registro Civil e Identificación: obtención de certificados y trámites en línea.
+  - 🗂️ Catálogo web con datos (sin endpoint de API)
+
+- **Servel - Servicio Electoral** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://www.servel.cl](https://www.servel.cl)
+  - 📝 Resultados electorales preliminares e históricos, consulta de datos electorales y padrones, publicados como archivos descargables
+  - **Endpoints:**
+    - ✅ `200` `XML` `GET` [`https://www.servel.cl/wp-content/uploads/2026/10/DATOS_PADRON_DEFINITIVO_1988-2009.xlsx`](https://www.servel.cl/wp-content/uploads/2026/10/DATOS_PADRON_DEFINITIVO_1988-2009.xlsx) — Datos del padrón electoral definitivo 1988-2009 en XLSX (~62 KB)
+
+- **Poder Judicial - Consulta de Causas** ![portal](https://img.shields.io/badge/portal-purple)
+  - 🌐 [https://www.pjud.cl](https://www.pjud.cl)
+  - 📝 Consulta pública de causas judiciales de Chile en el sitio del Poder Judicial.
+  - 🗂️ Catálogo web con datos (sin endpoint de API)
+
+- **Contraloría General de la República - Datos Abiertos** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://contraloria.cl/multisite/datos-abiertos](https://contraloria.cl/multisite/datos-abiertos)
+  - 📝 Datos abiertos de la gestión institucional de la Contraloría: bases de auditorías y fiscalizaciones, contabilidad del Estado y personal, descargables en ZIP.
+  - **Endpoints:**
+    - ✅ `200` `Other` `GET` [`https://www.contraloria.cl/multisite/datos-abiertos/reportes/auditorias-fiscalizaciones/bases/Municipalidades_2020_2024_04022025.zip`](https://www.contraloria.cl/multisite/datos-abiertos/reportes/auditorias-fiscalizaciones/bases/Municipalidades_2020_2024_04022025.zip) — Base de auditorías y fiscalizaciones a municipalidades 2020-2024 (ZIP, ~3,8 MB)
+    - ✅ `200` `Other` `GET` [`https://www.contraloria.cl/multisite/datos-abiertos/reportes/auditorias-fiscalizaciones/bases/No_Municipales_2020_2025_04022025.zip`](https://www.contraloria.cl/multisite/datos-abiertos/reportes/auditorias-fiscalizaciones/bases/No_Municipales_2020_2025_04022025.zip) — Base de auditorías y fiscalizaciones a organismos no municipales 2020-2025 (ZIP, ~4,6 MB)
+
+- **Diario Oficial de la República de Chile** ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://www.diariooficial.interior.gob.cl](https://www.diariooficial.interior.gob.cl)
+  - 📝 Publicación oficial de leyes, decretos, avisos y sociedades constituidas, modificadas o disueltas.
+  - 📥 Datos descargables desde el sitio (sin endpoint de API)
+
+- **SINIM - Sistema Nacional de Información Municipal** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://datos.sinim.gov.cl](https://datos.sinim.gov.cl)
+  - 📝 Datos municipales de Chile: finanzas, gasto, personal y gestión de las municipalidades, usado por proyectos como Chile en Cifras.
+  - **Endpoints:**
+    - ✅ `200` `Other` `GET` [`https://datos.sinim.gov.cl/download/evolucion_presupuestaria_antes_de_nuble.zip`](https://datos.sinim.gov.cl/download/evolucion_presupuestaria_antes_de_nuble.zip) — Datos de evolución presupuestaria municipal (ZIP, ~75 KB)
 
 [⬆ Volver al índice](../../../README.md)

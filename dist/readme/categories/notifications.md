@@ -1,6 +1,6 @@
 <a id="cat-notifications"></a>
 
-# 📢 Alertas y Notificaciones (4 APIs, 8 endpoints)
+# 📢 Alertas y Notificaciones (4 APIs · 1 portal · 8 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -33,5 +33,10 @@
   - 📝 Mapa de sismos en tiempo real basado en el Centro Sismologico Nacional, con endpoint JSON de sismos
   - **Endpoints:**
     - ✅ `301` `redirect` `GET` [`https://temblores24.cl/api/sismos`](https://temblores24.cl/api/sismos) — Listado de sismos con campos: count, campos, data
+
+- **SENAPRED - Servicio Nacional de Prevención y Respuesta ante Desastres (ex-ONEMI)** ![portal](https://img.shields.io/badge/portal-purple)
+  - 🌐 [https://www.senapred.gob.cl](https://www.senapred.gob.cl)
+  - 📝 Portal de alertas y emergencias del sistema nacional de protección civil de Chile. Sucesor de ONEMI (Ley 21.364).
+  - 🗂️ Catálogo web con datos (sin endpoint de API)
 
 [⬆ Volver al índice](../../../README.md)
