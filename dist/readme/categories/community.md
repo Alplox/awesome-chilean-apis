@@ -1,6 +1,6 @@
 <a id="cat-community"></a>
 
-# 🤝 Comunidad y Otros (6 APIs · 17 endpoints)
+# 🤝 Comunidad y Otros (7 APIs · 19 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -53,5 +53,12 @@
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://datacultura.org/atlas/api/v1/eventos.json`](https://datacultura.org/atlas/api/v1/eventos.json) — Series con sus ediciones anidadas y los documentos fuente de cada campo
     - ✅ `200` `JSON` `GET` [`https://datacultura.org/atlas/api/v2/ediciones?region=08&desde=2015&hasta=2025`](https://datacultura.org/atlas/api/v2/ediciones?region=08&desde=2015&hasta=2025) — Ediciones filtradas por región, comuna, año, serie, organización, estado o disciplina, paginadas de 50 en 50 (máximo 200)
+
+- **Cinemark Chile - API de cines y cartelera** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+  - 🌐 [https://www.cinemark.cl/](https://www.cinemark.cl/)
+  - 📝 API BFF del sitio de Cinemark Chile: cines con dirección y coordenadas, y features del frontend.
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://bff.cinemark.cl/api/cinema/theaters?limit=9007199254740991`](https://bff.cinemark.cl/api/cinema/theaters?limit=9007199254740991) — Listado completo de cines con nombre, dirección, ciudad y coordenadas
+    - ✅ `200` `JSON` `GET` [`https://bff.cinemark.cl/api/get-features`](https://bff.cinemark.cl/api/get-features) — Flags de funcionalidades del sitio
 
 [⬆ Volver al índice](../../../README.md)

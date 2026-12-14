@@ -2,12 +2,12 @@
 # 🇨🇱 Awesome Chilean APIs
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/alplox/awesome-chilean-apis)
-![APIs](https://img.shields.io/badge/apis-110-brightgreen)
-![Endpoints](https://img.shields.io/badge/endpoints-246-blue)
+![APIs](https://img.shields.io/badge/apis-120-brightgreen)
+![Endpoints](https://img.shields.io/badge/endpoints-276-blue)
 ![Datasets](https://img.shields.io/badge/datasets-14-teal)
 ![Portales](https://img.shields.io/badge/portales-13-purple)
 
-> Directorio curado de APIs chilenas públicas y privadas con endpoints verificados. **110 APIs** y **246 endpoints**, más **27 datasets/portales** sin endpoint de API, organizados por categoría y mantenidos activamente.
+> Directorio curado de APIs chilenas públicas y privadas con endpoints verificados. **120 APIs** y **276 endpoints**, más **27 datasets/portales** sin endpoint de API, organizados por categoría y mantenidos activamente.
 
 ## 📑 Índice
 
@@ -15,19 +15,19 @@ Los listados completos están divididos por categoría en [`dist/readme/categori
 
 - <a id="cat-government"></a>[🏛️ Gobierno y Datos Públicos](dist/readme/categories/government.md) — 24 APIs · 7 datasets · 4 portales · 73 endpoints
 - <a id="cat-finance"></a>[💰 Finanzas e Impuestos](dist/readme/categories/finance.md) — 23 APIs · 1 dataset · 1 portal · 51 endpoints
-- <a id="cat-transport"></a>[🚌 Transporte y Tránsito](dist/readme/categories/transport.md) — 9 APIs · 1 portal · 26 endpoints
+- <a id="cat-transport"></a>[🚌 Transporte y Tránsito](dist/readme/categories/transport.md) — 11 APIs · 1 portal · 30 endpoints
 - <a id="cat-weather"></a>[🌤️ Clima y Meteorología](dist/readme/categories/weather.md) — 2 APIs · 1 portal · 2 endpoints
 - <a id="cat-environment"></a>[🌿 Medio Ambiente](dist/readme/categories/environment.md) — 4 APIs · 2 datasets · 1 portal · 7 endpoints
 - <a id="cat-education"></a>[📚 Educación](dist/readme/categories/education.md) — 2 APIs · 2 datasets · 1 portal · 6 endpoints
-- <a id="cat-health"></a>[🏥 Salud](dist/readme/categories/health.md) — 1 API · 1 dataset · 2 portales · 3 endpoints
+- <a id="cat-health"></a>[🏥 Salud](dist/readme/categories/health.md) — 3 APIs · 1 dataset · 2 portales · 8 endpoints
 - <a id="cat-maps"></a>[🗺️ Geografía y Mapas](dist/readme/categories/maps.md) — 4 APIs · 1 portal · 11 endpoints
-- <a id="cat-business"></a>[💼 Negocios y Comercio](dist/readme/categories/business.md) — 29 APIs · 40 endpoints
+- <a id="cat-business"></a>[💼 Negocios y Comercio](dist/readme/categories/business.md) — 34 APIs · 59 endpoints
 - <a id="cat-utilities"></a>[🔧 Servicios Básicos](dist/readme/categories/utilities.md) — 2 APIs · 1 dataset · 2 endpoints
 - <a id="cat-notifications"></a>[📢 Alertas y Notificaciones](dist/readme/categories/notifications.md) — 4 APIs · 1 portal · 8 endpoints
-- <a id="cat-community"></a>[🤝 Comunidad y Otros](dist/readme/categories/community.md) — 6 APIs · 17 endpoints
-- 🗂️ [Sin endpoint verificado (watchlist)](dist/readme/watchlist.md) — 24 entradas: 24 APIs
+- <a id="cat-community"></a>[🤝 Comunidad y Otros](dist/readme/categories/community.md) — 7 APIs · 19 endpoints
+- 🗂️ [Sin endpoint verificado (watchlist)](dist/readme/watchlist.md) — 30 entradas: 30 APIs
 
-> Última actualización: 13 de diciembre de 2026
+> Última actualización: 14 de diciembre de 2026
 
 ---
 

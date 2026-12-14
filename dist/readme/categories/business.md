@@ -1,6 +1,6 @@
 <a id="cat-business"></a>
 
-# 💼 Negocios y Comercio (29 APIs · 40 endpoints)
+# 💼 Negocios y Comercio (34 APIs · 59 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -45,10 +45,19 @@
   - **Endpoints:**
     - ✅ 🔑 `401` `auth_required` `POST` [`https://webpay3g.transbank.cl/rswebpaytransaction/api/webpay/v1.2/transactions`](https://webpay3g.transbank.cl/rswebpaytransaction/api/webpay/v1.2/transactions) — Creación de transacciones Webpay (requiere Tbk-Api-Key-Id y Tbk-Api-Key-Secret)
 
-- **Reqlut** ![paid](https://img.shields.io/badge/paid-red)
+- **Reqlut** ![Active](https://img.shields.io/badge/8_endpoints-active-brightgreen) ![paid](https://img.shields.io/badge/paid-red)
   - 🌐 [https://reqlut.com/api/v3/doc](https://reqlut.com/api/v3/doc)
   - 📜 [OpenAPI Spec](https://reqlut.com/api/v3/doc.json)
-  - 📝 API REST para integración con el ecosistema de empleabilidad universitaria Reqlut. Requiere API key para uso institucional
+  - 📝 API REST para integración con el ecosistema de empleabilidad universitaria Reqlut. Los catálogos de referencia (países, regiones, comunas, carreras, sectores) son públicos; el resto requiere token institucional.
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://reqlut.com/api/v3/countries`](https://reqlut.com/api/v3/countries) — Catálogo de países soportados por la plataforma
+    - ✅ `200` `JSON` `GET` [`https://reqlut.com/api/v3/regions`](https://reqlut.com/api/v3/regions) — Regiones de Chile con su id
+    - ✅ `200` `JSON` `GET` [`https://reqlut.com/api/v3/townships`](https://reqlut.com/api/v3/townships) — Comunas de Chile con su id
+    - ✅ `200` `JSON` `GET` [`https://reqlut.com/api/v3/careers`](https://reqlut.com/api/v3/careers) — Catálogo de carreras profesionales y técnicas
+    - ✅ `200` `JSON` `GET` [`https://reqlut.com/api/v3/jobareas`](https://reqlut.com/api/v3/jobareas) — Áreas funcionales para clasificar ofertas laborales
+    - ✅ `200` `JSON` `GET` [`https://reqlut.com/api/v3/sectors`](https://reqlut.com/api/v3/sectors) — Sectores económicos de las empresas
+    - ✅ `200` `JSON` `GET` [`https://reqlut.com/api/v3/contracttypes`](https://reqlut.com/api/v3/contracttypes) — Modalidades de contrato (indefinido, plazo fijo, obra o faena, otro)
+    - ✅ `200` `JSON` `GET` [`https://reqlut.com/api/v3/workdaytypes`](https://reqlut.com/api/v3/workdaytypes) — Jornadas disponibles (completa, part-time, freelance, turno, flexible)
 
 - **feriados.io - Motor de Calendario Operativo LATAM** ![Active](https://img.shields.io/badge/6_endpoints-active-brightgreen) [![freemium](https://img.shields.io/badge/freemium-orange)](https://feriados.io/pricing)
   - 🌐 [https://feriados.io/docs](https://feriados.io/docs)
@@ -195,5 +204,41 @@
   - 📝 API pública de verificación de antecedentes KYC/KYB en Chile a partir del RUT: causas judiciales, sanciones internacionales, PEP y score de riesgo
   - **Endpoints:**
     - ✅ 🔑 `403` `auth_required` `GET` [`https://app.chapi.cl/api/check/22222222-2`](https://app.chapi.cl/api/check/22222222-2) — Recupera el Check más reciente del RUT en el mes calendario; requiere token en Authorization o cookie de sesión
+
+- **Paris.cl - API del frontend** ![Active](https://img.shields.io/badge/3_endpoints-active-brightgreen)
+  - 🌐 [https://www.paris.cl/](https://www.paris.cl/)
+  - 📝 API REST del frontend de Paris.cl (Cencosud): configuración global, regiones y comunas con cobertura y modales informativos.
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://be-paris-backend-cl-bff-browser.ccom.paris.cl/global/GetParisGlobalConfig`](https://be-paris-backend-cl-bff-browser.ccom.paris.cl/global/GetParisGlobalConfig) — Menús, features y parámetros públicos de búsqueda del sitio
+    - ✅ `200` `JSON` `GET` [`https://be-paris-backend-cl-bff-browser.ccom.paris.cl/global/geo/cities`](https://be-paris-backend-cl-bff-browser.ccom.paris.cl/global/geo/cities) — Regiones de Chile con sus comunas e ids
+    - ✅ `200` `JSON` `GET` [`https://be-paris-backend-cl-bff-browser.ccom.paris.cl/global/GetModales`](https://be-paris-backend-cl-bff-browser.ccom.paris.cl/global/GetModales) — Contenido de modales publicados (cambios, devoluciones, etc.)
+
+- **Falabella Chile - API de tiendas y configuración** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+  - 🌐 [https://www.falabella.com/falabella-cl](https://www.falabella.com/falabella-cl)
+  - 📝 API del frontend de Falabella Chile: zonas de despacho por comuna y configuración pública de funcionalidades.
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://www.falabella.com/s/geo/v2/districts/cl?politicalId=default`](https://www.falabella.com/s/geo/v2/districts/cl?politicalId=default) — Comuna, región y zonas de cobertura de despacho
+    - ✅ `200` `JSON` `GET` [`https://www.falabella.com/s/commerce-config/v1/FACL/commerce-config/merged?namespace=web`](https://www.falabella.com/s/commerce-config/v1/FACL/commerce-config/merged?namespace=web) — Flags y toggles públicos del frontend
+
+- **Tottus - API de tiendas y configuración** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+  - 🌐 [https://www.tottus.cl/](https://www.tottus.cl/)
+  - 📝 API del frontend de Tottus (grupo Walmart Chile): zonas de despacho por comuna y configuración pública del sitio.
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://www.tottus.cl/s/geo/v2/districts/cl?politicalId=default&store=to_com&getAllZones=true`](https://www.tottus.cl/s/geo/v2/districts/cl?politicalId=default&store=to_com&getAllZones=true) — Comuna, región y zonas de despacho de la tienda Tottus
+    - ✅ `200` `JSON` `GET` [`https://www.tottus.cl/s/commerce-config/v1/FACL/commerce-config/merged?namespace=tottus_web`](https://www.tottus.cl/s/commerce-config/v1/FACL/commerce-config/merged?namespace=tottus_web) — Flags de funcionalidades del frontend
+
+- **Unimarc - API de catálogo** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+  - 🌐 [https://www.unimarc.cl/](https://www.unimarc.cl/)
+  - 📝 API JSON de los BFF de Unimarc: árbol de categorías del catálogo y sugerencias de búsqueda populares.
+  - **Endpoints:**
+    - ✅ `403` `auth_required` `GET` [`https://bff-unimarc-web.unimarc.cl/bff-api/categories/2`](https://bff-unimarc-web.unimarc.cl/bff-api/categories/2) — Árbol de categorías del catálogo por id de categoría; responde 403 a clientes sin User-Agent de navegador
+    - ✅ `403` `auth_required` `GET` [`https://bff-unimarc-ecommerce.unimarc.cl/catalog/suggestions/most-wanted`](https://bff-unimarc-ecommerce.unimarc.cl/catalog/suggestions/most-wanted) — Sugerencias de búsqueda populares; responde 403 a clientes sin User-Agent de navegador
+
+- **Sodimac - API de tiendas y configuración** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+  - 🌐 [https://www.sodimac.cl/](https://www.sodimac.cl/)
+  - 📝 API del frontend de Sodimac Chile (grupo Falabella): zonas de despacho por comuna y configuración pública del sitio.
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://www.sodimac.cl/s/geo/v2/districts/cl?politicalId=default&store=so_com`](https://www.sodimac.cl/s/geo/v2/districts/cl?politicalId=default&store=so_com) — Comuna, región y zonas de despacho
+    - ✅ `200` `JSON` `GET` [`https://www.sodimac.cl/s/commerce-config/v1/FACL/commerce-config/merged?namespace=sodimac_web`](https://www.sodimac.cl/s/commerce-config/v1/FACL/commerce-config/merged?namespace=sodimac_web) — Flags de funcionalidades del frontend
 
 [⬆ Volver al índice](../../../README.md)

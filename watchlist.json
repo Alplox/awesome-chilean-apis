@@ -323,5 +323,180 @@
     "description": "APIs para cotizar y confirmar seguros de más de 12 compañías en Chile e identificar al cliente.",
     "reason": "Portal Azure API Management con suscripción; no hay endpoint público sin credenciales.",
     "endpoints": []
+  },
+  {
+    "id": "ripley",
+    "name": "Ripley Chile - API del frontend",
+    "url": "https://www.ripley.cl/",
+    "category": "business",
+    "description": "API del navbar de Ripley Chile: menú, direcciones, sesión y datos de cliente.",
+    "reason": "El menú carga JSON completo en Firefox, pero los clientes HTTP reciben 403 (Akamai): requiere contexto y cookies de navegador.",
+    "endpoints": [
+      {
+        "id": "ripley-menu",
+        "name": "Menú",
+        "url": "https://simple.ripley.cl/navbarcomponent/api/menu?displayable_only=true",
+        "method": "GET",
+        "auth": "none",
+        "format": "JSON",
+        "description": "Menú de navegación del sitio",
+        "status": "active",
+        "last_status_code": 403,
+        "last_response_format": "auth_required",
+        "last_checked": "2026-12-14T03:36:56.582Z"
+      },
+      {
+        "id": "ripley-direcciones",
+        "name": "Direcciones",
+        "url": "https://simple.ripley.cl/navbarcomponent/api/addresses",
+        "method": "GET",
+        "auth": "none",
+        "format": "JSON",
+        "description": "Direcciones del usuario",
+        "status": "active",
+        "last_status_code": 403,
+        "last_response_format": "auth_required",
+        "last_checked": "2026-12-14T03:36:56.583Z"
+      },
+      {
+        "id": "ripley-sesion",
+        "name": "Sesión",
+        "url": "https://simple.ripley.cl/navbarcomponent/api/auth/session",
+        "method": "GET",
+        "auth": "none",
+        "format": "JSON",
+        "description": "Estado de la sesión",
+        "status": "active",
+        "last_status_code": 403,
+        "last_response_format": "auth_required",
+        "last_checked": "2026-12-14T03:36:56.583Z"
+      }
+    ]
+  },
+  {
+    "id": "laborum",
+    "name": "Laborum - API del buscador de empleos",
+    "url": "https://www.laborum.cl/",
+    "category": "business",
+    "description": "API interna del portal de empleos Laborum: filtros del buscador y total de avisos.",
+    "reason": "Cloudflare bloquea el acceso incluso desde un Firefox automatizado (\"Sorry, you have been blocked\"); requiere navegador humano.",
+    "endpoints": [
+      {
+        "id": "laborum-filtros",
+        "name": "Filtros del Buscador",
+        "url": "https://www.laborum.cl/api/avisos/filtersV2",
+        "method": "GET",
+        "auth": "none",
+        "format": "JSON",
+        "description": "Opciones de filtros de búsqueda de avisos",
+        "status": "active",
+        "last_status_code": 403,
+        "last_response_format": "auth_required",
+        "last_checked": "2026-12-14T03:36:56.583Z"
+      },
+      {
+        "id": "laborum-total-avisos",
+        "name": "Total de Avisos",
+        "url": "https://www.laborum.cl/api/avisos/total",
+        "method": "GET",
+        "auth": "none",
+        "format": "JSON",
+        "description": "Conteo total de avisos publicados",
+        "status": "active",
+        "last_status_code": 403,
+        "last_response_format": "auth_required",
+        "last_checked": "2026-12-14T03:36:56.583Z"
+      }
+    ]
+  },
+  {
+    "id": "pedidosya",
+    "name": "PedidosYa Chile - API del frontend",
+    "url": "https://www.pedidosya.cl/",
+    "category": "business",
+    "description": "API interna del frontend de PedidosYa Chile: ubicación y layout de la portada.",
+    "reason": "En Firefox la API devuelve JSON; los clientes HTTP reciben 403, así que requiere contexto de navegador.",
+    "endpoints": [
+      {
+        "id": "pedidosya-ubicacion",
+        "name": "Ubicación",
+        "url": "https://www.pedidosya.cl/home-page/api/location",
+        "method": "GET",
+        "auth": "none",
+        "format": "JSON",
+        "description": "Datos de ubicación de la portada",
+        "status": "active",
+        "last_status_code": 403,
+        "last_response_format": "auth_required",
+        "last_checked": "2026-12-14T03:36:56.583Z"
+      },
+      {
+        "id": "pedidosya-layout",
+        "name": "Layout de Portada",
+        "url": "https://www.pedidosya.cl/home-page/api/layout",
+        "method": "GET",
+        "auth": "none",
+        "format": "JSON",
+        "description": "Estructura y contenido de la portada",
+        "status": "active",
+        "last_status_code": 403,
+        "last_response_format": "auth_required",
+        "last_checked": "2026-12-14T03:36:56.583Z"
+      }
+    ]
+  },
+  {
+    "id": "easy",
+    "name": "Easy Chile - API del frontend",
+    "url": "https://www.easy.cl/",
+    "category": "business",
+    "description": "API del BFF de Easy Chile (Cencosud): comunas, búsquedas populares y vistas del sitio.",
+    "reason": "El BFF responde \"No API key found in request\" incluso en Firefox: la API key la inyecta el JS del sitio.",
+    "endpoints": [
+      {
+        "id": "easy-comunas",
+        "name": "Comunas",
+        "url": "https://cl-ccom-easy-bff-web.ecomm.cencosud.com/v2/communes",
+        "method": "GET",
+        "auth": "api-key",
+        "format": "JSON",
+        "description": "Comunas con cobertura de la tienda",
+        "status": "active",
+        "last_status_code": 401,
+        "last_response_format": "auth_required",
+        "last_checked": "2026-12-14T03:36:56.583Z"
+      },
+      {
+        "id": "easy-busquedas-populares",
+        "name": "Búsquedas Populares",
+        "url": "https://cl-ccom-easy-bff-web.ecomm.cencosud.com/v3/search/popular?maxSuggestions=10",
+        "method": "GET",
+        "auth": "api-key",
+        "format": "JSON",
+        "description": "Sugerencias de búsqueda populares",
+        "status": "active",
+        "last_status_code": 401,
+        "last_response_format": "auth_required",
+        "last_checked": "2026-12-14T03:36:56.583Z"
+      }
+    ]
+  },
+  {
+    "id": "lider",
+    "name": "Líder - API de orquestación",
+    "url": "https://www.lider.cl/",
+    "category": "business",
+    "description": "API interna del frontend de Líder (grupo Walmart Chile) para la carga de configuración del sitio.",
+    "reason": "La URL sin headers responde 400 (\"failed the validation for the incoming headers\") incluso en Firefox; requiere capturar los headers del sitio.",
+    "endpoints": []
+  },
+  {
+    "id": "imperial",
+    "name": "Imperial - API de tienda (Oracle Commerce)",
+    "url": "https://www.imperial.cl/",
+    "category": "business",
+    "description": "API REST de la tienda Imperial sobre Oracle Commerce Cloud: categorías, países de envío y configuración pública.",
+    "reason": "En Firefox devuelve JSON, pero vía HTTP es intermitente: responde 200 con headers y 520 (Cloudflare) en otras ejecuciones.",
+    "endpoints": []
   }
 ]

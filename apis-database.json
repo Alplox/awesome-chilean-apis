@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-14T01:22:11.540Z",
-  "total_endpoints": 246,
+  "last_updated": "2026-12-14T03:47:09.241Z",
+  "total_endpoints": 276,
   "apis": [
     {
       "id": "datos-gob",
@@ -1126,8 +1126,113 @@
       "openapi": "https://reqlut.com/api/v3/doc.json",
       "category": "business",
       "pricing": "paid",
-      "description": "API REST para integración con el ecosistema de empleabilidad universitaria Reqlut. Requiere API key para uso institucional",
-      "endpoints": []
+      "description": "API REST para integración con el ecosistema de empleabilidad universitaria Reqlut. Los catálogos de referencia (países, regiones, comunas, carreras, sectores) son públicos; el resto requiere token institucional.",
+      "endpoints": [
+        {
+          "id": "reqlut-paises",
+          "name": "Países",
+          "url": "https://reqlut.com/api/v3/countries",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Catálogo de países soportados por la plataforma",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:46:55.670Z"
+        },
+        {
+          "id": "reqlut-regiones",
+          "name": "Regiones",
+          "url": "https://reqlut.com/api/v3/regions",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Regiones de Chile con su id",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:46:57.232Z"
+        },
+        {
+          "id": "reqlut-comunas",
+          "name": "Comunas",
+          "url": "https://reqlut.com/api/v3/townships",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Comunas de Chile con su id",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:46:59.363Z"
+        },
+        {
+          "id": "reqlut-carreras",
+          "name": "Carreras",
+          "url": "https://reqlut.com/api/v3/careers",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Catálogo de carreras profesionales y técnicas",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:47:01.353Z"
+        },
+        {
+          "id": "reqlut-areas",
+          "name": "Áreas de Trabajo",
+          "url": "https://reqlut.com/api/v3/jobareas",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Áreas funcionales para clasificar ofertas laborales",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:47:03.231Z"
+        },
+        {
+          "id": "reqlut-sectores",
+          "name": "Sectores",
+          "url": "https://reqlut.com/api/v3/sectors",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Sectores económicos de las empresas",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:47:05.244Z"
+        },
+        {
+          "id": "reqlut-tipos-contrato",
+          "name": "Tipos de Contrato",
+          "url": "https://reqlut.com/api/v3/contracttypes",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Modalidades de contrato (indefinido, plazo fijo, obra o faena, otro)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:47:07.228Z"
+        },
+        {
+          "id": "reqlut-tipos-jornada",
+          "name": "Tipos de Jornada",
+          "url": "https://reqlut.com/api/v3/workdaytypes",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Jornadas disponibles (completa, part-time, freelance, turno, flexible)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:47:09.240Z"
+        }
+      ]
     },
     {
       "id": "datos-resiliencia",
@@ -4630,6 +4735,392 @@
           "last_status_code": 200,
           "last_response_format": "JSON",
           "last_checked": "2026-12-14T01:22:11.540Z"
+        }
+      ]
+    },
+    {
+      "id": "cruzverde",
+      "name": "Cruz Verde - API de catálogo y cobertura",
+      "url": "https://www.cruzverde.cl/",
+      "category": "health",
+      "pricing": "free",
+      "description": "API REST pública del frontend de Farmacias Cruz Verde: árbol de categorías, regiones con cobertura de despacho y productos destacados, sin autenticación.",
+      "endpoints": [
+        {
+          "id": "cruzverde-categorias",
+          "name": "Árbol de Categorías",
+          "url": "https://api.cruzverde.cl/product-service/categories/category-tree?showInMenu=true",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Jerarquía de categorías del catálogo (menú de navegación) con ids y nombres",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:09.344Z"
+        },
+        {
+          "id": "cruzverde-zonas",
+          "name": "Regiones y Zonas",
+          "url": "https://api.cruzverde.cl/product-service/zones",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Regiones de Chile donde opera la cadena",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:10.656Z"
+        },
+        {
+          "id": "cruzverde-cobertura",
+          "name": "Cobertura por Comuna",
+          "url": "https://api.cruzverde.cl/settings-service/coverage",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Comunas con cobertura de despacho, región y tipo de cobertura",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:12.895Z"
+        }
+      ]
+    },
+    {
+      "id": "salcobrand",
+      "name": "Salcobrand - API del sitio",
+      "url": "https://salcobrand.cl/",
+      "category": "health",
+      "pricing": "free",
+      "description": "API JSON del frontend de Salcobrand: comunas con región y zonas, y preferencias públicas de campañas y precios.",
+      "endpoints": [
+        {
+          "id": "salcobrand-comunas",
+          "name": "Comunas y Regiones",
+          "url": "https://salcobrand.cl/api/v2/selects/communes",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Listado de comunas con región, ids y zonas asociadas",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:15.435Z"
+        },
+        {
+          "id": "salcobrand-preferencias",
+          "name": "Preferencias del Sitio",
+          "url": "https://salcobrand.cl/api/v2/preferences",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Configuración pública de campañas, precios y promociones activas",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:17.336Z"
+        }
+      ]
+    },
+    {
+      "id": "kupos-turbus",
+      "name": "Kupos / Turbus - API de pasajes",
+      "url": "https://www.turbus.cl/",
+      "category": "transport",
+      "pricing": "free",
+      "description": "API JSON de la plataforma Kupos que alimenta la venta de pasajes de Turbus: datos maestros de la tienda y ciudades de origen/destino.",
+      "endpoints": [
+        {
+          "id": "kupos-turbus-maestros",
+          "name": "Datos Maestros de la Tienda",
+          "url": "https://prod-turbus.kupos.cl/api/masters.json",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Bancos, monedas, medios de pago y parámetros de la tienda",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:18.588Z"
+        },
+        {
+          "id": "kupos-turbus-ciudades",
+          "name": "Ciudades de Chile",
+          "url": "https://prod-turbus.kupos.cl/api/uniq_cities",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Ciudades de origen/destino con su id interno",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:20.156Z"
+        },
+        {
+          "id": "kupos-turbus-ciudades-operador",
+          "name": "Ciudades por Operador",
+          "url": "https://prod-turbus.kupos.cl/api/operator_uniq_cities",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Ciudades servidas por los operadores (incluye destinos internacionales)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:22.183Z"
+        }
+      ]
+    },
+    {
+      "id": "recorrido",
+      "name": "Recorrido.cl - API de ciudades",
+      "url": "https://www.recorrido.cl/",
+      "category": "transport",
+      "pricing": "free",
+      "description": "API JSON del comparador de pasajes de bus Recorrido.cl: catálogo de ciudades por país con coordenadas e ids, usado por su buscador.",
+      "endpoints": [
+        {
+          "id": "recorrido-ciudades",
+          "name": "Ciudades de Chile",
+          "url": "https://www.recorrido.cl/api/v2/es/cities?country=chile",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Listado de ciudades de Chile con id, nombre, coordenadas y país",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:23.546Z"
+        }
+      ]
+    },
+    {
+      "id": "paris-cl",
+      "name": "Paris.cl - API del frontend",
+      "url": "https://www.paris.cl/",
+      "category": "business",
+      "pricing": "free",
+      "description": "API REST del frontend de Paris.cl (Cencosud): configuración global, regiones y comunas con cobertura y modales informativos.",
+      "endpoints": [
+        {
+          "id": "paris-config-global",
+          "name": "Configuración Global",
+          "url": "https://be-paris-backend-cl-bff-browser.ccom.paris.cl/global/GetParisGlobalConfig",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Menús, features y parámetros públicos de búsqueda del sitio",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:24.660Z"
+        },
+        {
+          "id": "paris-geo-ciudades",
+          "name": "Regiones y Comunas",
+          "url": "https://be-paris-backend-cl-bff-browser.ccom.paris.cl/global/geo/cities",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Regiones de Chile con sus comunas e ids",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:26.274Z"
+        },
+        {
+          "id": "paris-modales",
+          "name": "Modales Informativos",
+          "url": "https://be-paris-backend-cl-bff-browser.ccom.paris.cl/global/GetModales",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Contenido de modales publicados (cambios, devoluciones, etc.)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:28.287Z"
+        }
+      ]
+    },
+    {
+      "id": "falabella-cl",
+      "name": "Falabella Chile - API de tiendas y configuración",
+      "url": "https://www.falabella.com/falabella-cl",
+      "category": "business",
+      "pricing": "free",
+      "description": "API del frontend de Falabella Chile: zonas de despacho por comuna y configuración pública de funcionalidades.",
+      "endpoints": [
+        {
+          "id": "falabella-geo-comunas",
+          "name": "Comunas y Zonas de Despacho",
+          "url": "https://www.falabella.com/s/geo/v2/districts/cl?politicalId=default",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Comuna, región y zonas de cobertura de despacho",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:29.094Z"
+        },
+        {
+          "id": "falabella-config-comercio",
+          "name": "Configuración del Sitio",
+          "url": "https://www.falabella.com/s/commerce-config/v1/FACL/commerce-config/merged?namespace=web",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Flags y toggles públicos del frontend",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:31.083Z"
+        }
+      ]
+    },
+    {
+      "id": "tottus",
+      "name": "Tottus - API de tiendas y configuración",
+      "url": "https://www.tottus.cl/",
+      "category": "business",
+      "pricing": "free",
+      "description": "API del frontend de Tottus (grupo Walmart Chile): zonas de despacho por comuna y configuración pública del sitio.",
+      "endpoints": [
+        {
+          "id": "tottus-geo-comunas",
+          "name": "Comunas y Zonas de Despacho",
+          "url": "https://www.tottus.cl/s/geo/v2/districts/cl?politicalId=default&store=to_com&getAllZones=true",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Comuna, región y zonas de despacho de la tienda Tottus",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:32.126Z"
+        },
+        {
+          "id": "tottus-config-comercio",
+          "name": "Configuración del Sitio",
+          "url": "https://www.tottus.cl/s/commerce-config/v1/FACL/commerce-config/merged?namespace=tottus_web",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Flags de funcionalidades del frontend",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:33.875Z"
+        }
+      ]
+    },
+    {
+      "id": "unimarc",
+      "name": "Unimarc - API de catálogo",
+      "url": "https://www.unimarc.cl/",
+      "category": "business",
+      "pricing": "free",
+      "description": "API JSON de los BFF de Unimarc: árbol de categorías del catálogo y sugerencias de búsqueda populares.",
+      "endpoints": [
+        {
+          "id": "unimarc-categorias",
+          "name": "Categorías del Catálogo",
+          "url": "https://bff-unimarc-web.unimarc.cl/bff-api/categories/2",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Árbol de categorías del catálogo por id de categoría; responde 403 a clientes sin User-Agent de navegador",
+          "status": "active",
+          "last_status_code": 403,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-14T03:38:11.598Z"
+        },
+        {
+          "id": "unimarc-mas-buscados",
+          "name": "Términos Más Buscados",
+          "url": "https://bff-unimarc-ecommerce.unimarc.cl/catalog/suggestions/most-wanted",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Sugerencias de búsqueda populares; responde 403 a clientes sin User-Agent de navegador",
+          "status": "active",
+          "last_status_code": 403,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-14T03:38:11.699Z"
+        }
+      ]
+    },
+    {
+      "id": "cinemark",
+      "name": "Cinemark Chile - API de cines y cartelera",
+      "url": "https://www.cinemark.cl/",
+      "category": "community",
+      "pricing": "free",
+      "description": "API BFF del sitio de Cinemark Chile: cines con dirección y coordenadas, y features del frontend.",
+      "endpoints": [
+        {
+          "id": "cinemark-cines",
+          "name": "Cines",
+          "url": "https://bff.cinemark.cl/api/cinema/theaters?limit=9007199254740991",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Listado completo de cines con nombre, dirección, ciudad y coordenadas",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:35.776Z"
+        },
+        {
+          "id": "cinemark-features",
+          "name": "Features del Frontend",
+          "url": "https://bff.cinemark.cl/api/get-features",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Flags de funcionalidades del sitio",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:37.666Z"
+        }
+      ]
+    },
+    {
+      "id": "sodimac",
+      "name": "Sodimac - API de tiendas y configuración",
+      "url": "https://www.sodimac.cl/",
+      "category": "business",
+      "pricing": "free",
+      "description": "API del frontend de Sodimac Chile (grupo Falabella): zonas de despacho por comuna y configuración pública del sitio.",
+      "endpoints": [
+        {
+          "id": "sodimac-geo-comunas",
+          "name": "Comunas y Zonas de Despacho",
+          "url": "https://www.sodimac.cl/s/geo/v2/districts/cl?politicalId=default&store=so_com",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Comuna, región y zonas de despacho",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:43.026Z"
+        },
+        {
+          "id": "sodimac-config-comercio",
+          "name": "Configuración del Sitio",
+          "url": "https://www.sodimac.cl/s/commerce-config/v1/FACL/commerce-config/merged?namespace=sodimac_web",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Flags de funcionalidades del frontend",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T03:37:45.174Z"
         }
       ]
     }

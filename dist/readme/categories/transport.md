@@ -1,6 +1,6 @@
 <a id="cat-transport"></a>
 
-# 🚌 Transporte y Tránsito (9 APIs · 1 portal · 26 endpoints)
+# 🚌 Transporte y Tránsito (11 APIs · 1 portal · 30 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -75,6 +75,20 @@
   - 📝 API comunitaria (Go, GPL-3.0) que consulta los sitios oficiales de Red y Metro. Solo el estado de la red de Metro responde actualmente; paraderos (400) y saldo bip! (500) fallan por cambios en los sitios de origen. Sin autenticación
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://api.xor.cl/red/metro-network`](https://api.xor.cl/red/metro-network) — Estado en vivo de la red de Metro según la página oficial (issues, time, lines por línea; 0 operativa, 1 cerrada temporal, 2 no habilitada, 3 accesos cerrados). lines viene vacío cuando no hay incidentes
+
+- **Kupos / Turbus - API de pasajes** ![Active](https://img.shields.io/badge/3_endpoints-active-brightgreen)
+  - 🌐 [https://www.turbus.cl/](https://www.turbus.cl/)
+  - 📝 API JSON de la plataforma Kupos que alimenta la venta de pasajes de Turbus: datos maestros de la tienda y ciudades de origen/destino.
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://prod-turbus.kupos.cl/api/masters.json`](https://prod-turbus.kupos.cl/api/masters.json) — Bancos, monedas, medios de pago y parámetros de la tienda
+    - ✅ `200` `JSON` `GET` [`https://prod-turbus.kupos.cl/api/uniq_cities`](https://prod-turbus.kupos.cl/api/uniq_cities) — Ciudades de origen/destino con su id interno
+    - ✅ `200` `JSON` `GET` [`https://prod-turbus.kupos.cl/api/operator_uniq_cities`](https://prod-turbus.kupos.cl/api/operator_uniq_cities) — Ciudades servidas por los operadores (incluye destinos internacionales)
+
+- **Recorrido.cl - API de ciudades** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
+  - 🌐 [https://www.recorrido.cl/](https://www.recorrido.cl/)
+  - 📝 API JSON del comparador de pasajes de bus Recorrido.cl: catálogo de ciudades por país con coordenadas e ids, usado por su buscador.
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://www.recorrido.cl/api/v2/es/cities?country=chile`](https://www.recorrido.cl/api/v2/es/cities?country=chile) — Listado de ciudades de Chile con id, nombre, coordenadas y país
 
 - **Carabineros de Chile - Tránsito** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![portal](https://img.shields.io/badge/portal-purple)
   - 🌐 [https://www.carabineros.cl/transparencia-proactiva/seguridad-vial](https://www.carabineros.cl/transparencia-proactiva/seguridad-vial)

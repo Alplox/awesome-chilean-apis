@@ -1,14 +1,14 @@
 <a id="watchlist"></a>
 
-# 🗂️ Sin endpoint verificado (24 entradas)
+# 🗂️ Sin endpoint verificado (30 entradas)
 
 [⬅ Volver al índice](../../../README.md)
 
 Sitios y servicios **útiles** que todavía no cumplen el estándar de la base de datos: no tienen un endpoint de API público y verificable. Se listan para no perderlos de vista; cuando aparezca uno se promueven a `apis-database.json`.
 
-🔌 24 APIs
+🔌 30 APIs
 
-## 🔌 APIs pendientes de endpoint (24)
+## 🔌 APIs pendientes de endpoint (30)
 
 APIs reales o anunciadas sin endpoint público verificable: requieren credenciales o convenio, o su host está caído.
 
@@ -120,5 +120,42 @@ APIs reales o anunciadas sin endpoint público verificable: requieren credencial
   - 🌐 [https://skr.developer.azure-api.net/](https://skr.developer.azure-api.net/)
   - 📝 APIs para cotizar y confirmar seguros de más de 12 compañías en Chile e identificar al cliente.
   - ⏳ Portal Azure API Management con suscripción; no hay endpoint público sin credenciales.
+- **Ripley Chile - API del frontend** · 💼 Negocios y Comercio
+  - 🌐 [https://www.ripley.cl/](https://www.ripley.cl/)
+  - 📝 API del navbar de Ripley Chile: menú, direcciones, sesión y datos de cliente.
+  - ⏳ El menú carga JSON completo en Firefox, pero los clientes HTTP reciben 403 (Akamai): requiere contexto y cookies de navegador.
+  - **Endpoints conocidos:**
+    - ✅ `403` `auth_required` `GET` [`https://simple.ripley.cl/navbarcomponent/api/menu?displayable_only=true`](https://simple.ripley.cl/navbarcomponent/api/menu?displayable_only=true) — Menú de navegación del sitio
+    - ✅ `403` `auth_required` `GET` [`https://simple.ripley.cl/navbarcomponent/api/addresses`](https://simple.ripley.cl/navbarcomponent/api/addresses) — Direcciones del usuario
+    - ✅ `403` `auth_required` `GET` [`https://simple.ripley.cl/navbarcomponent/api/auth/session`](https://simple.ripley.cl/navbarcomponent/api/auth/session) — Estado de la sesión
+- **Laborum - API del buscador de empleos** · 💼 Negocios y Comercio
+  - 🌐 [https://www.laborum.cl/](https://www.laborum.cl/)
+  - 📝 API interna del portal de empleos Laborum: filtros del buscador y total de avisos.
+  - ⏳ Cloudflare bloquea el acceso incluso desde un Firefox automatizado ("Sorry, you have been blocked"); requiere navegador humano.
+  - **Endpoints conocidos:**
+    - ✅ `403` `auth_required` `GET` [`https://www.laborum.cl/api/avisos/filtersV2`](https://www.laborum.cl/api/avisos/filtersV2) — Opciones de filtros de búsqueda de avisos
+    - ✅ `403` `auth_required` `GET` [`https://www.laborum.cl/api/avisos/total`](https://www.laborum.cl/api/avisos/total) — Conteo total de avisos publicados
+- **PedidosYa Chile - API del frontend** · 💼 Negocios y Comercio
+  - 🌐 [https://www.pedidosya.cl/](https://www.pedidosya.cl/)
+  - 📝 API interna del frontend de PedidosYa Chile: ubicación y layout de la portada.
+  - ⏳ En Firefox la API devuelve JSON; los clientes HTTP reciben 403, así que requiere contexto de navegador.
+  - **Endpoints conocidos:**
+    - ✅ `403` `auth_required` `GET` [`https://www.pedidosya.cl/home-page/api/location`](https://www.pedidosya.cl/home-page/api/location) — Datos de ubicación de la portada
+    - ✅ `403` `auth_required` `GET` [`https://www.pedidosya.cl/home-page/api/layout`](https://www.pedidosya.cl/home-page/api/layout) — Estructura y contenido de la portada
+- **Easy Chile - API del frontend** · 💼 Negocios y Comercio
+  - 🌐 [https://www.easy.cl/](https://www.easy.cl/)
+  - 📝 API del BFF de Easy Chile (Cencosud): comunas, búsquedas populares y vistas del sitio.
+  - ⏳ El BFF responde "No API key found in request" incluso en Firefox: la API key la inyecta el JS del sitio.
+  - **Endpoints conocidos:**
+    - ✅ 🔑 `401` `auth_required` `GET` [`https://cl-ccom-easy-bff-web.ecomm.cencosud.com/v2/communes`](https://cl-ccom-easy-bff-web.ecomm.cencosud.com/v2/communes) — Comunas con cobertura de la tienda
+    - ✅ 🔑 `401` `auth_required` `GET` [`https://cl-ccom-easy-bff-web.ecomm.cencosud.com/v3/search/popular?maxSuggestions=10`](https://cl-ccom-easy-bff-web.ecomm.cencosud.com/v3/search/popular?maxSuggestions=10) — Sugerencias de búsqueda populares
+- **Líder - API de orquestación** · 💼 Negocios y Comercio
+  - 🌐 [https://www.lider.cl/](https://www.lider.cl/)
+  - 📝 API interna del frontend de Líder (grupo Walmart Chile) para la carga de configuración del sitio.
+  - ⏳ La URL sin headers responde 400 ("failed the validation for the incoming headers") incluso en Firefox; requiere capturar los headers del sitio.
+- **Imperial - API de tienda (Oracle Commerce)** · 💼 Negocios y Comercio
+  - 🌐 [https://www.imperial.cl/](https://www.imperial.cl/)
+  - 📝 API REST de la tienda Imperial sobre Oracle Commerce Cloud: categorías, países de envío y configuración pública.
+  - ⏳ En Firefox devuelve JSON, pero vía HTTP es intermitente: responde 200 con headers y 520 (Cloudflare) en otras ejecuciones.
 
 [⬆ Volver al índice](../../../README.md)
