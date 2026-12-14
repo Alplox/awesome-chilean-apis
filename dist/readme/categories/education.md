@@ -1,6 +1,6 @@
 <a id="cat-education"></a>
 
-# 📚 Educación (2 APIs · 1 dataset · 1 portal · 5 endpoints)
+# 📚 Educación (2 APIs · 2 datasets · 1 portal · 6 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -30,5 +30,11 @@
     - ✅ `200` `Other` `GET` [`https://www.supereduc.cl/wp-content/uploads/2026/10/DEN_2025.zip`](https://www.supereduc.cl/wp-content/uploads/2026/10/DEN_2025.zip) — Base de denuncias ingresadas 2025 en CSV con estadísticas descriptivas (ZIP, ~1,8 MB)
     - ✅ `200` `Other` `GET` [`https://www.supereduc.cl/wp-content/uploads/2026/07/Gestion-colaborativa-de-conflictos-2025.zip`](https://www.supereduc.cl/wp-content/uploads/2026/07/Gestion-colaborativa-de-conflictos-2025.zip) — Base de solicitudes de gestión colaborativa de conflictos 2025 (ZIP, ~250 KB)
     - ✅ `200` `Other` `GET` [`https://www.supereduc.cl/wp-content/uploads/2026/12/BD-PA-Finalizados-2026.zip`](https://www.supereduc.cl/wp-content/uploads/2026/12/BD-PA-Finalizados-2026.zip) — Base de procesos administrativos sancionatorios finalizados 2026 (ZIP, ~1,1 MB)
+
+- **MiFuturo - Bases de Datos de Matriculados** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://www.mifuturo.cl/bases-de-datos-de-matriculados/](https://www.mifuturo.cl/bases-de-datos-de-matriculados/)
+  - 📝 Bases de datos de matrícula en educación superior del Ministerio de Educación, publicadas por año en ZIP.
+  - **Endpoints:**
+    - ✅ `200` `Other` `GET` [`https://www.mifuturo.cl/wp-content/uploads/2026/07/Matricula_2026_WEB_10_07_2026.zip`](https://www.mifuturo.cl/wp-content/uploads/2026/07/Matricula_2026_WEB_10_07_2026.zip) — Base de matrícula en educación superior 2026 (ZIP, ~700 KB)
 
 [⬆ Volver al índice](../../../README.md)

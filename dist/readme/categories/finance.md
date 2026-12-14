@@ -1,6 +1,6 @@
 <a id="cat-finance"></a>
 
-# 💰 Finanzas e Impuestos (22 APIs · 1 dataset · 1 portal · 43 endpoints)
+# 💰 Finanzas e Impuestos (23 APIs · 1 dataset · 1 portal · 51 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -164,6 +164,19 @@
   - **Endpoints:**
     - ✅ 🔑 `404` `auth_required` `POST` [`https://apipartner.bci.cl/sandbox/v2/api-business-notifications/subscription`](https://apipartner.bci.cl/sandbox/v2/api-business-notifications/subscription) — Crea la suscripción del webhook de notificaciones de transferencias para una cuenta corriente empresarial (sandbox)
     - ✅ 🔑 `404` `auth_required` `POST` [`https://apipartner.bci.cl/sandbox/v2/api-business-notifications/simulations`](https://apipartner.bci.cl/sandbox/v2/api-business-notifications/simulations) — Simula una notificación de transferencia para probar el webhook en el entorno sandbox
+
+- **Queplan - API del comparador** ![Active](https://img.shields.io/badge/8_endpoints-active-brightgreen)
+  - 🌐 [https://queplan.cl/](https://queplan.cl/)
+  - 📝 API REST pública del comparador de seguros de salud Queplan: indicador UF diario y catálogo de comparadores; sin autenticación
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://gc-api.queplan.cl/api/globales/uf`](https://gc-api.queplan.cl/api/globales/uf) — Valor diario de la UF y fecha de actualización (JSON)
+    - ✅ `200` `JSON` `GET` [`https://gc-api.queplan.cl/api/menu`](https://gc-api.queplan.cl/api/menu) — Menú JSON de comparadores y categorías del sitio (seguros de salud, isapres, vida, mascotas, etc.)
+    - ✅ `200` `JSON` `GET` [`https://gc-api.queplan.cl/api/business-line`](https://gc-api.queplan.cl/api/business-line) — Líneas de negocio del grupo con sus países y sitios disponibles (JSON)
+    - ✅ `200` `XML` `GET` [`https://api.queplan.cl/sitemap-static.xml`](https://api.queplan.cl/sitemap-static.xml) — Sitemap XML de las páginas estáticas del sitio
+    - ✅ `200` `XML` `GET` [`https://api.queplan.cl/api/sitemap/landings.xml`](https://api.queplan.cl/api/sitemap/landings.xml) — Sitemap XML de las landings publicadas
+    - ✅ `200` `XML` `GET` [`https://api.queplan.cl/api/sitemap/productos.xml`](https://api.queplan.cl/api/sitemap/productos.xml) — Sitemap XML de los productos publicados
+    - ✅ `200` `XML` `GET` [`https://api.queplan.cl/api/sitemap/productosIsapresIndex.xml`](https://api.queplan.cl/api/sitemap/productosIsapresIndex.xml) — Sitemap índice XML de los productos de isapres
+    - ✅ `200` `XML` `GET` [`https://api.queplan.cl/api/sitemap/organizations.xml`](https://api.queplan.cl/api/sitemap/organizations.xml) — Sitemap XML de las organizaciones (isapres y aseguradoras) del sitio
 
 - **TGR - Tesorería General de la República** ![portal](https://img.shields.io/badge/portal-purple)
   - 🌐 [https://www.tgr.cl](https://www.tgr.cl)

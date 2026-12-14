@@ -1,6 +1,6 @@
 <a id="cat-government"></a>
 
-# 🏛️ Gobierno y Datos Públicos (23 APIs · 6 datasets · 4 portales · 67 endpoints)
+# 🏛️ Gobierno y Datos Públicos (23 APIs · 7 datasets · 4 portales · 69 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -242,5 +242,12 @@
   - 📝 Datos municipales de Chile: finanzas, gasto, personal y gestión de las municipalidades, usado por proyectos como Chile en Cifras.
   - **Endpoints:**
     - ✅ `200` `Other` `GET` [`https://datos.sinim.gov.cl/download/evolucion_presupuestaria_antes_de_nuble.zip`](https://datos.sinim.gov.cl/download/evolucion_presupuestaria_antes_de_nuble.zip) — Datos de evolución presupuestaria municipal (ZIP, ~75 KB)
+
+- **Servicio Civil - Datos Abiertos** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://datosabiertos.serviciocivil.cl](https://datosabiertos.serviciocivil.cl)
+  - 📝 Datasets abiertos del Servicio Civil sobre empleo público: nombramientos, cargos, convocatorias y desiertos, en CSV.
+  - **Endpoints:**
+    - ✅ `200` `CSV` `GET` [`https://reporte.serviciocivil.cl/wp-content/uploads/datasets/adp_nombramientos.csv`](https://reporte.serviciocivil.cl/wp-content/uploads/datasets/adp_nombramientos.csv) — Nombramientos en el servicio público (~1,3 MB)
+    - ✅ `200` `CSV` `GET` [`https://reporte.serviciocivil.cl/wp-content/uploads/datasets/adp_cargos.csv`](https://reporte.serviciocivil.cl/wp-content/uploads/datasets/adp_cargos.csv) — Cargos del servicio público (~540 KB)
 
 [⬆ Volver al índice](../../../README.md)
