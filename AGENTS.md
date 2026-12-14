@@ -94,6 +94,7 @@ pnpm generate ───────► regenera README.md, listados, watchlist.m
 --id=<id>         valida una sola API por su ID
 --url=<u>         valida una URL suelta (no toca la base de datos)
 --status=<s>      filtra por estado del endpoint (active, broken, ...)
+--type=<t>        filtra por tipo de entrada (api, dataset, portal)
 --limit=<n>       valida solo las primeras N APIs
 --missing-date    solo endpoints sin last_known_item_date
 --update          escribe los resultados en apis-database.json

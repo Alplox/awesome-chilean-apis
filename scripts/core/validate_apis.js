@@ -1,5 +1,5 @@
 import { checkEndpoint } from '../../lib/api-validator.js';
-import { readJson, writeJson, recalculateTotalEndpoints, formatError } from '../../lib/api-utils.js';
+import { readJson, writeJson, recalculateTotalEndpoints, formatError, ALLOWED_TYPES } from '../../lib/api-utils.js';
 import { globalRateLimiter } from '../../lib/rate-limiter.js';
 import { parseArgs } from '../../lib/cli-args.js';
 import { clearSiteCache } from '../../lib/network-utils.js';
@@ -39,7 +39,7 @@ async function validateSingleUrl(url) {
  * Si se pasan `--update` o `--automatic`, persiste los resultados
  * (estado, código HTTP, formato y fecha de verificación) en la base de datos.
  *
- * @param {{ id?: string, status?: string, missingDate?: boolean, limit?: number, update?: boolean, automatic?: boolean }} args Opciones parseadas por {@link parseArgs}.
+ * @param {{ id?: string, status?: string, type?: string, missingDate?: boolean, limit?: number, update?: boolean, automatic?: boolean }} args Opciones parseadas por {@link parseArgs}.
  */
 async function validateAll(args) {
   printBanner();
@@ -51,8 +51,20 @@ async function validateAll(args) {
   /** @type {typeof apis} */
   let apisToValidate = apis;
 
+  if (args.type) {
+    if (!ALLOWED_TYPES.includes(args.type)) {
+      console.error(`❌ Invalid type "${args.type}". Allowed: ${ALLOWED_TYPES.join(', ')}`);
+      process.exit(1);
+    }
+    apisToValidate = apisToValidate.filter((a) => (a.type || 'api') === args.type);
+    if (apisToValidate.length === 0) {
+      console.error(`❌ No entries found with type "${args.type}"`);
+      process.exit(1);
+    }
+  }
+
   if (args.id) {
-    apisToValidate = apis.filter((a) => a.id === args.id);
+    apisToValidate = apisToValidate.filter((a) => a.id === args.id);
     if (apisToValidate.length === 0) {
       console.error(`❌ No API found with id "${args.id}"`);
       process.exit(1);
@@ -63,7 +75,7 @@ async function validateAll(args) {
     apisToValidate = apisToValidate.slice(0, args.limit);
   }
 
-  console.log(`Validating ${apisToValidate.length} APIs / ${apisToValidate.reduce((s, a) => s + a.endpoints.length, 0)} endpoints...`);
+  console.log(`Validating ${apisToValidate.length} entries / ${apisToValidate.reduce((s, a) => s + a.endpoints.length, 0)} endpoints...`);
 
   let totalChecked = 0;
   let totalChanged = 0;
@@ -152,11 +164,17 @@ async function validateAll(args) {
   const total = database.total_endpoints;
   recalculateTotalEndpoints(database);
 
+  const typeOf = (entry) => (ALLOWED_TYPES.includes(entry.type) ? entry.type : 'api');
+  const typeCounts = { api: 0, dataset: 0, portal: 0 };
+  for (const api of apis) typeCounts[typeOf(api)]++;
+
   console.log('\n========================================');
   console.log('  📊 Results');
   console.log('========================================');
-  console.log(`  Total APIs:          ${apis.length}`);
+  console.log(`  Total entries:       ${apis.length}`);
   console.log(`  Total endpoints:     ${total}`);
+  console.log(`  Entries by type:     ${typeCounts.api} APIs · ${typeCounts.dataset} datasets · ${typeCounts.portal} portales`);
+  console.log(`  Without endpoints:   ${apis.filter((a) => a.endpoints.length === 0).length}`);
   console.log(`  Checked:             ${totalChecked}`);
   console.log(`  Changed:             ${totalChanged}`);
   console.log(`  ✅ Active:           ${active}`);
@@ -196,6 +214,7 @@ Options:
   --id=<id>         Validate a single API by ID
   --url=<u>         Validate a single URL (does not touch the database)
   --status=<s>      Only validate endpoints with the given status
+  --type=<t>        Only validate entries with the given type (api, dataset, portal)
   --limit=<n>       Only validate the first N APIs
   --missing-date    Only validate endpoints without last_known_item_date
   --update          Write results to the database

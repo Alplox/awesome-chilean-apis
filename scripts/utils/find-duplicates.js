@@ -26,7 +26,7 @@ const WATCHLIST_PATH = 'watchlist.json';
 
 /**
  * @typedef {Object} Duplicate
- * @property {'id' | 'url' | 'endpoint-id'} type Tipo de duplicado detectado.
+ * @property {'id' | 'url' | 'endpoint-id' | 'endpoint-url'} type Tipo de duplicado detectado.
  * @property {string} message Descripción legible del problema.
  */
 
@@ -39,6 +39,12 @@ const WATCHLIST_PATH = 'watchlist.json';
  */
 
 /**
+ * Tipos de duplicado que invalidan el chequeo.
+ * Las URLs repetidas solo advierten salvo que se use `--strict`.
+ */
+const ERROR_TYPES = new Set(['id', 'endpoint-id']);
+
+/**
  * Parsea los argumentos CLI del script.
  *
  * Modos (mutuamente excluyentes, por defecto `all`):
@@ -47,18 +53,20 @@ const WATCHLIST_PATH = 'watchlist.json';
  *
  * Extras:
  * - `--verbose`: muestra un resumen con el total de APIs y endpoints revisados.
+ * - `--strict`: hace que las URLs repetidas también invaliden el chequeo.
  *
  * @param {string[]} args Argumentos crudos de `process.argv` (sin los 2 primeros).
- * @returns {{ mode: ScanMode, verbose: boolean }} Opciones parseadas.
+ * @returns {{ mode: ScanMode, verbose: boolean, strict: boolean }} Opciones parseadas.
  */
 function parseArgs(args) {
-	/** @type {{ mode: ScanMode, verbose: boolean }} */
-	const options = { mode: 'all', verbose: false };
+	/** @type {{ mode: ScanMode, verbose: boolean, strict: boolean }} */
+	const options = { mode: 'all', verbose: false, strict: false };
 
 	for (const arg of args) {
 		if (arg === '--db' || arg === '--database') options.mode = 'database';
 		else if (arg === '--watchlist') options.mode = 'watchlist';
 		else if (arg === '--verbose' || arg === '-v') options.verbose = true;
+		else if (arg === '--strict') options.strict = true;
 	}
 
 	return options;
@@ -176,8 +184,42 @@ function findDuplicateEndpointIds(source) {
 }
 
 /**
+ * Detecta URLs de endpoint duplicadas dentro de una fuente
+ * (repetidas entre APIs o entre endpoints de la misma API).
+ *
+ * @param {SourceFile} source Archivo a revisar.
+ * @returns {Duplicate[]} Duplicados encontrados (vacío si no hay).
+ */
+function findDuplicateEndpointUrls(source) {
+	/** @type {Duplicate[]} */
+	const duplicates = [];
+	/** @type {Map<string, string>} */
+	const urlToOwner = new Map();
+
+	for (const api of source.apis) {
+		if (!Array.isArray(api.endpoints)) continue;
+		for (const ep of api.endpoints) {
+			const normalized = normalizeUrl(ep.url);
+			if (!normalized) continue;
+			const owner = `${api.id}/${ep.id}`;
+
+			if (urlToOwner.has(normalized)) {
+				duplicates.push({
+					type: 'endpoint-url',
+					message: `⚠️  [${source.file}] Duplicate endpoint URL: "${urlToOwner.get(normalized)}" and "${owner}" both use ${ep.url}`,
+				});
+			} else {
+				urlToOwner.set(normalized, owner);
+			}
+		}
+	}
+
+	return duplicates;
+}
+
+/**
  * Compara dos archivos entre sí y reporta colisiones cruzadas:
- * IDs de API compartidos y URLs principales similares.
+ * IDs de API compartidos, URLs principales similares y URLs de endpoint repetidas.
  *
  * Solo tiene sentido cuando se escanean ambos archivos a la vez.
  *
@@ -191,9 +233,16 @@ function findCrossSourceDuplicates(database, watchlist) {
 
 	/** @type {Map<string, string>} */
 	const dbUrls = new Map();
+	/** @type {Map<string, string>} */
+	const dbEndpointUrls = new Map();
 	for (const api of database.apis) {
 		const normalized = normalizeUrl(api.url);
 		if (normalized) dbUrls.set(normalized, api.id);
+		if (!Array.isArray(api.endpoints)) continue;
+		for (const ep of api.endpoints) {
+			const epNormalized = normalizeUrl(ep.url);
+			if (epNormalized) dbEndpointUrls.set(epNormalized, `${api.id}/${ep.id}`);
+		}
 	}
 
 	for (const api of watchlist.apis) {
@@ -211,6 +260,16 @@ function findCrossSourceDuplicates(database, watchlist) {
 				message: `⚠️  [cross] Similar URLs: "${api.id}" (${watchlist.file}) and "${dbUrls.get(normalized)}" (${database.file}) both use ${api.url}`,
 			});
 		}
+
+		if (!Array.isArray(api.endpoints)) continue;
+		for (const ep of api.endpoints) {
+			const epNormalized = normalizeUrl(ep.url);
+			if (!epNormalized || !dbEndpointUrls.has(epNormalized)) continue;
+			duplicates.push({
+				type: 'endpoint-url',
+				message: `⚠️  [cross] Duplicate endpoint URL: "${dbEndpointUrls.get(epNormalized)}" (${database.file}) and "${api.id}/${ep.id}" (${watchlist.file}) both use ${ep.url}`,
+			});
+		}
 	}
 
 	return duplicates;
@@ -222,9 +281,10 @@ function findCrossSourceDuplicates(database, watchlist) {
  *
  * @param {ScanMode} mode Qué archivos revisar.
  * @param {boolean} verbose Si se imprime resumen con totales.
- * @returns {boolean} `true` si se encontró al menos un duplicado.
+ * @param {boolean} [strict=false] Si las advertencias de URL también invalidan el chequeo.
+ * @returns {boolean} `true` si hay duplicados que invalidan el chequeo.
  */
-function run(mode, verbose) {
+function run(mode, verbose, strict = false) {
 	const sources = [];
 
 	if (mode === 'all' || mode === 'database') sources.push(loadSource(DATABASE_PATH));
@@ -237,6 +297,7 @@ function run(mode, verbose) {
 		allDuplicates.push(...findDuplicateIds(source));
 		allDuplicates.push(...findDuplicateUrls(source));
 		allDuplicates.push(...findDuplicateEndpointIds(source));
+		allDuplicates.push(...findDuplicateEndpointUrls(source));
 	}
 
 	if (sources.length === 2) {
@@ -247,8 +308,13 @@ function run(mode, verbose) {
 		console.log(dup.message);
 	}
 
+	const errors = allDuplicates.filter((d) => ERROR_TYPES.has(d.type));
+	const warnings = allDuplicates.filter((d) => !ERROR_TYPES.has(d.type));
+
 	if (allDuplicates.length === 0) {
 		console.log(`✅ No duplicates found (${sources.map((s) => s.file).join(' + ')}).`);
+	} else if (errors.length === 0 && warnings.length > 0) {
+		console.log(`\n⚠️  ${warnings.length} warning(s) de URLs repetidas; no invalidan el chequeo (usa --strict para que fallen).`);
 	}
 
 	if (verbose) {
@@ -262,12 +328,12 @@ function run(mode, verbose) {
 		console.log(`   Total: ${totalEndpoints} endpoints`);
 	}
 
-	return allDuplicates.length > 0;
+	return strict ? allDuplicates.length > 0 : errors.length > 0;
 }
 
 // --- Entry point ---
 
-const { mode, verbose } = parseArgs(process.argv.slice(2));
-const found = run(mode, verbose);
+const { mode, verbose, strict } = parseArgs(process.argv.slice(2));
+const found = run(mode, verbose, strict);
 
 process.exit(found ? 1 : 0);

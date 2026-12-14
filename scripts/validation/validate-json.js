@@ -243,7 +243,19 @@ function validateDatabase() {
         epIds.add(ep.id);
       }
 
+      if (ep && typeof ep === 'object' && typeof ep.url === 'string') {
+        if (api.openapi && ep.url === api.openapi) {
+          error(`${epPath}.url`, 'Duplicates the API "openapi" field: an OpenAPI spec is documentation, not an endpoint');
+        } else if (ep.url === api.url) {
+          warn(`${epPath}.url`, 'Same URL as the API entry: list a specific data endpoint instead of the site page');
+        }
+      }
+
       validateEndpoint(ep, epPath);
+    }
+
+    if ((api.type || 'api') === 'api' && api.endpoints.length === 0) {
+      warn(`${apiPath}.endpoints`, 'API entry without endpoints; consider moving it to watchlist.json');
     }
   }
 }
