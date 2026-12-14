@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-13T22:51:03.441Z",
-  "total_endpoints": 233,
+  "last_updated": "2026-12-14T01:22:11.540Z",
+  "total_endpoints": 246,
   "apis": [
     {
       "id": "datos-gob",
@@ -4349,9 +4349,233 @@
       ]
     },
     {
+      "id": "snichile",
+      "name": "SNICHILE - Inventario Nacional de GEI",
+      "url": "https://snichile.mma.gob.cl/documentos/",
+      "category": "environment",
+      "type": "dataset",
+      "pricing": "free",
+      "description": "Sistema Nacional de Inventarios de Gases de Efecto Invernadero de Chile: emisiones y absorciones por sector, con bases descargables en XLSX y ZIP.",
+      "endpoints": [
+        {
+          "id": "snichile-ircn-2024",
+          "name": "Inventario de Reservorios de Carbono 2024 (XLSX)",
+          "url": "https://snichile.mma.gob.cl/wp-content/uploads/2025/01/2024_IRCN_web.xlsx",
+          "method": "GET",
+          "auth": "none",
+          "format": "XML",
+          "description": "Inventario de reservorios de carbono nacional, año 2024 (XLSX, ~2,8 MB)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "XML",
+          "last_checked": "2026-12-14T00:58:28.264Z"
+        }
+      ]
+    },
+    {
+      "id": "encuestas-medio-ambiente",
+      "name": "Encuestas Nacionales del Medio Ambiente (MMA)",
+      "url": "https://mma.gob.cl/encuestas-nacionales-del-medio-ambiente/",
+      "category": "environment",
+      "type": "dataset",
+      "pricing": "free",
+      "description": "Bases de datos de las Encuestas Nacionales de Medio Ambiente del Ministerio del Medio Ambiente, desde 2014, en XLSX y ZIP.",
+      "endpoints": [
+        {
+          "id": "encuesta-medio-ambiente-2016",
+          "name": "Base Encuesta Nacional de Medio Ambiente 2016 (ZIP)",
+          "url": "https://mma.gob.cl/wp-content/uploads/2018/01/Base-en-excel_2016.zip",
+          "method": "GET",
+          "auth": "none",
+          "format": "Other",
+          "description": "Base de datos de la encuesta 2016 (ZIP, ~4,6 MB)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-14T00:58:29.185Z"
+        }
+      ]
+    },
+    {
+      "id": "mifuturo-matriculados",
+      "name": "MiFuturo - Bases de Datos de Matriculados",
+      "url": "https://www.mifuturo.cl/bases-de-datos-de-matriculados/",
+      "category": "education",
+      "type": "dataset",
+      "pricing": "free",
+      "description": "Bases de datos de matrícula en educación superior del Ministerio de Educación, publicadas por año en ZIP.",
+      "endpoints": [
+        {
+          "id": "mifuturo-matricula-2026",
+          "name": "Matrícula 2026 (ZIP)",
+          "url": "https://www.mifuturo.cl/wp-content/uploads/2026/07/Matricula_2026_WEB_10_07_2026.zip",
+          "method": "GET",
+          "auth": "none",
+          "format": "Other",
+          "description": "Base de matrícula en educación superior 2026 (ZIP, ~700 KB)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-14T00:58:29.923Z"
+        }
+      ]
+    },
+    {
+      "id": "servicio-civil-datos",
+      "name": "Servicio Civil - Datos Abiertos",
+      "url": "https://datosabiertos.serviciocivil.cl",
+      "category": "government",
+      "type": "dataset",
+      "pricing": "free",
+      "description": "Datasets abiertos del Servicio Civil sobre empleo público: nombramientos, cargos, convocatorias y desiertos, en CSV.",
+      "endpoints": [
+        {
+          "id": "servicio-civil-nombramientos",
+          "name": "Nombramientos (CSV)",
+          "url": "https://reporte.serviciocivil.cl/wp-content/uploads/datasets/adp_nombramientos.csv",
+          "method": "GET",
+          "auth": "none",
+          "format": "CSV",
+          "description": "Nombramientos en el servicio público (~1,3 MB)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "CSV",
+          "last_checked": "2026-12-14T00:58:32.612Z"
+        },
+        {
+          "id": "servicio-civil-cargos",
+          "name": "Cargos (CSV)",
+          "url": "https://reporte.serviciocivil.cl/wp-content/uploads/datasets/adp_cargos.csv",
+          "method": "GET",
+          "auth": "none",
+          "format": "CSV",
+          "description": "Cargos del servicio público (~540 KB)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "CSV",
+          "last_checked": "2026-12-14T00:58:32.875Z"
+        }
+      ]
+    },
+    {
+      "id": "queplan",
+      "name": "Queplan - API del comparador",
+      "url": "https://queplan.cl/",
+      "category": "finance",
+      "pricing": "free",
+      "description": "API REST pública del comparador de seguros de salud Queplan: indicador UF diario y catálogo de comparadores; sin autenticación",
+      "endpoints": [
+        {
+          "id": "queplan-uf",
+          "name": "Indicador UF",
+          "url": "https://gc-api.queplan.cl/api/globales/uf",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Valor diario de la UF y fecha de actualización (JSON)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T01:09:13.073Z"
+        },
+        {
+          "id": "queplan-menu",
+          "name": "Catálogo de Comparadores",
+          "url": "https://gc-api.queplan.cl/api/menu",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Menú JSON de comparadores y categorías del sitio (seguros de salud, isapres, vida, mascotas, etc.)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T01:09:14.864Z"
+        },
+        {
+          "id": "queplan-business-line",
+          "name": "Líneas de Negocio",
+          "url": "https://gc-api.queplan.cl/api/business-line",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Líneas de negocio del grupo con sus países y sitios disponibles (JSON)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-14T01:09:16.886Z"
+        },
+        {
+          "id": "queplan-sitemap-static",
+          "name": "Sitemap Estático (XML)",
+          "url": "https://api.queplan.cl/sitemap-static.xml",
+          "method": "GET",
+          "auth": "none",
+          "format": "XML",
+          "description": "Sitemap XML de las páginas estáticas del sitio",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "XML",
+          "last_checked": "2026-12-14T01:09:16.967Z"
+        },
+        {
+          "id": "queplan-sitemap-landings",
+          "name": "Sitemap de Landings (XML)",
+          "url": "https://api.queplan.cl/api/sitemap/landings.xml",
+          "method": "GET",
+          "auth": "none",
+          "format": "XML",
+          "description": "Sitemap XML de las landings publicadas",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "XML",
+          "last_checked": "2026-12-14T01:09:18.937Z"
+        },
+        {
+          "id": "queplan-sitemap-productos",
+          "name": "Sitemap de Productos (XML)",
+          "url": "https://api.queplan.cl/api/sitemap/productos.xml",
+          "method": "GET",
+          "auth": "none",
+          "format": "XML",
+          "description": "Sitemap XML de los productos publicados",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "XML",
+          "last_checked": "2026-12-14T01:09:20.939Z"
+        },
+        {
+          "id": "queplan-sitemap-productos-isapres",
+          "name": "Sitemap Índice de Productos Isapres (XML)",
+          "url": "https://api.queplan.cl/api/sitemap/productosIsapresIndex.xml",
+          "method": "GET",
+          "auth": "none",
+          "format": "XML",
+          "description": "Sitemap índice XML de los productos de isapres",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "XML",
+          "last_checked": "2026-12-14T01:09:22.936Z"
+        },
+        {
+          "id": "queplan-sitemap-organizations",
+          "name": "Sitemap de Organizaciones (XML)",
+          "url": "https://api.queplan.cl/api/sitemap/organizations.xml",
+          "method": "GET",
+          "auth": "none",
+          "format": "XML",
+          "description": "Sitemap XML de las organizaciones (isapres y aseguradoras) del sitio",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "XML",
+          "last_checked": "2026-12-14T01:09:24.966Z"
+        }
+      ]
+    },
+    {
       "id": "rielx",
       "name": "Rielx",
       "url": "https://rielx.ai/devs",
+      "openapi": "https://rielx.ai/openapi.json",
       "category": "government",
       "description": "API REST y servidor MCP para consultar registros públicos estructurados de Chile (empresas SII/RES, combustibles CNE, carreras MiFuturo, Bonos PAD Fonasa, indicadores macro y compras públicas) con fuente oficial y período",
       "endpoints": [
@@ -4366,7 +4590,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-12-13T18:30:00.000Z"
+          "last_checked": "2026-12-14T01:22:06.438Z"
         },
         {
           "id": "rielx-cl-careers",
@@ -4379,7 +4603,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-12-13T18:30:00.000Z"
+          "last_checked": "2026-12-14T01:22:06.935Z"
         },
         {
           "id": "rielx-cl-pad",
@@ -4392,7 +4616,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-12-13T18:30:00.000Z"
+          "last_checked": "2026-12-14T01:22:08.960Z"
         },
         {
           "id": "rielx-cl-chile-hoy",
@@ -4405,7 +4629,7 @@
           "status": "active",
           "last_status_code": 200,
           "last_response_format": "JSON",
-          "last_checked": "2026-12-13T18:30:00.000Z"
+          "last_checked": "2026-12-14T01:22:11.540Z"
         }
       ]
     }

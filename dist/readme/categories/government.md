@@ -1,6 +1,6 @@
 <a id="cat-government"></a>
 
-# 🏛️ Gobierno y Datos Públicos (24 APIs · 6 datasets · 4 portales · 71 endpoints)
+# 🏛️ Gobierno y Datos Públicos (24 APIs · 7 datasets · 4 portales · 73 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -189,6 +189,7 @@
 
 - **Rielx** ![Active](https://img.shields.io/badge/4_endpoints-active-brightgreen)
   - 🌐 [https://rielx.ai/devs](https://rielx.ai/devs)
+  - 📜 [OpenAPI Spec](https://rielx.ai/openapi.json)
   - 📝 API REST y servidor MCP para consultar registros públicos estructurados de Chile (empresas SII/RES, combustibles CNE, carreras MiFuturo, Bonos PAD Fonasa, indicadores macro y compras públicas) con fuente oficial y período
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://rielx.ai/api/cl/fuels?comuna=nunoa&fuel=93&limit=10`](https://rielx.ai/api/cl/fuels?comuna=nunoa&fuel=93&limit=10) — Precios actualizados de combustibles por estación y comuna desde CNE Bencina en Línea
@@ -251,5 +252,12 @@
   - 📝 Datos municipales de Chile: finanzas, gasto, personal y gestión de las municipalidades, usado por proyectos como Chile en Cifras.
   - **Endpoints:**
     - ✅ `200` `Other` `GET` [`https://datos.sinim.gov.cl/download/evolucion_presupuestaria_antes_de_nuble.zip`](https://datos.sinim.gov.cl/download/evolucion_presupuestaria_antes_de_nuble.zip) — Datos de evolución presupuestaria municipal (ZIP, ~75 KB)
+
+- **Servicio Civil - Datos Abiertos** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://datosabiertos.serviciocivil.cl](https://datosabiertos.serviciocivil.cl)
+  - 📝 Datasets abiertos del Servicio Civil sobre empleo público: nombramientos, cargos, convocatorias y desiertos, en CSV.
+  - **Endpoints:**
+    - ✅ `200` `CSV` `GET` [`https://reporte.serviciocivil.cl/wp-content/uploads/datasets/adp_nombramientos.csv`](https://reporte.serviciocivil.cl/wp-content/uploads/datasets/adp_nombramientos.csv) — Nombramientos en el servicio público (~1,3 MB)
+    - ✅ `200` `CSV` `GET` [`https://reporte.serviciocivil.cl/wp-content/uploads/datasets/adp_cargos.csv`](https://reporte.serviciocivil.cl/wp-content/uploads/datasets/adp_cargos.csv) — Cargos del servicio público (~540 KB)
 
 [⬆ Volver al índice](../../../README.md)

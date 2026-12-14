@@ -1,6 +1,6 @@
 <a id="cat-environment"></a>
 
-# 🌿 Medio Ambiente (4 APIs · 1 portal · 5 endpoints)
+# 🌿 Medio Ambiente (4 APIs · 2 datasets · 1 portal · 7 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -36,5 +36,17 @@
   - 🌐 [https://www.shoa.cl](https://www.shoa.cl)
   - 📝 Sitio del Servicio Hidrográfico y Oceanográfico de la Armada: pronósticos de mareas, nivel del mar y datos oceanográficos.
   - 🗂️ Catálogo web con datos (sin endpoint de API)
+
+- **SNICHILE - Inventario Nacional de GEI** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://snichile.mma.gob.cl/documentos/](https://snichile.mma.gob.cl/documentos/)
+  - 📝 Sistema Nacional de Inventarios de Gases de Efecto Invernadero de Chile: emisiones y absorciones por sector, con bases descargables en XLSX y ZIP.
+  - **Endpoints:**
+    - ✅ `200` `XML` `GET` [`https://snichile.mma.gob.cl/wp-content/uploads/2025/01/2024_IRCN_web.xlsx`](https://snichile.mma.gob.cl/wp-content/uploads/2025/01/2024_IRCN_web.xlsx) — Inventario de reservorios de carbono nacional, año 2024 (XLSX, ~2,8 MB)
+
+- **Encuestas Nacionales del Medio Ambiente (MMA)** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://mma.gob.cl/encuestas-nacionales-del-medio-ambiente/](https://mma.gob.cl/encuestas-nacionales-del-medio-ambiente/)
+  - 📝 Bases de datos de las Encuestas Nacionales de Medio Ambiente del Ministerio del Medio Ambiente, desde 2014, en XLSX y ZIP.
+  - **Endpoints:**
+    - ✅ `200` `Other` `GET` [`https://mma.gob.cl/wp-content/uploads/2018/01/Base-en-excel_2016.zip`](https://mma.gob.cl/wp-content/uploads/2018/01/Base-en-excel_2016.zip) — Base de datos de la encuesta 2016 (ZIP, ~4,6 MB)
 
 [⬆ Volver al índice](../../../README.md)
