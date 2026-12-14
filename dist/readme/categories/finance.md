@@ -1,6 +1,6 @@
 <a id="cat-finance"></a>
 
-# 💰 Finanzas e Impuestos (23 APIs · 1 dataset · 1 portal · 51 endpoints)
+# 💰 Finanzas e Impuestos (24 APIs · 1 dataset · 1 portal · 52 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -42,6 +42,12 @@
     - ✅ `200` `JSON` `GET` [`https://cl.dolarapi.com/v1/cotizaciones/ars`](https://cl.dolarapi.com/v1/cotizaciones/ars) — Cotización del Peso argentino en Chile
     - ✅ `200` `JSON` `GET` [`https://cl.dolarapi.com/v1/cotizaciones/uyu`](https://cl.dolarapi.com/v1/cotizaciones/uyu) — Cotización del Peso uruguayo en Chile
     - ✅ `200` `JSON` `GET` [`https://cl.dolarapi.com/v1/estado`](https://cl.dolarapi.com/v1/estado) — Estado actual de la API dolarapi.com para Chile
+
+- **AllRatesToday** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
+  - 🌐 [https://allratestoday.com/central-bank-rates-api/bcch/](https://allratestoday.com/central-bank-rates-api/bcch/)
+  - 📝 Tipos de cambio oficiales publicados por el Banco Central de Chile (incluido USD/CLP) en JSON, con la fecha de publicación
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://allratestoday.com/api/open/central-bank/bcch`](https://allratestoday.com/api/open/central-bank/bcch) — Última tabla oficial del BCCh con la fecha de los tipos de cambio
 
 - **Buda.com** ![Active](https://img.shields.io/badge/3_endpoints-active-brightgreen)
   - 🌐 [https://api.buda.com/#la-api-de-buda-com](https://api.buda.com/#la-api-de-buda-com)
