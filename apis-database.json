@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-13T22:51:03.441Z",
-  "total_endpoints": 229,
+  "total_endpoints": 233,
   "apis": [
     {
       "id": "datos-gob",
@@ -4345,6 +4345,67 @@
           "last_response_format": "auth_required",
           "last_checked": "2026-12-13T21:21:17.718Z",
           "last_error": "HTTP 404 (auth required)"
+        }
+      ]
+    },
+    {
+      "id": "rielx",
+      "name": "Rielx",
+      "url": "https://rielx.ai/devs",
+      "category": "government",
+      "description": "API REST y servidor MCP para consultar registros públicos estructurados de Chile (empresas SII/RES, combustibles CNE, carreras MiFuturo, Bonos PAD Fonasa, indicadores macro y compras públicas) con fuente oficial y período",
+      "endpoints": [
+        {
+          "id": "rielx-cl-fuels",
+          "name": "Precios de Combustibles CNE por Comuna",
+          "url": "https://rielx.ai/api/cl/fuels?comuna=nunoa&fuel=93&limit=10",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Precios actualizados de combustibles por estación y comuna desde CNE Bencina en Línea",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-13T18:30:00.000Z"
+        },
+        {
+          "id": "rielx-cl-careers",
+          "name": "Sueldos y Empleabilidad de Carreras MiFuturo",
+          "url": "https://rielx.ai/api/cl/education/careers?q=Medicina&exact=true&limit=10",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Ingresos medianos, empleabilidad y aranceles de carreras de educación superior en Chile (MINEDUC MiFuturo)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-13T18:30:00.000Z"
+        },
+        {
+          "id": "rielx-cl-pad",
+          "name": "Bonos PAD Fonasa",
+          "url": "https://rielx.ai/api/cl/health-insurance/pad?limit=10",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Aranceles, bonificación y copago fijo de prestaciones PAD de FONASA",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-13T18:30:00.000Z"
+        },
+        {
+          "id": "rielx-cl-chile-hoy",
+          "name": "Chile Hoy v2 — Indicadores Macro y Pulso",
+          "url": "https://rielx.ai/api/cl/chile-hoy/v2",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Series económicas y pulso mensual de Chile (BCCh, INE, CEN, CMF, ODEPA y compras públicas)",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-13T18:30:00.000Z"
         }
       ]
     }

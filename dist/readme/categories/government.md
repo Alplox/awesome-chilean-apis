@@ -1,6 +1,6 @@
 <a id="cat-government"></a>
 
-# 🏛️ Gobierno y Datos Públicos (23 APIs · 6 datasets · 4 portales · 67 endpoints)
+# 🏛️ Gobierno y Datos Públicos (24 APIs · 6 datasets · 4 portales · 71 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -186,6 +186,15 @@
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://observatoriopublico.cl/api/v1/index.json`](https://observatoriopublico.cl/api/v1/index.json) — Lista de recursos publicados y fecha de generación
     - ✅ `200` `JSON` `GET` [`https://observatoriopublico.cl/api/v1/chile.json`](https://observatoriopublico.cl/api/v1/chile.json) — Todos los indicadores con dato para Chile y su serie completa
+
+- **Rielx** ![Active](https://img.shields.io/badge/4_endpoints-active-brightgreen)
+  - 🌐 [https://rielx.ai/devs](https://rielx.ai/devs)
+  - 📝 API REST y servidor MCP para consultar registros públicos estructurados de Chile (empresas SII/RES, combustibles CNE, carreras MiFuturo, Bonos PAD Fonasa, indicadores macro y compras públicas) con fuente oficial y período
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://rielx.ai/api/cl/fuels?comuna=nunoa&fuel=93&limit=10`](https://rielx.ai/api/cl/fuels?comuna=nunoa&fuel=93&limit=10) — Precios actualizados de combustibles por estación y comuna desde CNE Bencina en Línea
+    - ✅ `200` `JSON` `GET` [`https://rielx.ai/api/cl/education/careers?q=Medicina&exact=true&limit=10`](https://rielx.ai/api/cl/education/careers?q=Medicina&exact=true&limit=10) — Ingresos medianos, empleabilidad y aranceles de carreras de educación superior en Chile (MINEDUC MiFuturo)
+    - ✅ `200` `JSON` `GET` [`https://rielx.ai/api/cl/health-insurance/pad?limit=10`](https://rielx.ai/api/cl/health-insurance/pad?limit=10) — Aranceles, bonificación y copago fijo de prestaciones PAD de FONASA
+    - ✅ `200` `JSON` `GET` [`https://rielx.ai/api/cl/chile-hoy/v2`](https://rielx.ai/api/cl/chile-hoy/v2) — Series económicas y pulso mensual de Chile (BCCh, INE, CEN, CMF, ODEPA y compras públicas)
 
 - **Consejo para la Transparencia - Datos Abiertos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
   - 🌐 [https://www.consejotransparencia.cl/datos-abiertos/](https://www.consejotransparencia.cl/datos-abiertos/)

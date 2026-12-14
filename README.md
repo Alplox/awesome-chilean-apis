@@ -2,18 +2,18 @@
 # 🇨🇱 Awesome Chilean APIs
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/alplox/awesome-chilean-apis)
-![APIs](https://img.shields.io/badge/apis-108-brightgreen)
-![Endpoints](https://img.shields.io/badge/endpoints-229-blue)
+![APIs](https://img.shields.io/badge/apis-109-brightgreen)
+![Endpoints](https://img.shields.io/badge/endpoints-233-blue)
 ![Datasets](https://img.shields.io/badge/datasets-10-teal)
 ![Portales](https://img.shields.io/badge/portales-13-purple)
 
-> Directorio curado de APIs chilenas públicas y privadas con endpoints verificados. **108 APIs** y **229 endpoints**, más **23 datasets/portales** sin endpoint de API, organizados por categoría y mantenidos activamente.
+> Directorio curado de APIs chilenas públicas y privadas con endpoints verificados. **109 APIs** y **233 endpoints**, más **23 datasets/portales** sin endpoint de API, organizados por categoría y mantenidos activamente.
 
 ## 📑 Índice
 
 Los listados completos están divididos por categoría en [`dist/readme/categories/`](dist/readme/categories/) para evitar el límite de renderizado de GitHub en el README principal.
 
-- <a id="cat-government"></a>[🏛️ Gobierno y Datos Públicos](dist/readme/categories/government.md) — 23 APIs · 6 datasets · 4 portales · 67 endpoints
+- <a id="cat-government"></a>[🏛️ Gobierno y Datos Públicos](dist/readme/categories/government.md) — 24 APIs · 6 datasets · 4 portales · 71 endpoints
 - <a id="cat-finance"></a>[💰 Finanzas e Impuestos](dist/readme/categories/finance.md) — 22 APIs · 1 dataset · 1 portal · 43 endpoints
 - <a id="cat-transport"></a>[🚌 Transporte y Tránsito](dist/readme/categories/transport.md) — 9 APIs · 1 portal · 26 endpoints
 - <a id="cat-weather"></a>[🌤️ Clima y Meteorología](dist/readme/categories/weather.md) — 2 APIs · 1 portal · 2 endpoints
