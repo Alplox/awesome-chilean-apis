@@ -1,0 +1,23 @@
+{
+  "id": "fintoc",
+  "name": "Fintoc - Pagos por Transferencia",
+  "url": "https://docs.fintoc.com/reference/introduction",
+  "category": "business",
+  "pricing": "paid",
+  "description": "API REST para iniciación de pagos mediante transferencias bancarias, tarjetas y conciliación de movimientos",
+  "endpoints": [
+    {
+      "id": "fintoc-api",
+      "name": "API Fintoc",
+      "url": "https://api.fintoc.com/v1/payment_intents",
+      "method": "GET",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "Intentos de pago via API v1. Requiere header Authorization Bearer con secret key; sin key responde 401",
+      "status": "active",
+      "last_checked": "2026-12-12T21:39:32.361Z",
+      "last_status_code": 401,
+      "last_response_format": "auth_required"
+    }
+  ]
+}

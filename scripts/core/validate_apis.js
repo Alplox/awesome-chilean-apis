@@ -1,10 +1,8 @@
 import { checkEndpoint } from '../../lib/api-validator.js';
-import { readJson, writeJson, recalculateTotalEndpoints, formatError, ALLOWED_TYPES, ALLOWED_STATUSES } from '../../lib/api-utils.js';
+import { readEntries, writeEntry, writeJson, formatError, ALLOWED_TYPES, ALLOWED_STATUSES, APIS_DIR, META_PATH } from '../../lib/api-utils.js';
 import { globalRateLimiter } from '../../lib/rate-limiter.js';
 import { parseArgs } from '../../lib/cli-args.js';
 import { clearSiteCache } from '../../lib/network-utils.js';
-
-const DATABASE_PATH = 'apis-database.json';
 
 /** Imprime el banner inicial del validador. */
 function printBanner() {
@@ -45,8 +43,7 @@ async function validateAll(args) {
   printBanner();
   clearSiteCache();
 
-  const database = readJson(DATABASE_PATH);
-  const { apis } = database;
+  const apis = readEntries(APIS_DIR);
 
   /** @type {typeof apis} */
   let apisToValidate = apis;
@@ -101,6 +98,8 @@ async function validateAll(args) {
     endpointTotal += api.endpoints.length;
   }
   let endpointCount = 0;
+  /** @type {Set<any>} APIs con endpoints procesados en esta corrida (para persistirlas). */
+  const touched = new Set();
 
   for (const api of apisToValidate) {
     for (const endpoint of api.endpoints) {
@@ -144,6 +143,7 @@ async function validateAll(args) {
         }
 
         totalChecked++;
+        touched.add(api);
 
         const changed = endpoint.status !== previousStatus;
         if (changed) totalChanged++;
@@ -171,7 +171,7 @@ async function validateAll(args) {
     }
   }
 
-  const total = recalculateTotalEndpoints(database);
+  const total = apis.reduce((s, a) => s + a.endpoints.length, 0);
 
   const typeOf = (entry) => (ALLOWED_TYPES.includes(entry.type) ? entry.type : 'api');
   const typeCounts = { api: 0, dataset: 0, portal: 0 };
@@ -198,9 +198,9 @@ async function validateAll(args) {
   }
 
   if ((args.update || args.automatic) && !args.dryRun) {
-    database.last_updated = new Date().toISOString();
-    writeJson(DATABASE_PATH, database);
-    console.log('\n✅ Database updated.');
+    for (const api of touched) writeEntry(APIS_DIR, api);
+    writeJson(META_PATH, { last_updated: new Date().toISOString() });
+    console.log(`\n✅ Database updated (${touched.size} entries).`);
   }
 
   globalRateLimiter.dispose();

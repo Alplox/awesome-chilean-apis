@@ -1,0 +1,23 @@
+{
+  "id": "servel",
+  "name": "Servel - Servicio Electoral",
+  "url": "https://www.servel.cl",
+  "category": "government",
+  "type": "dataset",
+  "description": "Resultados electorales preliminares e históricos, consulta de datos electorales y padrones, publicados como archivos descargables",
+  "endpoints": [
+    {
+      "id": "servel-padron-1988-2009",
+      "name": "Padrón Electoral Definitivo 1988-2009 (XLSX)",
+      "url": "https://www.servel.cl/wp-content/uploads/2026/10/DATOS_PADRON_DEFINITIVO_1988-2009.xlsx",
+      "method": "GET",
+      "auth": "none",
+      "format": "XML",
+      "description": "Datos del padrón electoral definitivo 1988-2009 en XLSX (~62 KB)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "XML",
+      "last_checked": "2026-12-13T22:51:03.438Z"
+    }
+  ]
+}

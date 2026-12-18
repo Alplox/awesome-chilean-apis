@@ -1,0 +1,10 @@
+{
+  "id": "ley-lobby",
+  "name": "Plataforma Ley de Lobby",
+  "url": "https://www.leylobby.gob.cl",
+  "category": "government",
+  "type": "portal",
+  "description": "Plataforma pública de la Ley de Lobby: audiencias, viajes y donativos registrados por los organismos del Estado.",
+  "reason": "Sitio en mantenimiento, solo hay documentación sin API verificable",
+  "endpoints": []
+}

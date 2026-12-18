@@ -1,0 +1,23 @@
+{
+  "id": "carabineros-transito",
+  "name": "Carabineros de Chile - Tránsito",
+  "url": "https://www.carabineros.cl/transparencia-proactiva/seguridad-vial",
+  "category": "transport",
+  "type": "portal",
+  "description": "Transparencia Proactiva de Carabineros de Chile: reportes mensuales de siniestros viales, accidentes, personas y vehículos en XLSX.",
+  "endpoints": [
+    {
+      "id": "carabineros-siniestros-viales",
+      "name": "Siniestros Viales (XLSX)",
+      "url": "https://www.carabineros.cl/documentos/85/descargar",
+      "method": "GET",
+      "auth": "none",
+      "format": "XML",
+      "description": "Reporte OS2 de siniestros viales de octubre 2026 en XLSX (~205 KB); el enlace cambia con cada publicación mensual",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "XML",
+      "last_checked": "2026-12-13T22:25:33.100Z"
+    }
+  ]
+}

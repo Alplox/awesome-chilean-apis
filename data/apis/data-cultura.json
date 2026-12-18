@@ -1,0 +1,36 @@
+{
+  "id": "data-cultura",
+  "name": "Data Cultura - Atlas de Eventos Culturales",
+  "url": "https://datacultura.org/atlas/api/",
+  "category": "community",
+  "pricing": "free",
+  "description": "API abierta del Atlas de eventos culturales de Chile: series y ediciones con documentos fuente, consultas filtradas por región, comuna, año, organización o disciplina, bajo CC BY 4.0",
+  "endpoints": [
+    {
+      "id": "data-cultura-eventos",
+      "name": "Eventos (Series y Ediciones)",
+      "url": "https://datacultura.org/atlas/api/v1/eventos.json",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Series con sus ediciones anidadas y los documentos fuente de cada campo",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:54:14.033Z"
+    },
+    {
+      "id": "data-cultura-ediciones",
+      "name": "Consulta de Ediciones",
+      "url": "https://datacultura.org/atlas/api/v2/ediciones?region=08&desde=2015&hasta=2025",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Ediciones filtradas por región, comuna, año, serie, organización, estado o disciplina, paginadas de 50 en 50 (máximo 200)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:54:15.709Z"
+    }
+  ]
+}

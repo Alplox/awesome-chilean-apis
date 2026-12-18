@@ -1,0 +1,23 @@
+{
+  "id": "floid-registro-civil",
+  "name": "Floid - API Registro Civil Chile",
+  "url": "https://www.floid.io/servicios/api-registro-civil",
+  "category": "business",
+  "pricing": "paid",
+  "description": "API para verificación de identidad contra el Registro Civil de Chile: validación de RUT y vigencia de cédula",
+  "endpoints": [
+    {
+      "id": "floid-registro-civil-api",
+      "name": "API Registro Civil Floid",
+      "url": "https://api.floid.app/cl/civil_registry/validate_id",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Validación de cédula de identidad chilena contra el Registro Civil",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:41:42.080Z"
+    }
+  ]
+}

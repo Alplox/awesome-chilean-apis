@@ -1,0 +1,36 @@
+{
+  "id": "datos-resiliencia",
+  "name": "Datos para Resiliencia ante Desastres - Itrend",
+  "url": "https://guides.dataverse.org/en/latest/api/index.html",
+  "openapi": "https://datospararesiliencia.cl/openapi?format=json",
+  "category": "environment",
+  "description": "Repositorio de datos abiertos sobre desastres naturales en Chile: sismos, tsunamis, incendios, volcanes, meteorología y vulnerabilidad (Harvard Dataverse). Endpoints públicos y autenticados con API key",
+  "endpoints": [
+    {
+      "id": "datos-resiliencia-search",
+      "name": "Search API (público)",
+      "url": "https://datospararesiliencia.cl/api/search?q=sismo&type=dataset",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Búsqueda pública de datasets. Parámetros: q, type, sort, order, fq, start, rows",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:39:50.990Z"
+    },
+    {
+      "id": "datos-resiliencia-native",
+      "name": "Native API (requiere API key)",
+      "url": "https://datospararesiliencia.cl/api/dataverses/inicio",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Info de colecciones, datasets y administración. Usa header X-Dataverse-key para autenticación",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:39:51.927Z"
+    }
+  ]
+}

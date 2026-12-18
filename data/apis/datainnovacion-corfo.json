@@ -1,0 +1,23 @@
+{
+  "id": "datainnovacion-corfo",
+  "name": "DataInnovación - InnovaChile CORFO",
+  "url": "https://datainnovacion.cl/api",
+  "category": "government",
+  "pricing": "free",
+  "description": "API REST con datos públicos de más de 10.300 proyectos beneficiados por InnovaChile/CORFO. Permite consultar el portafolio de proyectos de I+D+i empresarial con filtros por código, beneficiario, tipo de intervención, estado y año",
+  "endpoints": [
+    {
+      "id": "datainnovacion-proyectos",
+      "name": "Proyectos InnovaChile",
+      "url": "https://datainnovacion.cl/api/v1/proyectos",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Consulta del portafolio de proyectos. Parámetros: filter[codigo], filter[rut_beneficiario], filter[tipo_intervencion], filter[estado_data], filter[sostenible], filter[año_adjudicacion], limit. Requiere token JWT público en header Authorization",
+      "status": "active",
+      "last_status_code": 400,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-12T21:41:31.913Z"
+    }
+  ]
+}

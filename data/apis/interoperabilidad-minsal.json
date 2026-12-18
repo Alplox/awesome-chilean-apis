@@ -1,0 +1,10 @@
+{
+  "id": "interoperabilidad-minsal",
+  "name": "Interoperabilidad MINSAL",
+  "url": "https://interoperabilidad.minsal.cl/",
+  "category": "health",
+  "type": "portal",
+  "description": "Arquitectura nacional de interoperabilidad en salud: guías HL7 FHIR del Índice Maestro de Pacientes (MPI) y Directorio de Prestadores (HPD) para integradores.",
+  "reason": "No hay servidor FHIR publico consumible; el sitio publica guias de implementacion HL7 FHIR para integradores",
+  "endpoints": []
+}

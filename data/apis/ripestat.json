@@ -1,0 +1,22 @@
+{
+  "id": "ripestat",
+  "name": "RIPEstat - Estadísticas de Internet",
+  "url": "https://stat.ripe.net",
+  "category": "security",
+  "description": "API pública del RIPE NCC con estadísticas de recursos de Internet: ASNs, prefijos anunciados y datos BGP por país, consultable para Chile (CL)",
+  "endpoints": [
+    {
+      "id": "ripestat-country-asns-chile",
+      "name": "ASNs de Chile",
+      "url": "https://stat.ripe.net/data/country-asns/data.json?resource=CL",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "ASNs registrados en Chile con sus nombres, sin autenticación",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-18T19:11:57.453Z"
+    }
+  ]
+}

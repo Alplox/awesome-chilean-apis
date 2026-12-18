@@ -1,0 +1,36 @@
+{
+  "id": "sc-api",
+  "name": "SC API - Schubiger APIs Públicas",
+  "url": "https://api.schubiger.cl",
+  "category": "finance",
+  "pricing": "freemium",
+  "description": "APIs REST públicas chilenas de indicadores económicos, cálculos laborales y tributarios, finanzas, cripto y utilidades; acceso anónimo limitado o con API key opcional",
+  "endpoints": [
+    {
+      "id": "sc-api-uf",
+      "name": "UF Actual y Serie",
+      "url": "https://api.schubiger.cl/uf",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Valor actual de la UF, dólar observado y serie histórica; filtros date, month, year, from y to",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:54:06.787Z"
+    },
+    {
+      "id": "sc-api-indicadores",
+      "name": "Indicadores Económicos",
+      "url": "https://api.schubiger.cl/indicadores?action=uf",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Indicadores almacenados en base local (UF, UTM, IPC, Imacec, TPM, euro, IVP, tasas y registros históricos) con parámetros action, month, year, from, to y limit",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:54:08.388Z"
+    }
+  ]
+}

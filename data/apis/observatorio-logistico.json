@@ -1,0 +1,49 @@
+{
+  "id": "observatorio-logistico",
+  "name": "Observatorio Logístico - API de Datos Logísticos",
+  "url": "https://filesprod.observatoriologistico.cl/assets/frontend-graficos/api-datastream-docs/datastreams_api_docs.html",
+  "category": "transport",
+  "pricing": "free",
+  "description": "API RESTful pública del Ministerio de Transportes con datos de logística y comercio exterior de Chile: puertos, carga aérea, ferroviaria, carretera, indicadores. Sin autenticación, 100 req/min",
+  "endpoints": [
+    {
+      "id": "observatorio-list",
+      "name": "Lista de Datastreams",
+      "url": "https://www.observatoriologistico.cl/api/v1/datastreams/lists",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Obtiene una lista paginada de todos los datastreams disponibles en el sistema con información básica y URLs para acceder a sus datos y metadatos",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:40:12.951Z"
+    },
+    {
+      "id": "observatorio-metadata",
+      "name": "Metadatos de Datastream",
+      "url": "https://www.observatoriologistico.cl/api/v1/datastreams/C010/metadata",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "/datastreams/{code}/metadata. Obtiene los metadatos de un datastream específico con información sobre la estructura de datos, variables disponibles y descripciones detalladas",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:40:14.859Z"
+    },
+    {
+      "id": "observatorio-data",
+      "name": "Datos de Datastream",
+      "url": "https://www.observatoriologistico.cl/api/v1/datastreams/C010/data",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "/datastreams/{code}/data. Obtiene los datos de un datastream específico con opciones avanzadas de paginación, filtrado dinámico y ordenamiento",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:40:16.886Z"
+    }
+  ]
+}

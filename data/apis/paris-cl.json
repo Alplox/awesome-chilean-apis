@@ -1,0 +1,49 @@
+{
+  "id": "paris-cl",
+  "name": "Paris.cl - API del frontend",
+  "url": "https://www.paris.cl/",
+  "category": "business",
+  "pricing": "free",
+  "description": "API REST del frontend de Paris.cl (Cencosud): configuración global, regiones y comunas con cobertura y modales informativos.",
+  "endpoints": [
+    {
+      "id": "paris-config-global",
+      "name": "Configuración Global",
+      "url": "https://be-paris-backend-cl-bff-browser.ccom.paris.cl/global/GetParisGlobalConfig",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Menús, features y parámetros públicos de búsqueda del sitio",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T03:37:24.660Z"
+    },
+    {
+      "id": "paris-geo-ciudades",
+      "name": "Regiones y Comunas",
+      "url": "https://be-paris-backend-cl-bff-browser.ccom.paris.cl/global/geo/cities",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Regiones de Chile con sus comunas e ids",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T03:37:26.274Z"
+    },
+    {
+      "id": "paris-modales",
+      "name": "Modales Informativos",
+      "url": "https://be-paris-backend-cl-bff-browser.ccom.paris.cl/global/GetModales",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Contenido de modales publicados (cambios, devoluciones, etc.)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T03:37:28.287Z"
+    }
+  ]
+}

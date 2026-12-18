@@ -1,0 +1,9 @@
+{
+  "id": "lider",
+  "name": "Líder - API de orquestación",
+  "url": "https://www.lider.cl/",
+  "category": "business",
+  "description": "API interna del frontend de Líder (grupo Walmart Chile) para la carga de configuración del sitio.",
+  "reason": "La URL sin headers responde 400 (\"failed the validation for the incoming headers\") incluso en Firefox; requiere capturar los headers del sitio.",
+  "endpoints": []
+}

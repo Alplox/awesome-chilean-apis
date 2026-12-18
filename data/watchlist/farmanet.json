@@ -1,0 +1,9 @@
+{
+  "id": "farmanet",
+  "name": "Farmanet - Farmacias de Turno MINSAL",
+  "url": "https://farmanet.minsal.cl",
+  "category": "health",
+  "description": "API del Ministerio de Salud con listado de farmacias del país y sus turnos nocturnos legales",
+  "reason": "Endpoint farmanet.minsal.cl no resuelve DNS. Los datos de farmacias de turno se proveen vía datos.gob.cl (ya en la base de datos)",
+  "endpoints": []
+}

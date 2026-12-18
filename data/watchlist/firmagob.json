@@ -1,0 +1,9 @@
+{
+  "id": "firmagob",
+  "name": "FirmaGob - Firma Electrónica Avanzada",
+  "url": "https://firma.digital.gob.cl",
+  "category": "government",
+  "description": "Firma electrónica avanzada del Estado de Chile con API de integración para instituciones.",
+  "reason": "La API es para instituciones del Estado y no hay endpoint público consumible sin convenio; solo se publica el manual de integración.",
+  "endpoints": []
+}

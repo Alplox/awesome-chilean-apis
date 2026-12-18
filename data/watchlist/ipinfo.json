@@ -1,0 +1,9 @@
+{
+  "id": "ipinfo",
+  "name": "IPinfo - Geolocalización e IP Intelligence",
+  "url": "https://ipinfo.io/developers",
+  "category": "security",
+  "description": "Geolocalización de IPs, ASN, detección de VPN/proxy/Tor/hosting y redes por organización, con nivel Lite gratuito",
+  "reason": "Sin endpoint ni filtro por país: country_code es un campo de la respuesta por IP; filtrar Chile requiere la base de datos descargable o filtrado del lado del cliente",
+  "endpoints": []
+}

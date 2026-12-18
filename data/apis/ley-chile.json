@@ -1,0 +1,23 @@
+{
+  "id": "ley-chile",
+  "name": "Ley Chile - Biblioteca del Congreso Nacional",
+  "url": "https://www.bcn.cl/leychile/leychile-api-doc/leychile-api-doc",
+  "openapi": "https://www.bcn.cl/leychile/leychile-api-doc/assets/leychile-api-doc-v1.yaml",
+  "category": "government",
+  "description": "API REST de leyes, proyectos de ley y normas jurídicas chilenas del Congreso Nacional, con autenticación mediante API-Key",
+  "endpoints": [
+    {
+      "id": "ley-chile-api",
+      "name": "API REST Ley Chile",
+      "url": "https://www.bcn.cl/leychile/api/v1",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "HTML",
+      "description": "API REST con autenticación API-Key para acceder a normas, leyes y documentos jurídicos",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "HTML",
+      "last_checked": "2026-12-12T21:38:43.793Z"
+    }
+  ]
+}

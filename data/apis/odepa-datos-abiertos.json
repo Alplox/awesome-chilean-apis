@@ -1,0 +1,36 @@
+{
+  "id": "odepa-datos-abiertos",
+  "name": "ODEPA - Datos Abiertos Silvoagropecuarios",
+  "url": "https://datos.odepa.gob.cl",
+  "category": "government",
+  "pricing": "free",
+  "description": "Portal CKAN de datos abiertos de la Oficina de Estudios y Políticas Agrarias (ODEPA) con precios, comercio exterior y catastro frutícola del sector silvoagropecuario chileno",
+  "endpoints": [
+    {
+      "id": "odepa-package-list",
+      "name": "Listado de Conjuntos de Datos",
+      "url": "https://datos.odepa.gob.cl/api/3/action/package_list",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Lista todos los datasets publicados en el catálogo CKAN",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:42:54.757Z"
+    },
+    {
+      "id": "odepa-package-search",
+      "name": "Búsqueda de Conjuntos de Datos",
+      "url": "https://datos.odepa.gob.cl/api/3/action/package_search?q=precios",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Búsqueda en el catálogo con parámetros q, rows y start",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:42:56.855Z"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "chilean-cities-api",
+  "name": "Chilean Cities API",
+  "url": "https://gonzalobulnes.docs.apiary.io/",
+  "category": "maps",
+  "description": "API REST con subsets de áreas administrativas chilenas (regiones, provincias, comunas) en formato JSON",
+  "reason": "Endpoint original en Heroku (chilean-cities.herokuapp.com) devuelve 404. Documentación en Apiary existe pero el servicio está caído",
+  "endpoints": []
+}

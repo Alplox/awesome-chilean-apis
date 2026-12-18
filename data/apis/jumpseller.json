@@ -1,0 +1,24 @@
+{
+  "id": "jumpseller",
+  "name": "Jumpseller - API de E-commerce",
+  "url": "https://jumpseller.com/support/api/",
+  "openapi": "https://api.jumpseller.com/swagger.json",
+  "category": "business",
+  "pricing": "paid",
+  "description": "API REST de la plataforma chilena de e-commerce Jumpseller para gestionar productos, pedidos, clientes, envíos y promociones; autenticación por API key o HTTP Basic",
+  "endpoints": [
+    {
+      "id": "jumpseller-products",
+      "name": "Listado de Productos",
+      "url": "https://api.jumpseller.com/v1/products.json",
+      "method": "GET",
+      "auth": "basic",
+      "format": "JSON",
+      "description": "Productos de la tienda. Requiere login y API token (o api key en query param)",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:43:18.670Z"
+    }
+  ]
+}

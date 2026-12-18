@@ -1,0 +1,50 @@
+{
+  "id": "vantis-iocs",
+  "name": "Vantis - Feed de IoCs",
+  "url": "https://www.vantis.cl/noticias/iocs",
+  "category": "security",
+  "type": "dataset",
+  "pricing": "free",
+  "description": "Consolidado de IoC publicados por ANCI/CSIRT Nacional en los últimos 30 días, deduplicados y normalizados por Vantis Chile; disponible en texto plano, CSV y JSON",
+  "endpoints": [
+    {
+      "id": "vantis-iocs-txt",
+      "name": "Feed en Texto Plano",
+      "url": "https://www.vantis.cl/noticias/iocs.txt",
+      "method": "GET",
+      "auth": "none",
+      "format": "Other",
+      "description": "Lista de bloqueo para proxy, firewall o DNS",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-18T18:36:53.576Z"
+    },
+    {
+      "id": "vantis-iocs-csv",
+      "name": "Feed CSV",
+      "url": "https://www.vantis.cl/noticias/iocs.csv",
+      "method": "GET",
+      "auth": "none",
+      "format": "CSV",
+      "description": "Indicadores tabulares para importar a SIEM o TIP",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "CSV",
+      "last_checked": "2026-12-18T18:36:55.536Z"
+    },
+    {
+      "id": "vantis-iocs-json",
+      "name": "Feed JSON",
+      "url": "https://www.vantis.cl/noticias/iocs.json",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Indicadores estructurados para automatización propia",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-18T18:36:57.551Z"
+    }
+  ]
+}

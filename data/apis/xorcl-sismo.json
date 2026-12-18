@@ -1,0 +1,35 @@
+{
+  "id": "xorcl-sismo",
+  "name": "XORCL - API Sismología",
+  "url": "https://github.com/xorcl/api-sismo",
+  "category": "notifications",
+  "description": "API pública de sismología con sismos recientes e históricos en Chile",
+  "endpoints": [
+    {
+      "id": "xorcl-sismo-recent",
+      "name": "Sismos Recientes",
+      "url": "https://api.xor.cl/sismo/recent",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Lista de sismos recientes en Chile. Filtro opcional: ?magnitude=5",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:39:26.083Z"
+    },
+    {
+      "id": "xorcl-sismo-historic",
+      "name": "Sismos Históricos por Día",
+      "url": "https://api.xor.cl/sismo/historic/20100227",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Sismos históricos por fecha (YYYYMMDD). Filtro opcional: ?magnitude=5",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:39:27.964Z"
+    }
+  ]
+}

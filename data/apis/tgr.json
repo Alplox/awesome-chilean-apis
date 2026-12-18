@@ -1,0 +1,10 @@
+{
+  "id": "tgr",
+  "name": "TGR - Tesorería General de la República",
+  "url": "https://www.tgr.cl",
+  "category": "finance",
+  "type": "portal",
+  "description": "Portal de la Tesorería General de la República: trámites de pagos, devoluciones e indicadores económicos.",
+  "reason": "Sin endpoint API público verificado",
+  "endpoints": []
+}

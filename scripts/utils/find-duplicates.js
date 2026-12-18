@@ -1,7 +1,4 @@
-import { readJson } from '../../lib/api-utils.js';
-
-const DATABASE_PATH = 'apis-database.json';
-const WATCHLIST_PATH = 'watchlist.json';
+import { APIS_DIR, WATCHLIST_DIR, readEntries } from '../../lib/api-utils.js';
 
 /**
  * @typedef {Object} EndpointEntry
@@ -20,8 +17,8 @@ const WATCHLIST_PATH = 'watchlist.json';
 
 /**
  * @typedef {Object} SourceFile
- * @property {string}   file      Ruta relativa del archivo JSON.
- * @property {ApiEntry[]} apis    Lista de APIs contenidas en el archivo.
+ * @property {string}   file      Directorio relativo de las entradas JSON.
+ * @property {ApiEntry[]} apis    Lista de APIs contenidas en el directorio.
  */
 
 /**
@@ -33,9 +30,9 @@ const WATCHLIST_PATH = 'watchlist.json';
 /**
  * @typedef {'all' | 'database' | 'watchlist'} ScanMode
  * Formas de seleccionar los archivos a revisar:
- * - `all`: revisa `apis-database.json` y `watchlist.json` (default).
- * - `database`: solo `apis-database.json`.
- * - `watchlist`: solo `watchlist.json`.
+ * - `all`: revisa `data/apis` y `data/watchlist` (default).
+ * - `database`: solo `data/apis`.
+ * - `watchlist`: solo `data/watchlist`.
  */
 
 /**
@@ -48,8 +45,8 @@ const ERROR_TYPES = new Set(['id', 'endpoint-id']);
  * Parsea los argumentos CLI del script.
  *
  * Modos (mutuamente excluyentes, por defecto `all`):
- * - `--db`: revisa solo `apis-database.json`.
- * - `--watchlist`: revisa solo `watchlist.json`.
+ * - `--db`: revisa solo `data/apis`.
+ * - `--watchlist`: revisa solo `data/watchlist`.
  *
  * Extras:
  * - `--verbose`: muestra un resumen con el total de APIs y endpoints revisados.
@@ -84,18 +81,13 @@ function normalizeUrl(url) {
 }
 
 /**
- * Extrae la lista de APIs desde un archivo JSON.
+ * Extrae la lista de APIs desde un directorio de entradas.
  *
- * En `apis-database.json` las APIs viven en la propiedad `apis`;
- * en `watchlist.json` el archivo es directamente el array.
- *
- * @param {string} filePath Ruta relativa al archivo.
- * @returns {SourceFile} Archivo leído con su lista de APIs normalizada.
+ * @param {string} dir Directorio relativo (APIS_DIR o WATCHLIST_DIR).
+ * @returns {SourceFile} Directorio leído con su lista de APIs.
  */
-function loadSource(filePath) {
-	const data = readJson(filePath);
-	const apis = Array.isArray(data) ? data : (data.apis ?? []);
-	return { file: filePath, apis };
+function loadSource(dir) {
+	return { file: dir, apis: readEntries(dir) };
 }
 
 /**
@@ -223,8 +215,8 @@ function findDuplicateEndpointUrls(source) {
  *
  * Solo tiene sentido cuando se escanean ambos archivos a la vez.
  *
- * @param {SourceFile} database Fuente `apis-database.json`.
- * @param {SourceFile} watchlist Fuente `watchlist.json`.
+ * @param {SourceFile} database Fuente `data/apis`.
+ * @param {SourceFile} watchlist Fuente `data/watchlist`.
  * @returns {Duplicate[]} Colisiones cruzadas encontradas (vacío si no hay).
  */
 function findCrossSourceDuplicates(database, watchlist) {
@@ -290,8 +282,8 @@ function findCrossSourceDuplicates(database, watchlist) {
 function run(mode, verbose, strict = false) {
 	const sources = [];
 
-	if (mode === 'all' || mode === 'database') sources.push(loadSource(DATABASE_PATH));
-	if (mode === 'all' || mode === 'watchlist') sources.push(loadSource(WATCHLIST_PATH));
+	if (mode === 'all' || mode === 'database') sources.push(loadSource(APIS_DIR));
+	if (mode === 'all' || mode === 'watchlist') sources.push(loadSource(WATCHLIST_DIR));
 
 	/** @type {Duplicate[]} */
 	const allDuplicates = [];

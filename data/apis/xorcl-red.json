@@ -1,0 +1,23 @@
+{
+  "id": "xorcl-red",
+  "name": "XorCl Red - Transporte de Santiago",
+  "url": "https://github.com/xorcl/api-red",
+  "category": "transport",
+  "pricing": "free",
+  "description": "API comunitaria (Go, GPL-3.0) que consulta los sitios oficiales de Red y Metro. Solo el estado de la red de Metro responde actualmente; paraderos (400) y saldo bip! (500) fallan por cambios en los sitios de origen. Sin autenticación",
+  "endpoints": [
+    {
+      "id": "xorcl-metro-network",
+      "name": "Estado de la red de Metro",
+      "url": "https://api.xor.cl/red/metro-network",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Estado en vivo de la red de Metro según la página oficial (issues, time, lines por línea; 0 operativa, 1 cerrada temporal, 2 no habilitada, 3 accesos cerrados). lines viene vacío cuando no hay incidentes",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:42:54.476Z"
+    }
+  ]
+}

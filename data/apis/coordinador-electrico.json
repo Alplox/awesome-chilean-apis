@@ -1,0 +1,23 @@
+{
+  "id": "coordinador-electrico",
+  "name": "Coordinador Eléctrico Nacional",
+  "url": "https://portal.api.coordinador.cl/",
+  "category": "utilities",
+  "pricing": "free",
+  "description": "APIs del Coordinador Eléctrico Nacional (operación, SIP, mercados, medidas). Requiere registro gratuito en el portal y API Key u OpenID; las APIs públicas (SIP) se activan de inmediato sin aprobación",
+  "endpoints": [
+    {
+      "id": "coordinador-generacion",
+      "name": "Clasificación de generación",
+      "url": "https://operacion.api.coordinador.cl/reportes/v3/generation",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Clasificación de generación del sistema OpReal (Gerencia de Operaciones). Requiere API Key del portal",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:42:51.839Z"
+    }
+  ]
+}

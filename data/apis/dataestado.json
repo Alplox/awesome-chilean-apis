@@ -1,0 +1,102 @@
+{
+  "id": "dataestado",
+  "name": "DataEstado - API de Autoridades del Estado",
+  "url": "https://dataestado.cl/docs",
+  "openapi": "https://api.dataestado.cl/swagger/json",
+  "category": "government",
+  "pricing": "free",
+  "description": "API pública con datos históricos y actuales de autoridades del Estado chileno: ministros, subsecretarios, gobiernos, ministerios desde 1990. Sin autenticación",
+  "endpoints": [
+    {
+      "id": "dataestado-health",
+      "name": "Salud de la API",
+      "url": "https://api.dataestado.cl/health",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Devuelve estado de la API, nombre del servicio y timestamp en formato ISO 8601",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:39:55.094Z"
+    },
+    {
+      "id": "dataestado-autoridades",
+      "name": "Autoridades por Gobierno",
+      "url": "https://api.dataestado.cl/v1/autoridades",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado completo de ministros y subsecretarios registrados, con filtro opcional por gobierno (ej: ?gobierno=Boric)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:39:56.852Z"
+    },
+    {
+      "id": "dataestado-gobiernos",
+      "name": "Listado de Gobiernos",
+      "url": "https://api.dataestado.cl/v1/gobiernos",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Gobiernos disponibles, presidentes y rangos presidenciales desde 1990",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:39:58.393Z"
+    },
+    {
+      "id": "dataestado-ministerios",
+      "name": "Ministerios Vigentes",
+      "url": "https://api.dataestado.cl/v1/ministerios",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Ministerios vigentes con autoridades actuales y códigos internos",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:40:00.650Z"
+    },
+    {
+      "id": "dataestado-personas",
+      "name": "Personas Registradas",
+      "url": "https://api.dataestado.cl/v1/personas",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado de personas registradas en el sistema, con posibilidad de filtro por diferentes criterios",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:40:02.638Z"
+    },
+    {
+      "id": "dataestado-estadisticas",
+      "name": "Estadísticas de Autoridades",
+      "url": "https://api.dataestado.cl/v1/autoridades/estadisticas",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Estadísticas agregadas de autoridades agrupadas por gobierno",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:40:04.423Z"
+    },
+    {
+      "id": "dataestado-search",
+      "name": "Búsqueda de Datos",
+      "url": "https://api.dataestado.cl/v1/search?q=&limit=20",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Búsqueda de datos en el sistema por diferentes criterios",
+      "status": "active",
+      "last_status_code": 400,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-12T21:40:06.465Z"
+    }
+  ]
+}

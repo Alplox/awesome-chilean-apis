@@ -1,0 +1,22 @@
+{
+  "id": "abuseipdb",
+  "name": "AbuseIPDB - Base de IPs Abusivas",
+  "url": "https://docs.abuseipdb.com",
+  "category": "security",
+  "description": "Base colaborativa internacional de reportes de abuso de IPs, con filtro por país para consultar solo direcciones originadas en Chile",
+  "endpoints": [
+    {
+      "id": "abuseipdb-blacklist-chile",
+      "name": "Blacklist por País (Chile)",
+      "url": "https://api.abuseipdb.com/api/v2/blacklist?onlyCountries=CL",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "IPs reportadas como abusivas originadas en Chile (onlyCountries=CL, ISO 3166 alpha-2); requiere API key y el filtro por país es función de suscriptor",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-18T18:41:50.070Z"
+    }
+  ]
+}

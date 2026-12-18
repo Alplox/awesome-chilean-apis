@@ -1,0 +1,24 @@
+{
+  "id": "calculachile-api",
+  "name": "CalculaChile - API de Parámetros",
+  "url": "https://calculadorachile.cl/api-publica",
+  "openapi": "https://calculadorachile.cl/api/v1/openapi.json",
+  "category": "finance",
+  "pricing": "free",
+  "description": "API pública JSON gratuita y sin API key con indicadores del Banco Central, parámetros laborales, tasas tributarias, comisiones de las AFP y feriados oficiales de Chile, bajo licencia CC BY 4.0",
+  "endpoints": [
+    {
+      "id": "calculachile-parametros",
+      "name": "Parámetros Chile",
+      "url": "https://calculadorachile.cl/api/v1/parametros",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "UF, UTM, dólar y euro observado, IPC, sueldo mínimo, topes imponibles, gratificación, IVA, retenciones de honorarios, comisiones AFP y próximo feriado",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:54:09.272Z"
+    }
+  ]
+}

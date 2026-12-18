@@ -1,0 +1,10 @@
+{
+  "id": "registro-civil",
+  "name": "Registro Civil e Identificación",
+  "url": "https://www.registrocivil.cl",
+  "category": "government",
+  "type": "portal",
+  "description": "Sitio del Registro Civil e Identificación: obtención de certificados y trámites en línea.",
+  "endpoints": [],
+  "reason": "Sin endpoint API público verificado"
+}

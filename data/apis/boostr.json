@@ -1,0 +1,76 @@
+{
+  "id": "boostr",
+  "name": "boostr.cl - APIs de Uso Libre",
+  "url": "https://docs.boostr.cl/reference/welcome",
+  "category": "community",
+  "pricing": "freemium",
+  "description": "Colección de APIs útiles y gratuitas para diversos propósitos",
+  "endpoints": [
+    {
+      "id": "boostr-api",
+      "name": "API boostr",
+      "url": "https://api.boostr.cl/",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Múltiples APIs de uso libre",
+      "status": "active",
+      "last_checked": "2026-12-12T21:39:33.809Z",
+      "last_status_code": 301,
+      "last_response_format": "redirect",
+      "last_error": "HTTP 301"
+    },
+    {
+      "id": "boostr-vehicle",
+      "name": "Consulta por Patente",
+      "url": "https://api.boostr.cl/vehicle/{patente}.json",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Información del vehículo: marca, modelo, año, motor, transmisión, tipo combustible",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:39:35.591Z"
+    },
+    {
+      "id": "boostr-holidays",
+      "name": "Feriados Chile",
+      "url": "https://api.boostr.cl/holidays.json",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Todos los días feriados del año actual en Chile",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:39:37.611Z"
+    },
+    {
+      "id": "boostr-sismos",
+      "name": "Sismos Chile",
+      "url": "https://api.boostr.cl/sismos.json",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Información sísmológica reciente de Chile. Fuente: sismologia.cl",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:39:39.606Z"
+    },
+    {
+      "id": "boostr-rut",
+      "name": "Validación RUT",
+      "url": "https://api.boostr.cl/rut/{rut}.json",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Validación de RUT chileno con dígito verificador",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:39:41.623Z"
+    }
+  ]
+}

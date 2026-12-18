@@ -1,0 +1,23 @@
+{
+  "id": "recorrido",
+  "name": "Recorrido.cl - API de ciudades",
+  "url": "https://www.recorrido.cl/",
+  "category": "transport",
+  "pricing": "free",
+  "description": "API JSON del comparador de pasajes de bus Recorrido.cl: catálogo de ciudades por país con coordenadas e ids, usado por su buscador.",
+  "endpoints": [
+    {
+      "id": "recorrido-ciudades",
+      "name": "Ciudades de Chile",
+      "url": "https://www.recorrido.cl/api/v2/es/cities?country=chile",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado de ciudades de Chile con id, nombre, coordenadas y país",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T03:37:23.546Z"
+    }
+  ]
+}

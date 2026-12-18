@@ -1,0 +1,36 @@
+{
+  "id": "contraloria",
+  "name": "Contraloría General de la República - Datos Abiertos",
+  "url": "https://contraloria.cl/multisite/datos-abiertos",
+  "category": "government",
+  "type": "dataset",
+  "description": "Datos abiertos de la gestión institucional de la Contraloría: bases de auditorías y fiscalizaciones, contabilidad del Estado y personal, descargables en ZIP.",
+  "endpoints": [
+    {
+      "id": "cgr-municipalidades-2020-2024",
+      "name": "Bases de Auditorías a Municipalidades 2020-2024 (ZIP)",
+      "url": "https://www.contraloria.cl/multisite/datos-abiertos/reportes/auditorias-fiscalizaciones/bases/Municipalidades_2020_2024_04022025.zip",
+      "method": "GET",
+      "auth": "none",
+      "format": "Other",
+      "description": "Base de auditorías y fiscalizaciones a municipalidades 2020-2024 (ZIP, ~3,8 MB)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-13T21:59:17.452Z"
+    },
+    {
+      "id": "cgr-no-municipales-2020-2025",
+      "name": "Bases de Auditorías No Municipales 2020-2025 (ZIP)",
+      "url": "https://www.contraloria.cl/multisite/datos-abiertos/reportes/auditorias-fiscalizaciones/bases/No_Municipales_2020_2025_04022025.zip",
+      "method": "GET",
+      "auth": "none",
+      "format": "Other",
+      "description": "Base de auditorías y fiscalizaciones a organismos no municipales 2020-2025 (ZIP, ~4,6 MB)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-13T21:59:19.238Z"
+    }
+  ]
+}

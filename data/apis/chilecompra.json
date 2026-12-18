@@ -1,0 +1,61 @@
+{
+  "id": "chilecompra",
+  "name": "ChileCompra - Mercado Público",
+  "url": "https://www.chilecompra.cl/api/",
+  "category": "government",
+  "description": "API de la plataforma de compras públicas del Estado chileno",
+  "endpoints": [
+    {
+      "id": "chilecompra-api-licitaciones",
+      "name": "API Mercado Público - Licitaciones",
+      "url": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?fecha=02022014&ticket=F8537A18-6766-4DEF-9E59-426B4FEE2844",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Licitaciones diarias, por código, diarias por estado, por día, por estado y día, por código de organismo público o proveedor",
+      "status": "active",
+      "last_checked": "2026-12-12T21:38:51.013Z",
+      "last_status_code": 200,
+      "last_response_format": "JSON"
+    },
+    {
+      "id": "chilecompra-api-compraagil",
+      "name": "API Mercado Público -  Compra Ágil",
+      "url": "https://api2.mercadopublico.cl/",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Permite obtener, de forma estructurada y paginada, la información publicada en el mecanismo Compra Ágil de Mercado Público",
+      "status": "active",
+      "last_checked": "2026-12-12T21:38:51.517Z",
+      "last_status_code": 403,
+      "last_response_format": "auth_required"
+    },
+    {
+      "id": "chilecompra-api-ordenesdecompra",
+      "name": "API Mercado Público - Ordenes de compra",
+      "url": "https://api.mercadopublico.cl/servicios/v1/publico/ordenesdecompra.json?codigo=2097-241-SE14&ticket=F8537A18-6766-4DEF-9E59-426B4FEE2844",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Órdenes de compra diarias, de compra por código, de compra diarias por estado, de compra por día, de compra por estado y día, de compra por código de organismo público o proveedor",
+      "status": "active",
+      "last_checked": "2026-12-12T21:38:52.336Z",
+      "last_status_code": 200,
+      "last_response_format": "JSON"
+    },
+    {
+      "id": "chilecompra-api-codigoorganismopublico",
+      "name": "API Mercado Público -  Códigos organismos públicos",
+      "url": "https://api.mercadopublico.cl/servicios/v1/Publico/Empresas/BuscarComprador?ticket=F8537A18-6766-4DEF-9E59-426B4FEE2844",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Lista todos los organismos públicos de la plataforma Mercado Público",
+      "status": "active",
+      "last_checked": "2026-12-12T21:38:54.470Z",
+      "last_status_code": 200,
+      "last_response_format": "JSON"
+    }
+  ]
+}

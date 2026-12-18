@@ -1,0 +1,22 @@
+{
+  "id": "bcentral",
+  "name": "Banco Central de Chile",
+  "url": "https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/doc_es.htm",
+  "category": "finance",
+  "description": "Bases de Datos Estadísticos del Banco Central, con manuales y ejemplos en Python, R y C#",
+  "endpoints": [
+    {
+      "id": "bcentral-api",
+      "name": "API BDE",
+      "url": "https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx?user=123456789&pass=tuPassword&firstdate=YYYY-MM-DD&lastdate=YYYY-MM-DD&timeseries=codigodeserie&function=GetSeries",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Bases de datos estadísticos con documentación y ejemplos",
+      "status": "active",
+      "last_checked": "2026-12-12T21:38:56.833Z",
+      "last_status_code": 200,
+      "last_response_format": "JSON"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "comexchile-api",
+  "name": "ComexChile - API de Comercio Exterior",
+  "url": "https://comexchile.cl/api",
+  "category": "business",
+  "pricing": "free",
+  "description": "API REST de comercio exterior chileno para cálculos de importación y exportación, landed cost, cotización de fletes, acuerdos comerciales y pruebas de origen, con fuentes y nivel de certeza",
+  "endpoints": [
+    {
+      "id": "comexchile-countries",
+      "name": "Países y Acuerdos",
+      "url": "https://comexchile.cl/api/v1/countries",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado de países con sus acuerdos comerciales y resumen de guía",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:54:10.734Z"
+    },
+    {
+      "id": "comexchile-sources",
+      "name": "Fuentes y Documentos",
+      "url": "https://comexchile.cl/api/v1/sources",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Fuentes de datos y tasas versionadas usadas por los cálculos",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:54:11.991Z"
+    }
+  ]
+}

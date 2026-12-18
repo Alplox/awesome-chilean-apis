@@ -1,0 +1,23 @@
+{
+  "id": "findic",
+  "name": "findic.cl",
+  "url": "https://findic.cl/docs/",
+  "category": "finance",
+  "description": "API gratuita con indicadores económicos de Chile en JSON, resúmenes diarios y CSVs históricos",
+  "endpoints": [
+    {
+      "id": "findic-api",
+      "name": "Indicadores Económicos",
+      "url": "https://findic.cl/api",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Indicadores económicos diarios e históricos",
+      "status": "active",
+      "last_checked": "2026-12-12T21:38:58.068Z",
+      "last_status_code": 301,
+      "last_response_format": "redirect",
+      "last_error": "HTTP 301"
+    }
+  ]
+}

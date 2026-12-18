@@ -4,11 +4,11 @@
 
 | Comando                 | Script                                | Descripción                                                                   |
 | ----------------------- | ------------------------------------- | ----------------------------------------------------------------------------- |
-| `pnpm generate`      | `scripts/core/generate.js`            | Regenera README.md, `dist/readme/categories/*.md`, `dist/readme/watchlist.md` y AGENTS.md desde `apis-database.json` + `watchlist.json` + `config/categories.json` |
+| `pnpm generate`      | `scripts/core/generate.js`            | Regenera README.md, `dist/readme/categories/*.md`, `dist/readme/watchlist.md` y AGENTS.md desde `data/apis/` + `data/watchlist/` + `config/categories.json` |
 | `pnpm validate`      | `scripts/core/validate_apis.js`       | Health checks de todos los endpoints (HTTP)                                   |
-| `pnpm validate:json` | `scripts/validation/validate-json.js` | Valida estructura de `apis-database.json` y `config/categories.json`                 |
+| `pnpm validate:json` | `scripts/validation/validate-json.js` | Valida estructura de `data/`, `config/categories.json` y `config/regions.json` |
 | `pnpm lint`          | `eslint .`                            | ESLint                                                                        |
-| `pnpm check`        | —                                     | `validate:json` → `find:duplicates` → `generate` → `git diff --exit-code README.md dist/readme` |
+| `pnpm check`        | —                                     | `validate:json` → `find:duplicates` → `generate` (sin commitear los generados) |
 
 ## validate — flags
 
@@ -18,7 +18,7 @@ pnpm validate [flags]
 
 | Flag             | Descripción                                         |
 | ---------------- | --------------------------------------------------- |
-| `--update`       | Guarda resultados en `apis-database.json`           |
+| `--update`       | Guarda resultados en `data/apis/`                    |
 | `--automatic`    | Modo CI: guarda resultados sin preguntar            |
 | `--dry-run`      | Solo muestra resultados, no modifica                |
 | `--id=<api-id>`  | Valida una API específica                           |
@@ -32,7 +32,7 @@ pnpm validate [flags]
 
 | Archivo                               | Descripción                                                            |
 | ------------------------------------- | ---------------------------------------------------------------------- |
-| `scripts/utils/find-duplicates.js`    | Busca IDs y URLs duplicadas (de API y de endpoint) dentro de y entre `apis-database.json` y `watchlist.json`. Flags: `--db`, `--watchlist`, `--verbose` |
+| `scripts/utils/find-duplicates.js`    | Busca IDs y URLs duplicadas (de API y de endpoint) dentro de y entre `data/apis/` y `data/watchlist/`. Flags: `--db`, `--watchlist`, `--verbose` |
 
 ## Pipeline de validación
 

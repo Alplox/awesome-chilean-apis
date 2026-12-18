@@ -1,0 +1,10 @@
+{
+  "id": "onemi-senapred",
+  "name": "SENAPRED - Servicio Nacional de Prevención y Respuesta ante Desastres (ex-ONEMI)",
+  "url": "https://www.senapred.gob.cl",
+  "category": "notifications",
+  "type": "portal",
+  "description": "Portal de alertas y emergencias del sistema nacional de protección civil de Chile. Sucesor de ONEMI (Ley 21.364).",
+  "reason": "Sin endpoint API público verificado. ONEMI fue renombrado a SENAPRED en 2022",
+  "endpoints": []
+}

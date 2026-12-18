@@ -1,0 +1,88 @@
+{
+  "id": "gael-cloud",
+  "name": "Gael Cloud - API Pública Chile",
+  "url": "https://api.gael.cloud/",
+  "category": "community",
+  "pricing": "free",
+  "description": "API pública y gratuita con múltiples servicios: monedas (UF, USD, UTM), clima de estaciones meteorológicas, sismos recientes, e indicadores Previred e Impuesto Único. Rate limit: 9 req/10s",
+  "endpoints": [
+    {
+      "id": "gael-monedas",
+      "name": "Todas las Monedas",
+      "url": "https://api.gael.cloud/general/public/monedas",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Valores actuales de cambio nominal (CLP) de UF, USD, UTM y otras monedas. Datos del Banco Central, actualizados cada 30 min",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:42:18.759Z"
+    },
+    {
+      "id": "gael-monedas-codigo",
+      "name": "Moneda por Código",
+      "url": "https://api.gael.cloud/general/public/monedas/USD",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Valor actual de una moneda específica por código (USD, EUR, UF, UTM, etc.)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:42:20.562Z"
+    },
+    {
+      "id": "gael-clima",
+      "name": "Todos los Climas",
+      "url": "https://api.gael.cloud/general/public/clima",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Datos climáticos de estaciones meteorológicas a lo largo de Chile. Fuente: Dirección Meteorológica",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:42:22.581Z"
+    },
+    {
+      "id": "gael-sismos",
+      "name": "Sismos Recientes",
+      "url": "https://api.gael.cloud/general/public/sismos",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Últimos sismos registrados en Chile. Fuente: CSN",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:42:24.562Z"
+    },
+    {
+      "id": "gael-previred",
+      "name": "Indicadores Previred",
+      "url": "https://api.gael.cloud/general/public/previred/082025",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Indicadores Previred para cálculo de remuneraciones. Parámetro: periodo en formato MMAAAA (ej: 082025)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:42:26.597Z"
+    },
+    {
+      "id": "gael-impuesto-unico",
+      "name": "Indicadores Impuesto Único",
+      "url": "https://api.gael.cloud/general/public/impunico/082025",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Tablas de impuesto único 2da categoría. Parámetro: periodo en formato MMAAAA (ej: 082025)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:42:28.584Z"
+    }
+  ]
+}

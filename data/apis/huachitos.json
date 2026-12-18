@@ -1,0 +1,22 @@
+{
+  "id": "huachitos",
+  "name": "Huachitos - Plataforma de Adopción Animal",
+  "url": "https://huachitos.cl/docs",
+  "category": "community",
+  "description": "API abierta con animales disponibles para adopción, encontrados o perdidos, organizados por región y comuna",
+  "endpoints": [
+    {
+      "id": "huachitos-api",
+      "name": "API Huachitos",
+      "url": "https://huachitos.cl/api/animales/",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Animales en adopción, perdidos y encontrados por región",
+      "status": "active",
+      "last_checked": "2026-12-12T21:39:33.540Z",
+      "last_status_code": 200,
+      "last_response_format": "JSON"
+    }
+  ]
+}

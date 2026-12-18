@@ -1,0 +1,36 @@
+{
+  "id": "cinemark",
+  "name": "Cinemark Chile - API de cines y cartelera",
+  "url": "https://www.cinemark.cl/",
+  "category": "community",
+  "pricing": "free",
+  "description": "API BFF del sitio de Cinemark Chile: cines con dirección y coordenadas, y features del frontend.",
+  "endpoints": [
+    {
+      "id": "cinemark-cines",
+      "name": "Cines",
+      "url": "https://bff.cinemark.cl/api/cinema/theaters?limit=9007199254740991",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado completo de cines con nombre, dirección, ciudad y coordenadas",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T03:37:35.776Z"
+    },
+    {
+      "id": "cinemark-features",
+      "name": "Features del Frontend",
+      "url": "https://bff.cinemark.cl/api/get-features",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Flags de funcionalidades del sitio",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T03:37:37.666Z"
+    }
+  ]
+}

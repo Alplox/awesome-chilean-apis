@@ -1,0 +1,23 @@
+{
+  "id": "bice-connect",
+  "name": "BICE Connect - Banking as a Service",
+  "url": "https://banco.bice.cl/empresas/bice-connect",
+  "category": "finance",
+  "pricing": "paid",
+  "description": "Banking as a Service del Banco BICE: APIs de pagos (payout), recaudación (payin) y datos financieros. Transferencias unitarias y masivas",
+  "endpoints": [
+    {
+      "id": "bice-connect-payout",
+      "name": "API Payout",
+      "url": "https://connect.bice.cl/api/v1/payout",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Transferencias bancarias: pagos de sueldos, envíos de dinero programados, dispersión de pagos",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:42:17.651Z"
+    }
+  ]
+}

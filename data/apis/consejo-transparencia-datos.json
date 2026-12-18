@@ -1,0 +1,24 @@
+{
+  "id": "consejo-transparencia-datos",
+  "name": "Consejo para la Transparencia - Datos Abiertos",
+  "url": "https://www.consejotransparencia.cl/datos-abiertos/",
+  "category": "government",
+  "type": "dataset",
+  "pricing": "free",
+  "description": "Repositorio de datos abiertos del Consejo para la Transparencia (CPLT): casos, reclamos, estudios y bases de fiscalización en CSV y XML",
+  "endpoints": [
+    {
+      "id": "consejo-enf-2019",
+      "name": "Encuesta Nacional de Funcionarios 2019 (CSV)",
+      "url": "https://consejotransparencia.cl/transparencia_activa/datoabierto/archivosFiscalizacion/BBDD_ENF_2019.csv",
+      "method": "GET",
+      "auth": "none",
+      "format": "CSV",
+      "description": "Base de datos de la Encuesta Nacional de Funcionarios del sector público, edición 2019 (~1 MB)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "CSV",
+      "last_checked": "2026-12-13T20:48:16.382Z"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "virustotal",
+  "name": "VirusTotal - Threat Intelligence",
+  "url": "https://docs.virustotal.com",
+  "category": "security",
+  "description": "Plataforma de análisis de malware y threat intelligence de Google, con búsqueda avanzada por país para aislar IPs ubicadas en Chile",
+  "endpoints": [
+    {
+      "id": "virustotal-search-ips-chile",
+      "name": "Búsqueda de IPs en Chile",
+      "url": "https://www.virustotal.com/api/v3/intelligence/search?query=entity%3Aip%20country%3ACL",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "IPs ubicadas en Chile con el modificador country:CL de VT Intelligence; requiere API key",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-18T18:41:51.682Z"
+    }
+  ]
+}

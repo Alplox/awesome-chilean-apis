@@ -1,0 +1,36 @@
+{
+  "id": "sma-ide",
+  "name": "SMA - Infraestructura de Datos Geoespaciales",
+  "url": "https://ideserver.sma.gob.cl/arcgis/rest/services/IDE",
+  "category": "maps",
+  "pricing": "free",
+  "description": "Servicios ArcGIS REST de la Superintendencia del Medio Ambiente: capas de biodiversidad, energía, planes reguladores y otras capas territoriales",
+  "endpoints": [
+    {
+      "id": "sma-ide-directorio",
+      "name": "Directorio de Servicios",
+      "url": "https://ideserver.sma.gob.cl/arcgis/rest/services/IDE?f=pjson",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado de capas geoespaciales disponibles de la IDE institucional",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:39:18.837Z"
+    },
+    {
+      "id": "sma-ide-query",
+      "name": "Consulta de Features",
+      "url": "https://ideserver.sma.gob.cl/arcgis/rest/services/IDE/Energia/MapServer/0/query?where=1%3D1&outFields=nombre%2Ccomuna%2Cregion&returnGeometry=true&outSR=4326&f=pjson",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Consulta de features de una capa. OJO: este servidor da error 400 si se incluye resultRecordCount",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:39:20.777Z"
+    }
+  ]
+}

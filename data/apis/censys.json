@@ -1,0 +1,22 @@
+{
+  "id": "censys",
+  "name": "Censys - Búsqueda de Hosts Expuestos",
+  "url": "https://docs.censys.com",
+  "category": "security",
+  "description": "Motor de búsqueda de hosts y certificados expuestos en internet, con filtro geográfico para acotar resultados a Chile",
+  "endpoints": [
+    {
+      "id": "censys-search-hosts-chile",
+      "name": "Búsqueda de Hosts en Chile",
+      "url": "https://search.censys.io/api/v2/hosts/search?q=location.country%3AChile",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Hosts expuestos en Chile filtrando por el campo location.country; requiere token de API",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-18T18:41:52.379Z"
+    }
+  ]
+}

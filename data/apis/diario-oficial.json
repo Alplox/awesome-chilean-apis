@@ -1,0 +1,10 @@
+{
+  "id": "diario-oficial",
+  "name": "Diario Oficial de la República de Chile",
+  "url": "https://www.diariooficial.interior.gob.cl",
+  "category": "government",
+  "type": "dataset",
+  "description": "Publicación oficial de leyes, decretos, avisos y sociedades constituidas, modificadas o disueltas.",
+  "reason": "Sin API oficial documentada; consulta web y verificación por CVE, con descargas PDF/ZIP. Existen servicios de terceros (Better Llama, CheckAuditor).",
+  "endpoints": []
+}

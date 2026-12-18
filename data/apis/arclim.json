@@ -1,0 +1,23 @@
+{
+  "id": "arclim",
+  "name": "ARClim - Atlas de Riesgo Climático",
+  "url": "https://arclim.mma.gob.cl/atlas/api",
+  "category": "environment",
+  "description": "Indicadores climáticos históricos y proyectados con capas geográficas para análisis de riesgos climáticos",
+  "endpoints": [
+    {
+      "id": "arclim-api",
+      "name": "API ARClim",
+      "url": "https://arclim.mma.gob.cl/api",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Indicadores climáticos históricos y proyectados",
+      "status": "active",
+      "last_status_code": 301,
+      "last_response_format": "redirect",
+      "last_checked": "2026-12-12T21:39:17.334Z",
+      "last_error": "HTTP 301"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "transbank",
+  "name": "Transbank - Webpay",
+  "url": "https://www.transbankdevelopers.cl",
+  "category": "business",
+  "pricing": "paid",
+  "description": "API REST de Webpay Plus para pagos con tarjeta de crédito y débito en Chile, con integración en línea (Oneclick, Transbank Onepay y Mall)",
+  "endpoints": [
+    {
+      "id": "transbank-webpay",
+      "name": "Webpay Plus REST",
+      "url": "https://webpay3g.transbank.cl/rswebpaytransaction/api/webpay/v1.2/transactions",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Creación de transacciones Webpay (requiere Tbk-Api-Key-Id y Tbk-Api-Key-Secret)",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:39:32.700Z"
+    }
+  ]
+}

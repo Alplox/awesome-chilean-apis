@@ -1,0 +1,36 @@
+{
+  "id": "easy",
+  "name": "Easy Chile - API del frontend",
+  "url": "https://www.easy.cl/",
+  "category": "business",
+  "description": "API del BFF de Easy Chile (Cencosud): comunas, búsquedas populares y vistas del sitio.",
+  "reason": "El BFF responde \"No API key found in request\" incluso en Firefox: la API key la inyecta el JS del sitio.",
+  "endpoints": [
+    {
+      "id": "easy-comunas",
+      "name": "Comunas",
+      "url": "https://cl-ccom-easy-bff-web.ecomm.cencosud.com/v2/communes",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Comunas con cobertura de la tienda",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-14T03:36:56.583Z"
+    },
+    {
+      "id": "easy-busquedas-populares",
+      "name": "Búsquedas Populares",
+      "url": "https://cl-ccom-easy-bff-web.ecomm.cencosud.com/v3/search/popular?maxSuggestions=10",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Sugerencias de búsqueda populares",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-14T03:36:56.583Z"
+    }
+  ]
+}

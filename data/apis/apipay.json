@@ -1,0 +1,24 @@
+{
+  "id": "apipay",
+  "name": "Apipay - Orquestador de Pagos",
+  "url": "https://apipay.cl/",
+  "category": "business",
+  "pricing": "paid",
+  "description": "Startup chilena: orquestador de medios de pago, recargas telefónicas, criptomonedas y transferencias. API REST para integración",
+  "endpoints": [
+    {
+      "id": "apipay-api",
+      "name": "API Apipay",
+      "url": "https://api.apipay.cl/",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Orquestador de pagos: múltiples medios de pago y transferencias",
+      "status": "active",
+      "last_status_code": 404,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:41:38.119Z",
+      "last_error": "HTTP 404 (auth required)"
+    }
+  ]
+}

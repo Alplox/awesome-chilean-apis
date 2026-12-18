@@ -1,0 +1,23 @@
+{
+  "id": "camara-diputados",
+  "name": "Cámara de Diputados - Datos Abiertos Legislativos",
+  "url": "https://www.camara.cl/transparencia/datosAbiertos.aspx",
+  "category": "government",
+  "pricing": "free",
+  "description": "Portal de datos abiertos de la Cámara de Diputados de Chile: sesiones, votaciones, proyectos de ley, diputados y transparencia activa. API SOAP/REST",
+  "endpoints": [
+    {
+      "id": "camara-diputados-api",
+      "name": "Web Service Diputados (SOAP)",
+      "url": "https://opendata.camara.cl/wscamaradiputados.asmx?WSDL",
+      "method": "GET",
+      "auth": "none",
+      "format": "XML",
+      "description": "WSDL del servicio SOAP de datos abiertos de la Cámara: diputados vigentes, períodos y votaciones",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "XML",
+      "last_checked": "2026-12-13T20:00:35.738Z"
+    }
+  ]
+}

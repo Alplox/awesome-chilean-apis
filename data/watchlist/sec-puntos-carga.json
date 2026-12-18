@@ -1,0 +1,9 @@
+{
+  "id": "sec-puntos-carga",
+  "name": "SEC - Puntos de Carga Eléctricos",
+  "url": "https://www.sec.cl",
+  "category": "utilities",
+  "description": "Datos de la red pública de carga para vehículos eléctricos.",
+  "reason": "La SEC anunció una API pública de puntos de carga pero aún no está publicada.",
+  "endpoints": []
+}

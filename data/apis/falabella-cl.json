@@ -1,0 +1,36 @@
+{
+  "id": "falabella-cl",
+  "name": "Falabella Chile - API de tiendas y configuración",
+  "url": "https://www.falabella.com/falabella-cl",
+  "category": "business",
+  "pricing": "free",
+  "description": "API del frontend de Falabella Chile: zonas de despacho por comuna y configuración pública de funcionalidades.",
+  "endpoints": [
+    {
+      "id": "falabella-geo-comunas",
+      "name": "Comunas y Zonas de Despacho",
+      "url": "https://www.falabella.com/s/geo/v2/districts/cl?politicalId=default",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Comuna, región y zonas de cobertura de despacho",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T03:37:29.094Z"
+    },
+    {
+      "id": "falabella-config-comercio",
+      "name": "Configuración del Sitio",
+      "url": "https://www.falabella.com/s/commerce-config/v1/FACL/commerce-config/merged?namespace=web",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Flags y toggles públicos del frontend",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T03:37:31.083Z"
+    }
+  ]
+}

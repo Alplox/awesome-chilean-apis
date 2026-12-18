@@ -1,0 +1,24 @@
+{
+  "id": "defontana",
+  "name": "Defontana - API ERP",
+  "url": "https://api-doc.defontana.com",
+  "category": "business",
+  "description": "API REST del ERP chileno Defontana para contabilidad, ventas, compras y documentos tributarios.",
+  "reason": "La especificación OpenAPI (api.defontana.com/swagger/v1/swagger.json) responde HTTP 502; solo la documentación HTML está disponible.",
+  "endpoints": [
+    {
+      "id": "defontana-swagger",
+      "name": "Especificación OpenAPI",
+      "url": "https://api.defontana.com/swagger/v1/swagger.json",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Especificación OpenAPI de la API principal",
+      "status": "broken",
+      "last_status_code": 502,
+      "last_response_format": "error",
+      "last_checked": "2026-12-12T21:10:55.618Z",
+      "last_error": "HTTP 502"
+    }
+  ]
+}

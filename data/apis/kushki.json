@@ -1,0 +1,24 @@
+{
+  "id": "kushki",
+  "name": "Kushki - Pagos Globales",
+  "url": "https://api-docs.kushkipagos.com/",
+  "category": "business",
+  "pricing": "paid",
+  "pricing_url": "https://www.kushkipagos.com/api-integracion-pagos-kushki",
+  "description": "API de pagos globales con recepción en moneda local, multi-medio de pago en cada país",
+  "endpoints": [
+    {
+      "id": "kushki-api",
+      "name": "API Kushki",
+      "url": "https://api.kushkipagos.com",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Pagos globales con múltiples medios de pago",
+      "status": "active",
+      "last_checked": "2026-12-12T21:39:31.417Z",
+      "last_status_code": 403,
+      "last_response_format": "auth_required"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "marketdata-chile",
+  "name": "MarketData Chile - API Pública",
+  "url": "https://api.restart.cl",
+  "category": "community",
+  "pricing": "free",
+  "description": "API REST gratuita con indicadores económicos, cotizaciones, clima, sismos y datos abiertos de Chile, sin autenticación obligatoria (API key opcional para más límite)",
+  "endpoints": [
+    {
+      "id": "marketdata-indicadores-uf",
+      "name": "Indicador UF",
+      "url": "https://api.restart.cl/v1/indicadores/uf",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Valor vigente de la UF en horario de Chile; la serie histórica incluye fechas futuras publicadas por el SII",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:54:03.961Z"
+    },
+    {
+      "id": "marketdata-sismos",
+      "name": "Últimos Sismos",
+      "url": "https://api.restart.cl/v1/sismos",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Últimos sismos en Chile con magnitud, profundidad y ubicación (fuente: CSN)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:54:05.641Z"
+    }
+  ]
+}

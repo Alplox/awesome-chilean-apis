@@ -1,0 +1,36 @@
+{
+  "id": "super-salud",
+  "name": "Superintendencia de Salud",
+  "url": "https://apis-documentacion.superdesalud.gob.cl/",
+  "category": "health",
+  "pricing": "free",
+  "description": "Portal de APIs de la Superintendencia de Salud con datos del Registro Nacional de Prestadores Individuales de Salud, búsqueda por RUT y número de registro",
+  "endpoints": [
+    {
+      "id": "super-salud-rut",
+      "name": "Prestadores por RUT",
+      "url": "https://apis.superdesalud.gob.cl/api/v2/prestadores/rut/11111111",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Ficha de un prestador de salud buscado por RUT (sin dígito verificador)",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:39:52.654Z"
+    },
+    {
+      "id": "super-salud-registro",
+      "name": "Prestadores por Número de Registro",
+      "url": "https://apis.superdesalud.gob.cl/api/v2/prestadores/registro/334583",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Ficha de un prestador de salud buscado por número de registro",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:39:54.103Z"
+    }
+  ]
+}

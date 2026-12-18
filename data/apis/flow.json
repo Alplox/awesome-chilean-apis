@@ -1,0 +1,25 @@
+{
+  "id": "flow",
+  "name": "Flow - Pagos Online",
+  "url": "https://developers.flow.cl/api",
+  "category": "business",
+  "openapi": "https://developers.flow.cl/es-openApiFlow.yaml",
+  "pricing": "paid",
+  "description": "API REST de plataforma de pagos online chilena para pagos con tarjetas de crédito y débito",
+  "endpoints": [
+    {
+      "id": "flow-api",
+      "name": "API Flow",
+      "url": "https://www.flow.cl/api",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Pagos con tarjetas de crédito y débito",
+      "status": "active",
+      "last_checked": "2026-12-12T21:39:30.941Z",
+      "last_status_code": 301,
+      "last_response_format": "redirect",
+      "last_error": "HTTP 301"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "presupuesto-abierto",
+  "name": "Presupuesto Abierto - DIPRES",
+  "url": "https://presupuestoabierto.gob.cl/",
+  "category": "government",
+  "pricing": "free",
+  "description": "Plataforma de DIPRES y Hacienda con la ejecución presupuestaria transaccional del Gobierno Central por institución, proveedor y honorarios, con descargas CSV y JSON por vista. Sin autenticación",
+  "endpoints": [
+    {
+      "id": "presupuesto-abierto-proveedor",
+      "name": "Proveedor por RUT",
+      "url": "https://api.presupuestoabierto.gob.cl/api/v1/providers/96987050-9",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Ficha de un proveedor o receptor de recursos del Estado por RUT (ejemplo: 96987050-9). Patrón: /api/v1/providers/{rut}",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:42:52.431Z"
+    },
+    {
+      "id": "presupuesto-abierto-pagos",
+      "name": "Pagos por partida, capítulo y área",
+      "url": "https://api.presupuestoabierto.gob.cl/api/v1/data/pagos?group-by=[%22partida%22,%22capitulo%22,%22area%22]&where={%22periodo%22:2026}",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Consulta de pagos del Gobierno Central agrupados por partida, capítulo y área para el periodo 2026. Retorna JSON con totales y detalles de pagos",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:42:54.141Z"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "floid",
+  "name": "Floid - Open Finance API",
+  "url": "https://docs.floid.io",
+  "category": "finance",
+  "pricing": "paid",
+  "pricing_url": "https://www.floid.io/pricing",
+  "description": "API REST B2B para Open Finance en Chile, Perú y México: cuentas bancarias, tarjetas de crédito, créditos, ahorros y consent manager RDC30",
+  "endpoints": [
+    {
+      "id": "floid-get-bank-accounts",
+      "name": "Obtener Cuentas Bancarias",
+      "url": "https://api.floid.app/cl/bank/get_bank_accounts",
+      "method": "POST",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "Retorna las cuentas bancarias del usuario autenticado vía Open Finance",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:40:39.428Z"
+    },
+    {
+      "id": "floid-get-credit-cards",
+      "name": "Obtener Tarjetas de Crédito",
+      "url": "https://api.floid.app/cl/bank/get_credit_cards",
+      "method": "POST",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "Retorna las tarjetas de crédito del usuario autenticado",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:40:40.827Z"
+    },
+    {
+      "id": "floid-consent-create",
+      "name": "Crear Consentimiento RDC30",
+      "url": "https://api.floid.app/cl/consent_manager/create_consent",
+      "method": "POST",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "Crea un consentimiento RDC30 para acceso a datos financieros del usuario",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:40:42.834Z"
+    },
+    {
+      "id": "floid-list-consents",
+      "name": "Listar Consentimientos",
+      "url": "https://api.floid.app/cl/consent_manager/list_consents",
+      "method": "GET",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "Lista todos los consentimientos activos del cliente",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:40:44.846Z"
+    },
+    {
+      "id": "floid-revoke-consent",
+      "name": "Revocar Consentimiento",
+      "url": "https://api.floid.app/cl/consent_manager/revoke_consent",
+      "method": "POST",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "Revoca un consentimiento RDC30 existente",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:40:46.857Z"
+    },
+    {
+      "id": "floid-get-loans",
+      "name": "Obtener Créditos",
+      "url": "https://api.floid.app/cl/bank/get_loans",
+      "method": "POST",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "Retorna los créditos del usuario autenticado",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:40:48.860Z"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "csirt-alertas",
+  "name": "API de Alertas del CSIRT Nacional",
+  "url": "https://csirt.gob.cl",
+  "category": "security",
+  "pricing": "free",
+  "description": "API pública de alertas de ciberseguridad del CSIRT Nacional (ANCI): vulnerabilidades, campañas fraudulentas e IoCs asociados (URLs, IPs, hashes, correos), en JSON y TLP:CLEAR",
+  "endpoints": [
+    {
+      "id": "csirt-alertas-listado",
+      "name": "Listado de Alertas",
+      "url": "https://csirt.gob.cl/api/v1/alerts/",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Alertas publicadas con IoCs, CVEs, productos afectados y mitigación; paginación con limit/offset",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-18T18:27:16.085Z"
+    }
+  ]
+}

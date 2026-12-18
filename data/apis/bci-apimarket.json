@@ -1,0 +1,38 @@
+{
+  "id": "bci-apimarket",
+  "name": "BCI API Market",
+  "url": "https://www.bci.cl/apimarket",
+  "category": "finance",
+  "pricing": "paid",
+  "description": "API Market del Banco BCI: APIs para notificaciones de movimientos en cuentas corrientes empresariales y widgets de consumo; requiere registro en el Portal de Desarrolladores y una subscription key",
+  "endpoints": [
+    {
+      "id": "bci-notifications-subscription",
+      "name": "Crear suscripción de notificaciones",
+      "url": "https://apipartner.bci.cl/sandbox/v2/api-business-notifications/subscription",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Crea la suscripción del webhook de notificaciones de transferencias para una cuenta corriente empresarial (sandbox)",
+      "status": "active",
+      "last_status_code": 404,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-13T21:21:15.760Z",
+      "last_error": "HTTP 404 (auth required)"
+    },
+    {
+      "id": "bci-notifications-simulations",
+      "name": "Simular notificación",
+      "url": "https://apipartner.bci.cl/sandbox/v2/api-business-notifications/simulations",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Simula una notificación de transferencia para probar el webhook en el entorno sandbox",
+      "status": "active",
+      "last_status_code": 404,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-13T21:21:17.718Z",
+      "last_error": "HTTP 404 (auth required)"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "apigateway-cl",
+  "name": "API Gateway CL",
+  "url": "https://www.apigateway.cl/",
+  "category": "business",
+  "pricing": "paid",
+  "description": "API REST con acceso a datos del SII, Previred, TGR y más fuentes oficiales de Chile",
+  "endpoints": [
+    {
+      "id": "apigateway-api",
+      "name": "API Gateway V2",
+      "url": "https://www.apigateway.cl/docs/api",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Consulta SII, Previred, TGR y otras fuentes oficiales",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:41:34.627Z"
+    }
+  ]
+}

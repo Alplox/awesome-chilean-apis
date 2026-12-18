@@ -1,0 +1,24 @@
+{
+  "id": "dga-hidrometria",
+  "name": "DGA - Red Hidrométrica Nacional",
+  "url": "https://dga.mop.gob.cl/servicios-de-informacion",
+  "category": "utilities",
+  "pricing": "free",
+  "description": "Servicio de mapas ArcGIS de la Dirección General de Aguas con estaciones fluviométricas y niveles de alerta de caudales, actualizado cada 15-60 minutos. Sin autenticación",
+  "endpoints": [
+    {
+      "id": "dga-alertas-query",
+      "name": "Estaciones de alerta de caudales",
+      "url": "https://rest-sit.mop.gob.cl/arcgis/rest/services/DGA/ALERTAS/MapServer/0/query?where=1%3D1&returnCountOnly=true&f=pjson",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Conteo de estaciones fluviométricas con nivel de alerta. Acepta parámetros where, outFields y returnGeometry para consultas completas",
+      "status": "offline",
+      "last_status_code": 0,
+      "last_response_format": "error",
+      "last_checked": "2026-12-12T21:42:51.654Z",
+      "last_error": "getaddrinfo ENOTFOUND rest-sit.mop.gob.cl"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "bcn-datos",
+  "name": "Datos BCN - Linked Data Legislativo",
+  "url": "https://datos.bcn.cl/es/documentacion",
+  "category": "government",
+  "pricing": "free",
+  "description": "Datos abiertos de la Biblioteca del Congreso Nacional vía Linked Open Data: consultas SPARQL de leyes, proyectos de ley y sesiones parlamentarias, sin autenticación",
+  "endpoints": [
+    {
+      "id": "bcn-datos-sparql",
+      "name": "Endpoint SPARQL",
+      "url": "https://datos.bcn.cl/sparql",
+      "method": "GET",
+      "auth": "none",
+      "format": "HTML",
+      "description": "Consulta SPARQL de normas, proyectos de ley y sesiones parlamentarias (Accept: application/json)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "HTML",
+      "last_checked": "2026-12-12T21:38:45.412Z"
+    },
+    {
+      "id": "bcn-datos-recurso",
+      "name": "Recursos Linked Data",
+      "url": "https://datos.bcn.cl/recurso/cl/ley/330/datos.json",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Acceso directo a recursos en JSON/RDF. Patrón: /recurso/cl/{tipo}/{path}/datos.{format}",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:38:45.841Z"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "dolarapi",
+  "name": "DolarApi.com",
+  "url": "https://cl.dolarapi.com",
+  "openapi": "https://cl.dolarapi.com/openapi.json",
+  "category": "finance",
+  "description": "API gratuita para obtener el precio del dólar y otras monedas en Chile",
+  "endpoints": [
+    {
+      "id": "dolarapi-cotizaciones",
+      "name": "Todas las cotizaciones",
+      "url": "https://cl.dolarapi.com/v1/cotizaciones",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Cotización de todas las monedas disponibles en Chile (USD, EUR, BRL, ARS, UYU, etc.)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:38:58.366Z"
+    },
+    {
+      "id": "dolarapi-cotizaciones-usd",
+      "name": "Cotización Dólar USD",
+      "url": "https://cl.dolarapi.com/v1/cotizaciones/usd",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Cotización del Dólar estadounidense en Chile",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:39:00.128Z"
+    },
+    {
+      "id": "dolarapi-cotizaciones-eur",
+      "name": "Cotización Euro EUR",
+      "url": "https://cl.dolarapi.com/v1/cotizaciones/eur",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Cotización del Euro en Chile",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:39:02.322Z"
+    },
+    {
+      "id": "dolarapi-cotizaciones-brl",
+      "name": "Cotización Real BRL",
+      "url": "https://cl.dolarapi.com/v1/cotizaciones/brl",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Cotización del Real brasileño en Chile",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:39:04.310Z"
+    },
+    {
+      "id": "dolarapi-cotizaciones-ars",
+      "name": "Cotización Peso ARS",
+      "url": "https://cl.dolarapi.com/v1/cotizaciones/ars",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Cotización del Peso argentino en Chile",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:39:06.322Z"
+    },
+    {
+      "id": "dolarapi-cotizaciones-uyu",
+      "name": "Cotización Peso UYU",
+      "url": "https://cl.dolarapi.com/v1/cotizaciones/uyu",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Cotización del Peso uruguayo en Chile",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:39:08.394Z"
+    },
+    {
+      "id": "dolarapi-estado",
+      "name": "Estado de la API",
+      "url": "https://cl.dolarapi.com/v1/estado",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Estado actual de la API dolarapi.com para Chile",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:39:10.172Z"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "chilean-birds",
+  "name": "Chilean Birds",
+  "url": "https://aves.ninjas.cl",
+  "category": "environment",
+  "description": "API (Sin documentación) con información sobre aves de Chile usando datos de Buscaves.cl",
+  "endpoints": [
+    {
+      "id": "chilean-birds-api",
+      "name": "Aves de Chile",
+      "url": "https://aves.ninjas.cl/api/birds",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Información sobre especies de aves chilenas",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:39:18.674Z"
+    }
+  ]
+}

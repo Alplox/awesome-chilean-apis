@@ -1,0 +1,24 @@
+{
+  "id": "starken",
+  "name": "Starken - API de Envíos",
+  "url": "https://starken.cl/integraciones",
+  "category": "transport",
+  "pricing": "paid",
+  "description": "API REST y SOAP para envíos a todo Chile: cotización, generación de órdenes de flete y seguimiento",
+  "endpoints": [
+    {
+      "id": "starken-api",
+      "name": "Starken API REST",
+      "url": "https://gateway.starken.cl/",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "API REST: cotización, ciudades, agencias, órdenes de flete",
+      "status": "broken",
+      "last_status_code": 0,
+      "last_response_format": "error",
+      "last_checked": "2026-12-12T21:42:09.644Z",
+      "last_error": "socket hang up"
+    }
+  ]
+}

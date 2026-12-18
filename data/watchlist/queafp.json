@@ -1,0 +1,24 @@
+{
+  "id": "queafp",
+  "name": "queAFP",
+  "url": "https://queafp.cl",
+  "category": "finance",
+  "description": "API de datos de las AFP en Chile, con información de multifondos y rentabilidad",
+  "endpoints": [
+    {
+      "id": "queafp-api",
+      "name": "API AFP",
+      "url": "https://queafp.cl/api",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Datos de las AFP y sus multifondos",
+      "status": "broken",
+      "last_checked": "2026-06-23T04:23:28.163Z",
+      "last_error": "HTTP 404",
+      "last_status_code": 404,
+      "last_response_format": "error"
+    }
+  ],
+  "reason": "Endpoint principal caído (HTTP 404); se mantiene en watchlist hasta confirmar una nueva ubicación"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "ripley",
+  "name": "Ripley Chile - API del frontend",
+  "url": "https://www.ripley.cl/",
+  "category": "business",
+  "description": "API del navbar de Ripley Chile: menú, direcciones, sesión y datos de cliente.",
+  "reason": "El menú carga JSON completo en Firefox, pero los clientes HTTP reciben 403 (Akamai): requiere contexto y cookies de navegador.",
+  "endpoints": [
+    {
+      "id": "ripley-menu",
+      "name": "Menú",
+      "url": "https://simple.ripley.cl/navbarcomponent/api/menu?displayable_only=true",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Menú de navegación del sitio",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-14T03:36:56.582Z"
+    },
+    {
+      "id": "ripley-direcciones",
+      "name": "Direcciones",
+      "url": "https://simple.ripley.cl/navbarcomponent/api/addresses",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Direcciones del usuario",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-14T03:36:56.583Z"
+    },
+    {
+      "id": "ripley-sesion",
+      "name": "Sesión",
+      "url": "https://simple.ripley.cl/navbarcomponent/api/auth/session",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Estado de la sesión",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-14T03:36:56.583Z"
+    }
+  ]
+}

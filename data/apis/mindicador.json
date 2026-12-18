@@ -1,0 +1,22 @@
+{
+  "id": "mindicador",
+  "name": "mindicador.cl",
+  "url": "https://mindicador.cl",
+  "category": "finance",
+  "description": "Web service open source con los principales indicadores económicos de Chile en formato JSON",
+  "endpoints": [
+    {
+      "id": "mindicador-api",
+      "name": "Indicadores Económicos",
+      "url": "https://mindicador.cl/api",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Indicadores diarios e históricos en formato JSON",
+      "status": "active",
+      "last_checked": "2026-12-12T21:38:57.882Z",
+      "last_status_code": 200,
+      "last_response_format": "JSON"
+    }
+  ]
+}

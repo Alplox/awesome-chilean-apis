@@ -1,0 +1,36 @@
+{
+  "id": "openfactura",
+  "name": "OpenFactura - API Facturación Electrónica Haulmer",
+  "url": "https://docsapi-openfactura.haulmer.com/",
+  "category": "business",
+  "pricing": "freemium",
+  "description": "API RESTful de Haulmer para facturación electrónica al SII: emisión de facturas (33), boletas (39), notas de crédito (61), guías de despacho (52) y más. Entorno de desarrollo gratuito con CAF simulado. Rate limit: 3 req/s, 100 req/min",
+  "endpoints": [
+    {
+      "id": "openfactura-emision",
+      "name": "Emisión de DTE",
+      "url": "https://api.haulmer.com/v2/dte/document",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Emisión de documentos tributarios electrónicos al SII. Devuelve XML, PDF, timbre y resolución",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:42:34.298Z"
+    },
+    {
+      "id": "openfactura-dev",
+      "name": "Emisión Dev (gratuito)",
+      "url": "https://dev-api.haulmer.com/v2/dte/document",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Entorno de desarrollo gratuito para pruebas de integración sin cuenta",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:42:34.880Z"
+    }
+  ]
+}

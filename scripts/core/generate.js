@@ -8,7 +8,11 @@ import {
   ALLOWED_FORMATS,
   ALLOWED_PRICING,
   ALLOWED_TYPES,
+  APIS_DIR,
+  WATCHLIST_DIR,
+  META_PATH,
   readJson,
+  readEntries,
 } from '../../lib/api-utils.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -178,13 +182,13 @@ function updateAgentsMd(tree, database, categories) {
     '## 🔄 Flujo de datos',
     '',
     '```',
-    'humano/PR edita apis-database.json o watchlist.json',
+    'humano/PR edita data/apis/<id>.json o data/watchlist/<id>.json',
     '        │',
     '        ▼',
     'pnpm validate:json ──► valida estructura de todos los JSON',
     '        │',
     '        ▼',
-    'pnpm validate ───────► health checks HTTP; actualiza status/last_checked en la DB',
+    'pnpm validate ───────► health checks HTTP; actualiza status/last_checked en data/apis/',
     '        │',
     '        ▼',
     'pnpm generate ───────► regenera README.md, listados, watchlist.md y este archivo (AGENTS.md)',
@@ -197,12 +201,12 @@ function updateAgentsMd(tree, database, categories) {
     '',
     '| Comando | Descripción |',
     '|---------|-------------|',
-    '| `pnpm generate` | Regenera README.md, los listados por categoría en `dist/readme/categories/`, el listado del watchlist en `dist/readme/watchlist.md` y AGENTS.md desde `apis-database.json` + `watchlist.json` + `config/categories.json` |',
+    '| `pnpm generate` | Regenera README.md, los listados por categoría en `dist/readme/categories/`, el listado del watchlist en `dist/readme/watchlist.md` y AGENTS.md desde `data/apis/` + `data/watchlist/` + `config/categories.json` |',
     '| `pnpm validate` | Health checks de los endpoints; con `--update` persiste resultados en la DB |',
     '| `pnpm validate:json` | Valida estructura de database + watchlist + categorías + regiones. Exit 1 si hay errores |',
     '| `pnpm find:duplicates` | Detecta IDs/URLs duplicados en database y watchlist (y cruces entre ambos). Exit 1 si encuentra |',
     '| `pnpm lint` | ESLint |',
-    '| `pnpm check` | `validate:json` + `find:duplicates` + `generate` + `git diff --exit-code README.md dist/readme` |',
+    '| `pnpm check` | `validate:json` + `find:duplicates` + `generate` (los documentos generados se commitean en main) |',
     '',
     '### Flags de `pnpm validate`',
     '',
@@ -213,19 +217,19 @@ function updateAgentsMd(tree, database, categories) {
     '--type=<t>        filtra por tipo de entrada (api, dataset, portal)',
     '--limit=<n>       valida solo las primeras N APIs',
     '--missing-date    solo endpoints sin last_checked',
-    '--update          escribe los resultados en apis-database.json',
+    '--update          escribe los resultados en data/apis/',
     '```',
     '',
-    '## 📝 Cómo agregar una API (base de datos)',
+    '## 📝 Cómo agregar una entrada (data/apis)',
     '',
-    '1. Agrega la entrada en `apis-database.json` dentro del array `"apis"`',
+    '1. Crea `data/apis/<id>.json` con una sola entrada (el nombre del archivo debe coincidir con su `id`)',
     '2. Ejecuta `pnpm validate:json` para verificar la estructura',
     '3. Ejecuta `pnpm generate` para regenerar README',
     '',
-    'Usa esta vía cuando la API tenga **al menos un endpoint verificado** (que responda o exija credenciales).',
-    'Si no hay endpoints comprobables, usa el watchlist (ver sección siguiente).',
+    'Usa esta vía cuando la entrada tenga **algo consumible verificado**: una API con al menos un endpoint que responda o exija credenciales, o un dataset/portal con sitio público (aunque no tenga endpoint de API).',
+    'Si no hay nada comprobable, usa el watchlist (ver sección siguiente).',
     '',
-    '### Formato de entrada en apis-database.json',
+    '### Formato de entrada en data/apis/<id>.json',
     '',
     '```json',
     JSON.stringify({
@@ -273,12 +277,12 @@ function updateAgentsMd(tree, database, categories) {
     '',
     '## 🗂️ Cómo proponer una entrada (watchlist)',
     '',
-    'Usa `watchlist.json` cuando el recurso **no tenga nada consumible verificado**: endpoints caídos,',
+    'Usa `data/watchlist/` cuando el recurso **no tenga nada consumible verificado**: endpoints caídos,',
     'acceso solo por registro/correo/convenio, documentación sin servicio, etc. Los datasets y portales',
-    'con sitio público viven en `apis-database.json` con su `type`, aunque no tengan endpoint de API.',
+    'con sitio público viven en `data/apis/` con su `type`, aunque no tengan endpoint de API.',
     'El watchlist se publica en `dist/readme/watchlist.md` agrupado por `type`.',
     '',
-    '### Formato de entrada en watchlist.json',
+    '### Formato de entrada en data/watchlist/<id>.json',
     '',
     '```json',
     JSON.stringify({
@@ -294,8 +298,8 @@ function updateAgentsMd(tree, database, categories) {
     '',
     '- El campo `reason` es **obligatorio** y debe explicar qué falta para promocionarla.',
     '- El campo opcional `type` distingue la forma de acceso: `api` (default), `dataset` (archivos descargables) o `portal` (catálogo HTML). No reemplaza a `category`, que sigue siendo el eje temático.',
-    '- Cuando exista un endpoint verificado, mueve la entrada a `apis-database.json` y elimínala del watchlist.',
-    '- `pnpm find:duplicates` detecta entradas presentes en ambos archivos a la vez.',
+    '- Cuando exista un endpoint verificado, mueve el archivo con `git mv data/watchlist/<id>.json data/apis/<id>.json`.',
+    '- `pnpm find:duplicates` detecta entradas presentes en ambos directorios a la vez.',
     '',
     '## 🏷️ Categorías disponibles',
     '',
@@ -316,6 +320,9 @@ function updateAgentsMd(tree, database, categories) {
 
 /** Nombres de archivo/directorio que no deben aparecer en el árbol de AGENTS.md. */
 const HIDDEN_ENTRIES = new Set(['node_modules', 'pnpm-lock.yaml', '.git', '.gitattributes', '.gitignore', '.markdownlint.jsonc']);
+
+/** Directorios cuyos contenidos se resumen (una entrada por archivo sería un árbol enorme). */
+const COLLAPSED_DIRS = new Set([join(ROOT, APIS_DIR), join(ROOT, WATCHLIST_DIR)]);
 
 /**
  * Construye recursivamente el árbol de directorios del repo
@@ -343,6 +350,12 @@ function buildTree(dir, prefix = '') {
       continue;
     }
 
+    if (entry.isDirectory() && COLLAPSED_DIRS.has(fullPath)) {
+      const count = readdirSync(fullPath).filter((n) => n.endsWith('.json')).length;
+      result += `${prefix}${connector}${entry.name}  ← ${count} entradas (una por archivo)\n`;
+      continue;
+    }
+
     const description = getDescription(entry.name);
 
     result += prefix + connector + entry.name + description + '\n';
@@ -364,8 +377,8 @@ function buildTree(dir, prefix = '') {
  */
 function getDescription(name) {
   const descs = {
-    'apis-database.json': '  ← Base de datos central de APIs (NO EDITABLE MANUALMENTE)',
-    'watchlist.json': '  ← Entradas pendientes sin nada válido verificado',
+    data: '  ← Fuente de datos (una entrada por archivo)',
+    'meta.json': '  ← Metadatos globales (last_updated)',
     'categories.json': '  ← Definición de categorías con slugs',
     'regions.json': '  ← Regiones de Chile',
     config: '  ← Configuración y datos de referencia',
@@ -521,7 +534,7 @@ function renderWatchlistDoc(watchlist, categories) {
   lines.push('');
   lines.push('[⬅ Volver al índice](../../../README.md)');
   lines.push('');
-  lines.push('Sitios y servicios **útiles** que todavía no cumplen el estándar de la base de datos: no tienen un endpoint de API público y verificable. Se listan para no perderlos de vista; cuando aparezca uno se promueven a `apis-database.json`.');
+  lines.push('Sitios y servicios **útiles** que todavía no cumplen el estándar de la base de datos: no tienen un endpoint de API público y verificable. Se listan para no perderlos de vista; cuando aparezca uno se promueven a `data/apis/`.');
   lines.push('');
   lines.push(typesOrdered
     .filter(([type]) => grouped.has(type))
@@ -689,10 +702,10 @@ function generateReadme(database, categories, watchlist = []) {
 
 /** Punto de entrada: regenera README.md y AGENTS.md. */
 function main() {
-  const database = readJson('apis-database.json');
+  const meta = readJson(META_PATH);
+  const database = { last_updated: meta.last_updated, apis: readEntries(APIS_DIR) };
   const categories = readJson('config/categories.json');
-  const watchlistData = readJson('watchlist.json');
-  const watchlist = Array.isArray(watchlistData) ? watchlistData : watchlistData.apis || [];
+  const watchlist = readEntries(WATCHLIST_DIR);
   readJson('config/regions.json'); // Validado por validate-json.js; se lee aquí para fallar temprano si falta.
 
   generateReadme(database, categories, watchlist);

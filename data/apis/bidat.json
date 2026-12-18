@@ -1,0 +1,23 @@
+{
+  "id": "bidat",
+  "name": "BIDAT - Banco Integrado de Datos",
+  "url": "https://bidat.gob.cl/",
+  "category": "government",
+  "pricing": "free",
+  "description": "Datos abiertos del Ministerio de Desarrollo Social y Familia: información social, económica y de inversión pública",
+  "endpoints": [
+    {
+      "id": "bidat-datos-abiertos",
+      "name": "Datos Abiertos BIDAT",
+      "url": "https://bidat.gob.cl/datos-abiertos",
+      "method": "GET",
+      "auth": "none",
+      "format": "HTML",
+      "description": "Descarga de datos sociales y de inversión pública del Ministerio",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "HTML",
+      "last_checked": "2026-12-12T21:41:40.035Z"
+    }
+  ]
+}

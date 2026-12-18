@@ -1,0 +1,9 @@
+{
+  "id": "redmeteo",
+  "name": "RedMeteo - Red Meteorológica Aficionada de Chile",
+  "url": "https://redmeteo.cl/api.html",
+  "category": "weather",
+  "description": "Observaciones meteorológicas de estaciones ciudadanas chilenas, actualizadas cada 5 minutos en JSON o CSV",
+  "reason": "Sin endpoint público verificado: el acceso se solicita por correo según su documentación",
+  "endpoints": []
+}

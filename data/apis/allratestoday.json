@@ -1,0 +1,22 @@
+{
+  "id": "allratestoday",
+  "name": "AllRatesToday",
+  "url": "https://allratestoday.com/central-bank-rates-api/bcch/",
+  "category": "finance",
+  "description": "Tipos de cambio oficiales publicados por el Banco Central de Chile (incluido USD/CLP) en JSON, con la fecha de publicación",
+  "endpoints": [
+    {
+      "id": "allratestoday-bcch",
+      "name": "Tipos de cambio Banco Central de Chile",
+      "url": "https://allratestoday.com/api/open/central-bank/bcch",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Última tabla oficial del BCCh con la fecha de los tipos de cambio",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T14:52:54.254Z"
+    }
+  ]
+}

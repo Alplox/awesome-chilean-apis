@@ -1,0 +1,63 @@
+{
+  "id": "magnet-data",
+  "name": "Magnet Data - API de Datos Públicos Chilenos",
+  "url": "https://data.magnet.cl/",
+  "openapi": "https://data.magnet.cl/api/schema/",
+  "category": "finance",
+  "pricing": "free",
+  "description": "API gratuita con datos públicos de Chile: monedas (UF, USD, EUR, CLF a CLP), feriados, días hábiles, Isapres y AFP. Sin autenticación",
+  "endpoints": [
+    {
+      "id": "magnet-data-currencies",
+      "name": "Monedas y UF",
+      "url": "https://data.magnet.cl/api/v1/currencies/usd/clp/",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Valor actual de monedas en CLP. Ej: usd/clp, eur/clp, clf/clp, utm/clp. Soporta consultas por fecha (/?YYYY/MM/DD)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:40:07.007Z"
+    },
+    {
+      "id": "magnet-data-holidays",
+      "name": "Feriados de Chile",
+      "url": "https://data.magnet.cl/api/v1/holidays/cl/",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Feriados chilenos y días hábiles con endpoint working-days-count",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:40:08.675Z"
+    },
+    {
+      "id": "magnet-data-health",
+      "name": "Isapres - Instituciones de Salud Previsional",
+      "url": "https://data.magnet.cl/api/v1/prevision/health/",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado de Isapres con comisiones y datos de afiliación",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:40:10.688Z"
+    },
+    {
+      "id": "magnet-data-pension",
+      "name": "AFP - Administradoras de Fondos de Pensiones",
+      "url": "https://data.magnet.cl/api/v1/prevision/pension/",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado de AFP con comisiones, código Previred y RUT",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:40:12.765Z"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "shinkansen",
+  "name": "Shinkansen Finance - Payouts API",
+  "url": "https://shinkansen.finance/",
+  "category": "business",
+  "pricing": "paid",
+  "description": "API de payouts y transferencias bancarias automáticas en Chile. Automatiza envíos de fondos con IA. Cámara de pagos autorizada por CMF",
+  "endpoints": [
+    {
+      "id": "shinkansen-payouts",
+      "name": "Shinkansen Payouts",
+      "url": "https://api.shinkansen.finance/v1/payouts",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Envio de payouts via POST. Host actual segun docs oficiales (docs.shinkansen.tech); el antiguo api.shinkansen.tech tiene DNS roto",
+      "status": "active",
+      "last_status_code": 404,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:41:38.389Z",
+      "last_error": "HTTP 404 (auth required)"
+    }
+  ]
+}

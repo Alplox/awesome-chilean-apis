@@ -1,0 +1,49 @@
+{
+  "id": "supereduc-datos",
+  "name": "Superintendencia de Educación - Datos Abiertos",
+  "url": "https://www.supereduc.cl/datosabiertos/",
+  "category": "education",
+  "type": "dataset",
+  "description": "Repositorio de datos y estadísticas de la Superintendencia de Educación: denuncias, gestión colaborativa de conflictos y procesos administrativos sancionatorios, descargables por año en ZIP (CSV + estadísticas)",
+  "endpoints": [
+    {
+      "id": "supereduc-denuncias-2025",
+      "name": "Denuncias 2025 (ZIP)",
+      "url": "https://www.supereduc.cl/wp-content/uploads/2026/10/DEN_2025.zip",
+      "method": "GET",
+      "auth": "none",
+      "format": "Other",
+      "description": "Base de denuncias ingresadas 2025 en CSV con estadísticas descriptivas (ZIP, ~1,8 MB)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-13T22:14:21.299Z"
+    },
+    {
+      "id": "supereduc-gcc-2025",
+      "name": "Gestión Colaborativa de Conflictos 2025 (ZIP)",
+      "url": "https://www.supereduc.cl/wp-content/uploads/2026/07/Gestion-colaborativa-de-conflictos-2025.zip",
+      "method": "GET",
+      "auth": "none",
+      "format": "Other",
+      "description": "Base de solicitudes de gestión colaborativa de conflictos 2025 (ZIP, ~250 KB)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-13T22:14:23.079Z"
+    },
+    {
+      "id": "supereduc-pas-2026",
+      "name": "Procesos Administrativos Sancionatorios 2026 (ZIP)",
+      "url": "https://www.supereduc.cl/wp-content/uploads/2026/12/BD-PA-Finalizados-2026.zip",
+      "method": "GET",
+      "auth": "none",
+      "format": "Other",
+      "description": "Base de procesos administrativos sancionatorios finalizados 2026 (ZIP, ~1,1 MB)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-13T22:14:25.129Z"
+    }
+  ]
+}

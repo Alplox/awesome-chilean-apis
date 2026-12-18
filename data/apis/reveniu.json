@@ -1,0 +1,25 @@
+{
+  "id": "reveniu",
+  "name": "Reveniu - Suscripciones",
+  "url": "https://docs.reveniu.com",
+  "category": "business",
+  "pricing": "paid",
+  "pricing_url": "https://reveniu.com/#rec237022060",
+  "description": "API REST para gestión de cobro de suscripciones y pagos recurrentes en Chile. Documentación desactualizada (~4 años sin cambios)",
+  "endpoints": [
+    {
+      "id": "reveniu-api",
+      "name": "API Reveniu",
+      "url": "https://production.reveniu.com/api/v1/plans",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Planes de suscripcion via POST con header Reveniu-Secret-Key. Verificado: sin key responde 401",
+      "status": "active",
+      "last_checked": "2026-12-12T21:39:32.066Z",
+      "last_status_code": 301,
+      "last_response_format": "redirect",
+      "last_error": "HTTP 301"
+    }
+  ]
+}

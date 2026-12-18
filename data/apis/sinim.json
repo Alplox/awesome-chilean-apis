@@ -1,0 +1,23 @@
+{
+  "id": "sinim",
+  "name": "SINIM - Sistema Nacional de Información Municipal",
+  "url": "https://datos.sinim.gov.cl",
+  "category": "government",
+  "type": "dataset",
+  "description": "Datos municipales de Chile: finanzas, gasto, personal y gestión de las municipalidades, usado por proyectos como Chile en Cifras.",
+  "endpoints": [
+    {
+      "id": "sinim-evolucion-presupuestaria",
+      "name": "Evolución Presupuestaria Municipal (ZIP)",
+      "url": "https://datos.sinim.gov.cl/download/evolucion_presupuestaria_antes_de_nuble.zip",
+      "method": "GET",
+      "auth": "none",
+      "format": "Other",
+      "description": "Datos de evolución presupuestaria municipal (ZIP, ~75 KB)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-13T22:15:30.519Z"
+    }
+  ]
+}

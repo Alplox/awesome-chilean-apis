@@ -1,0 +1,10 @@
+{
+  "id": "serviu",
+  "name": "SERVIU - Servicios de Vivienda y Urbanización",
+  "url": "https://www.serviu.cl",
+  "category": "government",
+  "type": "portal",
+  "description": "Portales de los Servicios de Vivienda y Urbanización (SERVIU), dentro del sitio del Ministerio de Vivienda y Urbanismo.",
+  "reason": "Sin endpoint API público verificado",
+  "endpoints": []
+}

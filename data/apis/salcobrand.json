@@ -1,0 +1,36 @@
+{
+  "id": "salcobrand",
+  "name": "Salcobrand - API del sitio",
+  "url": "https://salcobrand.cl/",
+  "category": "health",
+  "pricing": "free",
+  "description": "API JSON del frontend de Salcobrand: comunas con región y zonas, y preferencias públicas de campañas y precios.",
+  "endpoints": [
+    {
+      "id": "salcobrand-comunas",
+      "name": "Comunas y Regiones",
+      "url": "https://salcobrand.cl/api/v2/selects/communes",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado de comunas con región, ids y zonas asociadas",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T03:37:15.435Z"
+    },
+    {
+      "id": "salcobrand-preferencias",
+      "name": "Preferencias del Sitio",
+      "url": "https://salcobrand.cl/api/v2/preferences",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Configuración pública de campañas, precios y promociones activas",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T03:37:17.336Z"
+    }
+  ]
+}

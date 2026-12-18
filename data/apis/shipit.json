@@ -1,0 +1,24 @@
+{
+  "id": "shipit",
+  "name": "Shipit - API de Logística",
+  "url": "https://developers.shipit.cl/",
+  "category": "transport",
+  "pricing": "paid",
+  "description": "API de logística para ecommerce: múltiples couriers, cotización, seguimiento, inventario y fulfillment",
+  "endpoints": [
+    {
+      "id": "shipit-api",
+      "name": "Shipit API",
+      "url": "https://api.shipit.cl/",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "API REST: ventas, envíos, seguimiento, cotización, couriers, inventario, webhooks",
+      "status": "active",
+      "last_status_code": 404,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:41:43.891Z",
+      "last_error": "HTTP 404 (auth required)"
+    }
+  ]
+}

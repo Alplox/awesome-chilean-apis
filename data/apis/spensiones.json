@@ -1,0 +1,10 @@
+{
+  "id": "spensiones",
+  "name": "Superintendencia de Pensiones",
+  "url": "https://www.spensiones.cl",
+  "category": "finance",
+  "type": "dataset",
+  "description": "Estadísticas y bases de datos del sistema de pensiones, AFP y seguros de cesantía.",
+  "reason": "Sin API pública documentada; las bases se publican como descargas CSV/XML.",
+  "endpoints": []
+}

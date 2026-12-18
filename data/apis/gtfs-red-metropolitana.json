@@ -1,0 +1,36 @@
+{
+  "id": "gtfs-red-metropolitana",
+  "name": "Red Metropolitana de Movilidad",
+  "url": "https://www.red.cl/",
+  "category": "transport",
+  "pricing": "free",
+  "description": "API REST pública del sistema de transporte Red Metropolitana de Santiago: servicios de bus y paradas; complementa los datos abiertos GTFS del transporte público (~380 servicios, 136 estaciones de Metro, 11.000+ paraderos)",
+  "endpoints": [
+    {
+      "id": "red-servicios",
+      "name": "Servicios de la Red (REST)",
+      "url": "https://www.red.cl/restservice_v2/rest/getservicios/all",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado JSON con los códigos de todos los servicios de bus de la Red Metropolitana de Movilidad",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-13T20:04:20.858Z"
+    },
+    {
+      "id": "red-paradas",
+      "name": "Paraderos de la Red (REST)",
+      "url": "https://www.red.cl/restservice_v2/rest/getparadas/all",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado JSON de paraderos del sistema con sus coordenadas y servicios asociados",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-13T20:04:22.897Z"
+    }
+  ]
+}

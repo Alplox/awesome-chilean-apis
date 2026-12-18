@@ -6,13 +6,6 @@
 
 **APIs geoespaciales, mapas y datos territoriales**
 
-- **SMA - Infraestructura de Datos Geoespaciales** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
-  - 🌐 [https://ideserver.sma.gob.cl/arcgis/rest/services/IDE](https://ideserver.sma.gob.cl/arcgis/rest/services/IDE)
-  - 📝 Servicios ArcGIS REST de la Superintendencia del Medio Ambiente: capas de biodiversidad, energía, planes reguladores y otras capas territoriales
-  - **Endpoints:**
-    - ✅ `200` `JSON` `GET` [`https://ideserver.sma.gob.cl/arcgis/rest/services/IDE?f=pjson`](https://ideserver.sma.gob.cl/arcgis/rest/services/IDE?f=pjson) — Listado de capas geoespaciales disponibles de la IDE institucional
-    - ✅ `200` `JSON` `GET` [`https://ideserver.sma.gob.cl/arcgis/rest/services/IDE/Energia/MapServer/0/query?where=1%3D1&outFields=nombre%2Ccomuna%2Cregion&returnGeometry=true&outSR=4326&f=pjson`](https://ideserver.sma.gob.cl/arcgis/rest/services/IDE/Energia/MapServer/0/query?where=1%3D1&outFields=nombre%2Ccomuna%2Cregion&returnGeometry=true&outSR=4326&f=pjson) — Consulta de features de una capa. OJO: este servidor da error 400 si se incluye resultRecordCount
-
 - **IDE Chile - Infraestructura de Datos Geoespaciales** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
   - 🌐 [https://www.ide.cl](https://www.ide.cl)
   - 📝 Portal institucional de la Infraestructura de Datos Geoespaciales de Chile. El catálogo y visor viven en Geoportal, con servicios OGC y ArcGIS de organismos del Estado. Sin autenticación
@@ -28,6 +21,13 @@
     - ✅ `200` `JSON` `GET` [`https://micodigopostal.fun/v1/regions`](https://micodigopostal.fun/v1/regions) — Regiones de Chile con sus comunas
     - ✅ `200` `JSON` `GET` [`https://micodigopostal.fun/v1/postal-codes/search?commune=Nunoa`](https://micodigopostal.fun/v1/postal-codes/search?commune=Nunoa) — Código postal por comuna y, opcionalmente, calle y número (parámetros commune, street, number)
     - ✅ `200` `JSON` `GET` [`https://micodigopostal.fun/v1/health`](https://micodigopostal.fun/v1/health) — Health check del servicio
+
+- **SMA - Infraestructura de Datos Geoespaciales** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+  - 🌐 [https://ideserver.sma.gob.cl/arcgis/rest/services/IDE](https://ideserver.sma.gob.cl/arcgis/rest/services/IDE)
+  - 📝 Servicios ArcGIS REST de la Superintendencia del Medio Ambiente: capas de biodiversidad, energía, planes reguladores y otras capas territoriales
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://ideserver.sma.gob.cl/arcgis/rest/services/IDE?f=pjson`](https://ideserver.sma.gob.cl/arcgis/rest/services/IDE?f=pjson) — Listado de capas geoespaciales disponibles de la IDE institucional
+    - ✅ `200` `JSON` `GET` [`https://ideserver.sma.gob.cl/arcgis/rest/services/IDE/Energia/MapServer/0/query?where=1%3D1&outFields=nombre%2Ccomuna%2Cregion&returnGeometry=true&outSR=4326&f=pjson`](https://ideserver.sma.gob.cl/arcgis/rest/services/IDE/Energia/MapServer/0/query?where=1%3D1&outFields=nombre%2Ccomuna%2Cregion&returnGeometry=true&outSR=4326&f=pjson) — Consulta de features de una capa. OJO: este servidor da error 400 si se incluye resultRecordCount
 
 - **SUBTEL - Servicios Geoespaciales** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
   - 🌐 [https://licancabur.subtel.gob.cl/portal](https://licancabur.subtel.gob.cl/portal)

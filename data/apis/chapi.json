@@ -1,0 +1,24 @@
+{
+  "id": "chapi",
+  "name": "Chapi - Verificación de Antecedentes",
+  "url": "https://chapi.cl/docs/api",
+  "openapi": "https://chapi.cl/openapi.yaml",
+  "category": "business",
+  "pricing": "paid",
+  "description": "API pública de verificación de antecedentes KYC/KYB en Chile a partir del RUT: causas judiciales, sanciones internacionales, PEP y score de riesgo",
+  "endpoints": [
+    {
+      "id": "chapi-check",
+      "name": "Consulta de Check por RUT",
+      "url": "https://app.chapi.cl/api/check/22222222-2",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Recupera el Check más reciente del RUT en el mes calendario; requiere token en Authorization o cookie de sesión",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:54:13.094Z"
+    }
+  ]
+}

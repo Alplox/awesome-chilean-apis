@@ -1,0 +1,10 @@
+{
+  "id": "biblioteca-nacional",
+  "name": "Biblioteca Nacional de Chile",
+  "url": "https://www.bibliotecanacional.cl",
+  "category": "education",
+  "type": "portal",
+  "description": "Catálogo digital y colecciones de la Biblioteca Nacional de Chile: patrimonio bibliográfico y documentos digitalizados.",
+  "reason": "Sin endpoint API público verificado",
+  "endpoints": []
+}

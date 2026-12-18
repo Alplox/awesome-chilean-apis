@@ -1,0 +1,24 @@
+{
+  "id": "indicadores-deldia",
+  "name": "Indicadores del Día",
+  "url": "https://indicadoresdeldia.cl",
+  "category": "finance",
+  "description": "Indicadores del Banco Central servidos en XML, JSON, CSV y JavaScript, actualizados cada hora",
+  "endpoints": [
+    {
+      "id": "indicadores-deldia-api",
+      "name": "Indicadores",
+      "url": "https://indicadoresdeldia.cl/pages/code",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Indicadores en múltiples formatos",
+      "status": "broken",
+      "last_checked": "2026-06-23T04:23:25.493Z",
+      "last_error": "The operation was aborted: AbortError: This operation was aborted",
+      "last_status_code": 0,
+      "last_response_format": "error"
+    }
+  ],
+  "reason": "Endpoint sin respuesta (timeout) en la última verificación; pendiente de re-chequeo"
+}

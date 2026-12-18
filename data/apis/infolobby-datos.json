@@ -1,0 +1,24 @@
+{
+  "id": "infolobby-datos",
+  "name": "InfoLobby - Datos Abiertos Ley de Lobby",
+  "url": "https://www.infolobby.cl/DatosAbiertos",
+  "category": "government",
+  "pricing": "free",
+  "description": "Datos abiertos de la Ley Nº 20.730 de Lobby, operados por el Consejo para la Transparencia: ontología RDF/SPARQL con audiencias, viajes y donativos del Estado bajo estándares W3C de Web Semántica",
+  "endpoints": [
+    {
+      "id": "infolobby-sparql",
+      "name": "Endpoint SPARQL",
+      "url": "http://datos.infolobby.cl/sparql",
+      "method": "GET",
+      "auth": "none",
+      "format": "HTML",
+      "description": "Consulta SPARQL sobre la ontología de la ley de lobby (~294M tripletas en el grafo http://datos.infolobby.cl/infolobby). Para resultados en JSON enviar `Accept: application/sparql-results+json`; un GET sin ese header devuelve el formulario HTML de Virtuoso. Documentación oficial: infolobby.cl/DatosAbiertos",
+      "status": "active",
+      "last_status_code": 301,
+      "last_response_format": "redirect",
+      "last_checked": "2026-12-12T21:42:54.671Z",
+      "last_error": "HTTP 301"
+    }
+  ]
+}

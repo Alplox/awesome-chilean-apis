@@ -1,0 +1,9 @@
+{
+  "id": "sag",
+  "name": "SAG - Servicio Agrícola y Ganadero",
+  "url": "https://www.sag.gob.cl",
+  "category": "government",
+  "description": "Registros fitosanitarios y pecuarios, trazabilidad animal (SIPEC) y cuarentenas de Chile.",
+  "reason": "SIPECweb y los registros oficiales requieren autenticación; no hay API pública documentada.",
+  "endpoints": []
+}

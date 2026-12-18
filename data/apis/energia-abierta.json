@@ -1,0 +1,24 @@
+{
+  "id": "energia-abierta",
+  "name": "Energía Abierta - CNE",
+  "url": "https://energiaabierta.cl/",
+  "category": "government",
+  "type": "dataset",
+  "pricing": "free",
+  "description": "Plataforma de datos abiertos del sector energético de Chile de la Comisión Nacional de Energía (CNE): estadísticas de electricidad, hidrocarburos, ERNC y balance energético, con descargas públicas en ZIP y SharePoint",
+  "endpoints": [
+    {
+      "id": "energia-datasets",
+      "name": "Catálogo de Datasets (REST)",
+      "url": "https://energiaabierta.cl/wp-json/wp/v2/datasets-estadistica",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado JSON de los datasets estadísticos publicados por la plataforma, con su categoría, organismo y enlace a cada ficha",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-13T20:55:57.126Z"
+    }
+  ]
+}

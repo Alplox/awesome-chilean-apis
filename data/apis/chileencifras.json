@@ -1,0 +1,24 @@
+{
+  "id": "chileencifras",
+  "name": "Chile en Cifras - API de Datos",
+  "url": "https://chileencifras.cl/api-datos",
+  "openapi": "https://www.chileencifras.cl/api-datos-openapi.json",
+  "category": "government",
+  "pricing": "free",
+  "description": "API de datos públicos agregados de Chile por región y comuna con fuente y año: censo, municipios, empresas, finanzas municipales, agro, incendios y más; los datasets requieren llave personal gratuita",
+  "endpoints": [
+    {
+      "id": "chileencifras-recursos",
+      "name": "Listado de Recursos",
+      "url": "https://www.chileencifras.cl/api/datos/v1/",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Lista de conjuntos de datos disponibles (sin llave); cada conjunto se consulta en /api/datos/v1/{recurso} con X-API-Key",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:54:16.376Z"
+    }
+  ]
+}

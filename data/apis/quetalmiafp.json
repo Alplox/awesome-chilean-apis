@@ -1,0 +1,22 @@
+{
+  "id": "quetalmiafp",
+  "name": "queTalMiAFP",
+  "url": "https://www.quetalmiafp.cl/AccederCuotas",
+  "category": "finance",
+  "description": "API de valores de cuotas de las AFP, gratuita y sin restricciones",
+  "endpoints": [
+    {
+      "id": "quetalmiafp-cuotas",
+      "name": "API de Valores de Cuotas",
+      "url": "https://www.quetalmiafp.cl/api/Cuota/ObtenerCuotas",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Valores diarios de cuotas de las AFP por rango de fechas y fondos; requiere cabecera X-API-Key",
+      "status": "active",
+      "last_status_code": 400,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-13T20:00:35.011Z"
+    }
+  ]
+}

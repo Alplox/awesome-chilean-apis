@@ -1,0 +1,37 @@
+{
+  "id": "toolrail",
+  "name": "Toolrail - UF, UTM, RUT y Feriados",
+  "url": "https://toolrail.dev/es",
+  "openapi": "https://toolrail.dev/openapi.json",
+  "category": "finance",
+  "pricing": "freemium",
+  "description": "API HTTP chilena para UF, indicadores económicos, feriados, validación de RUT e IVA, con cuota gratuita diaria y MCP para agentes de IA",
+  "endpoints": [
+    {
+      "id": "toolrail-uf",
+      "name": "Conversión UF/CLP",
+      "url": "https://toolrail.dev/cl/uf?monto=50&direccion=uf-clp",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Convierte un monto en UF a pesos chilenos (o viceversa) con el valor y la fecha de la UF",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:43:14.015Z"
+    },
+    {
+      "id": "toolrail-feriados",
+      "name": "Feriados de Chile",
+      "url": "https://toolrail.dev/cl/feriados?year=2026",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Feriados nacionales de un año (parámetro year)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:43:16.049Z"
+    }
+  ]
+}

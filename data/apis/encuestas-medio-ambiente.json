@@ -1,0 +1,24 @@
+{
+  "id": "encuestas-medio-ambiente",
+  "name": "Encuestas Nacionales del Medio Ambiente (MMA)",
+  "url": "https://mma.gob.cl/encuestas-nacionales-del-medio-ambiente/",
+  "category": "environment",
+  "type": "dataset",
+  "pricing": "free",
+  "description": "Bases de datos de las Encuestas Nacionales de Medio Ambiente del Ministerio del Medio Ambiente, desde 2014, en XLSX y ZIP.",
+  "endpoints": [
+    {
+      "id": "encuesta-medio-ambiente-2016",
+      "name": "Base Encuesta Nacional de Medio Ambiente 2016 (ZIP)",
+      "url": "https://mma.gob.cl/wp-content/uploads/2018/01/Base-en-excel_2016.zip",
+      "method": "GET",
+      "auth": "none",
+      "format": "Other",
+      "description": "Base de datos de la encuesta 2016 (ZIP, ~4,6 MB)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-14T00:58:29.185Z"
+    }
+  ]
+}

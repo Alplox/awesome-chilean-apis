@@ -1,0 +1,50 @@
+{
+  "id": "observa-minciencia",
+  "name": "Observa MinCiencia - Datos Abiertos del Ministerio de Ciencia",
+  "url": "https://observa.minciencia.gob.cl/",
+  "category": "government",
+  "pricing": "free",
+  "description": "API pública de datos abiertos del Ministerio de Ciencia, Tecnología, Conocimiento e Innovación de Chile. Contiene conjuntos de datos de investigación, innovación e indicadores científicos. Sin autenticación",
+  "endpoints": [
+    {
+      "id": "observa-datos-abiertos",
+      "name": "Datos Abiertos",
+      "url": "https://api.observa.minciencia.gob.cl/api/datosabiertos/",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado de conjuntos de datos abiertos del Ministerio de Ciencia. Retorna metadata completa de cada dataset",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:42:40.689Z"
+    },
+    {
+      "id": "observa-download",
+      "name": "Descarga de Dataset",
+      "url": "https://api.observa.minciencia.gob.cl/api/datosabiertos/download/?uuid=337e0a01-4e23-4574-bd0c-02ab2f9606a0",
+      "method": "GET",
+      "auth": "none",
+      "format": "HTML",
+      "description": "Descarga directa de un dataset por UUID. Patrón: /api/datosabiertos/download/?uuid={uuid}",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "HTML",
+      "last_checked": "2026-12-12T21:42:41.893Z"
+    },
+    {
+      "id": "observa-indicadores",
+      "name": "Indicadores de Ciencia e Innovación",
+      "url": "https://api.observa.minciencia.gob.cl/api/indicadores/",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Indicadores de ciencia, tecnología, conocimiento e innovación. Incluye datos de exportaciones, I+D, patentes y más",
+      "status": "active",
+      "last_status_code": 301,
+      "last_response_format": "redirect",
+      "last_checked": "2026-12-12T21:42:49.233Z",
+      "last_error": "HTTP 301"
+    }
+  ]
+}

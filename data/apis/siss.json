@@ -1,0 +1,10 @@
+{
+  "id": "siss",
+  "name": "SISS - Superintendencia de Servicios Sanitarios",
+  "url": "https://datos.siss.cl",
+  "category": "utilities",
+  "type": "dataset",
+  "description": "Datos abiertos sanitarios: calidad del agua, coberturas, sanciones y planes de desarrollo.",
+  "reason": "El portal de datos no expone una API JSON (sin CKAN/REST); los datos se descargan desde el sitio.",
+  "endpoints": []
+}

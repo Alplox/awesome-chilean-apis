@@ -1,0 +1,9 @@
+{
+  "id": "sea-seia",
+  "name": "SEA - Proyectos sometidos al SEIA (ArcGIS)",
+  "url": "https://sig.sea.gob.cl/mapadeproyectos",
+  "category": "environment",
+  "description": "Servicio ArcGIS del SEA con la localización de proyectos EIA y DIA (capas ProyectosSEIA/EIA/DIA)",
+  "reason": "Endpoint real pero con token restringido: responde 499 Token Required y no hay vía pública para obtener token (el /tokens/ exige usuario autorizado). Los datos se descargan desde la app web en CSV/KMZ/XLS",
+  "endpoints": []
+}

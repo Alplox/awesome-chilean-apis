@@ -1,0 +1,22 @@
+{
+  "id": "sinca-calidad-aire",
+  "name": "SINCA - Sistema de Información Nacional de Calidad del Aire",
+  "url": "https://sinca.mma.gob.cl",
+  "category": "environment",
+  "description": "API Pública (Sin Documentación) con información en tiempo real de calidad del aire de estaciones de monitoreo en todo Chile",
+  "endpoints": [
+    {
+      "id": "sinca-json",
+      "name": "JSON Calidad del Aire",
+      "url": "https://sinca.mma.gob.cl/index.php/json/listadomapa2k19",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Datos en tiempo real de estaciones de calidad del aire",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:39:16.854Z"
+    }
+  ]
+}

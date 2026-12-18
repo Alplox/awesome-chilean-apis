@@ -1,0 +1,9 @@
+{
+  "id": "smartreport",
+  "name": "SmartReport - APIs de Flota",
+  "url": "https://smartreport.cl/apis-sr",
+  "category": "transport",
+  "description": "APIs de gestión de flotas en Chile: TAG y peajes, multas de tránsito, velocidad, información de vehículo, conductores y estacionamientos.",
+  "reason": "Requiere token y la documentación se solicita al equipo técnico; no hay endpoint público documentado para verificar.",
+  "endpoints": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "mercadolibre-chile",
+  "name": "MercadoLibre Chile",
+  "url": "https://developers.mercadolibre.com/",
+  "category": "business",
+  "pricing": "free",
+  "description": "API REST del marketplace MercadoLibre para Chile: productos, pedidos, envíos, usuarios. OAuth 2.0",
+  "endpoints": [
+    {
+      "id": "mercadolibre-api",
+      "name": "MercadoLibre API",
+      "url": "https://api.mercadolibre.com/sites/MLC",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "API del marketplace para Chile (MLC). Endpoints de items, categorías, pedidos, etc",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:41:35.240Z"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "pedidosya",
+  "name": "PedidosYa Chile - API del frontend",
+  "url": "https://www.pedidosya.cl/",
+  "category": "business",
+  "description": "API interna del frontend de PedidosYa Chile: ubicación y layout de la portada.",
+  "reason": "En Firefox la API devuelve JSON; los clientes HTTP reciben 403, así que requiere contexto de navegador.",
+  "endpoints": [
+    {
+      "id": "pedidosya-ubicacion",
+      "name": "Ubicación",
+      "url": "https://www.pedidosya.cl/home-page/api/location",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Datos de ubicación de la portada",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-14T03:36:56.583Z"
+    },
+    {
+      "id": "pedidosya-layout",
+      "name": "Layout de Portada",
+      "url": "https://www.pedidosya.cl/home-page/api/layout",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Estructura y contenido de la portada",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-14T03:36:56.583Z"
+    }
+  ]
+}

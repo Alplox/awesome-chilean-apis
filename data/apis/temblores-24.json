@@ -1,0 +1,24 @@
+{
+  "id": "temblores-24",
+  "name": "Temblores 24",
+  "url": "https://temblores24.cl/",
+  "category": "notifications",
+  "pricing": "free",
+  "description": "Mapa de sismos en tiempo real basado en el Centro Sismologico Nacional, con endpoint JSON de sismos",
+  "endpoints": [
+    {
+      "id": "temblores-24-sismos",
+      "name": "Sismos",
+      "url": "https://temblores24.cl/api/sismos",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado de sismos con campos: count, campos, data",
+      "status": "active",
+      "last_status_code": 301,
+      "last_response_format": "redirect",
+      "last_checked": "2026-12-12T21:41:31.616Z",
+      "last_error": "HTTP 301"
+    }
+  ]
+}

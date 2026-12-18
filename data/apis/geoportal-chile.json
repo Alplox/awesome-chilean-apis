@@ -1,0 +1,36 @@
+{
+  "id": "geoportal-chile",
+  "name": "Geoportal de Chile",
+  "url": "https://geoportal.cl/",
+  "category": "maps",
+  "type": "portal",
+  "description": "Catálogo Nacional de Información Geoespacial del Estado de Chile: metadatos y servicios geográficos de múltiples instituciones públicas.",
+  "endpoints": [
+    {
+      "id": "geoportal-arcgis-relaves",
+      "name": "Servicio ArcGIS - Catastro de Relaves (JSON)",
+      "url": "https://services1.arcgis.com/OyjvVdFTl5hfSdX3/ArcGIS/rest/services/Catastro_Relaves_Dashboard/FeatureServer/31?f=json",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Capa 31 del Catastro de Relaves 2026 de SERNAGEOMIN como ArcGIS FeatureServer (metadatos JSON), descubierta desde la ficha del catálogo",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-13T22:33:05.698Z"
+    },
+    {
+      "id": "geoportal-metadata-xml",
+      "name": "Metadatos ISO 19115 (XML)",
+      "url": "https://geoportal.cl/geoportal/catalog/xml?identifier=%7Be8959eae-1b2a-4b32-a78e-99693345f97c%7D",
+      "method": "GET",
+      "auth": "none",
+      "format": "XML",
+      "description": "Ficha de metadatos ISO 19115 del catálogo en XML (ejemplo: Depósitos de Relaves)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "XML",
+      "last_checked": "2026-12-13T22:33:05.989Z"
+    }
+  ]
+}

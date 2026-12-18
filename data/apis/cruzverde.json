@@ -1,0 +1,49 @@
+{
+  "id": "cruzverde",
+  "name": "Cruz Verde - API de catálogo y cobertura",
+  "url": "https://www.cruzverde.cl/",
+  "category": "health",
+  "pricing": "free",
+  "description": "API REST pública del frontend de Farmacias Cruz Verde: árbol de categorías, regiones con cobertura de despacho y productos destacados, sin autenticación.",
+  "endpoints": [
+    {
+      "id": "cruzverde-categorias",
+      "name": "Árbol de Categorías",
+      "url": "https://api.cruzverde.cl/product-service/categories/category-tree?showInMenu=true",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Jerarquía de categorías del catálogo (menú de navegación) con ids y nombres",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T03:37:09.344Z"
+    },
+    {
+      "id": "cruzverde-zonas",
+      "name": "Regiones y Zonas",
+      "url": "https://api.cruzverde.cl/product-service/zones",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Regiones de Chile donde opera la cadena",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T03:37:10.656Z"
+    },
+    {
+      "id": "cruzverde-cobertura",
+      "name": "Cobertura por Comuna",
+      "url": "https://api.cruzverde.cl/settings-service/coverage",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Comunas con cobertura de despacho, región y tipo de cobertura",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T03:37:12.895Z"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "payu-latam",
+  "name": "PayU Latam - API de Pagos Chile",
+  "url": "https://developers.payulatam.com/",
+  "category": "business",
+  "pricing": "paid",
+  "description": "API de procesamiento de pagos para Chile: tarjetas de crédito/débito, transferencias bancarias vía Khipu, y otros medios de pago",
+  "endpoints": [
+    {
+      "id": "payu-pagos-chile",
+      "name": "Payments API Chile",
+      "url": "https://sandbox.api.payulatam.com/payments-api/4.0/service/es/CHL",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Procesamiento de pagos: tarjetas, transferencias Khipu, y otros medios en Chile",
+      "status": "active",
+      "last_status_code": 404,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:41:39.284Z",
+      "last_error": "HTTP 404 (auth required)"
+    }
+  ]
+}

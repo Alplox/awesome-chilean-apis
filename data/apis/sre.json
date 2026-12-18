@@ -1,0 +1,23 @@
+{
+  "id": "sre",
+  "name": "SRE - Servicio de Registro de Empresas",
+  "url": "https://sre.cl",
+  "category": "business",
+  "pricing": "freemium",
+  "description": "API pública de consulta de empresas chilenas por RUT con datos publicados por el SII (razón social, actividades económicas, resolución y giro), con token gratuito de 200 consultas diarias",
+  "endpoints": [
+    {
+      "id": "sre-company-info",
+      "name": "Información de Empresa por RUT",
+      "url": "https://sre.cl/api/company_info?token=token_publico&rut=76883241-2&actualizado=False",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Consulta individual por RUT. El token se envía como query param. También admite POST para consultas masivas (hasta 100 RUTs) y búsqueda por razón social",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:43:16.199Z"
+    }
+  ]
+}

@@ -17,26 +17,39 @@ El directorio no es solo de APIs REST: también entran datasets descargables y p
 - No se aceptan proyectos cuyo propósito sea solo demostrar o consumir otras APIs.
 - Una API sin `api-key` debe tener al menos un endpoint válido.
 
-## 🗂️ Dónde va cada entrada
+## 🗂️ Estructura de datos
 
-- **`apis-database.json`**: APIs con al menos un endpoint verificado (que responda o exija credenciales), y datasets/portales con sitio público, aunque no tengan endpoint de API.
-- **`watchlist.json`**: recursos útiles pero sin nada consumible verificado: endpoints caídos, acceso solo por registro/correo/convenio, documentación sin servicio, etc.
+Cada entrada vive en su propio archivo, así dos PRs que agregan entradas distintas no chocan entre sí:
 
-Cuando el watchlist consiga un endpoint verificado, la entrada se mueve a `apis-database.json` y se elimina de la watchlist.
+```
+data/
+├── meta.json          ← metadatos globales (last_updated)
+├── apis/              ← entradas publicadas (base de datos)
+│   └── <id>.json
+└── watchlist/         ← entradas pendientes (sin endpoint verificado)
+    └── <id>.json
+```
+
+- **`data/apis/`**: APIs con al menos un endpoint verificado (que responda o exija credenciales), y datasets/portales con sitio público, aunque no tengan endpoint de API.
+- **`data/watchlist/`**: recursos útiles pero sin nada consumible verificado: endpoints caídos, acceso solo por registro/correo/convenio, documentación sin servicio, etc.
+- El nombre del archivo debe coincidir con el `id` de la entrada: `data/apis/mi-api.json` contiene `"id": "mi-api"`.
+- Para promover una entrada: `git mv data/watchlist/<id>.json data/apis/<id>.json` y agrega su endpoint. Para devolverla al watchlist, el movimiento inverso.
 
 ## ✍️ Campos de una entrada
 
-Obligatorios en la base de datos: `id`, `name`, `url`, `category`, `description` y `endpoints` (puede ser `[]` para datasets/portales).
+Obligatorios: `id`, `name`, `url`, `category`, `description` y `endpoints` (puede ser `[]` para datasets/portales).
 
 Opcionales: `type`, `openapi`, `pricing`, `pricing_url`.
 
+En `data/watchlist/` además es obligatorio `reason`.
+
 - Los `id` (de API y de endpoint) deben ser únicos y en kebab-case: minúsculas, números y guiones.
 - `category` debe ser una clave existente en `config/categories.json`. Si ninguna calza, propón una categoría nueva en el PR.
-- Los campos `status`, `last_status_code`, `last_response_format`, `last_checked` y `last_error` de los endpoints los escribe `scripts/core/validate_apis.js`; no los edites a mano.
+- Los campos `status`, `last_status_code`, `last_response_format`, `last_checked` y `last_error` de los endpoints los escribe `scripts/core/validate_apis.js`; no los edites a mano (para entradas nuevas basta con `"status": "active"` si verificaste el endpoint).
 
 ## 📦 Formato de entrada
 
-### API en `apis-database.json`
+### `data/apis/<id>.json` (API)
 
 ```json
 {
@@ -63,7 +76,7 @@ Opcionales: `type`, `openapi`, `pricing`, `pricing_url`.
 }
 ```
 
-### Dataset o portal en `apis-database.json`
+### `data/apis/<id>.json` (dataset o portal)
 
 ```json
 {
@@ -77,7 +90,7 @@ Opcionales: `type`, `openapi`, `pricing`, `pricing_url`.
 }
 ```
 
-### Entrada en `watchlist.json`
+### `data/watchlist/<id>.json`
 
 ```json
 {
@@ -92,8 +105,6 @@ Opcionales: `type`, `openapi`, `pricing`, `pricing_url`.
 }
 ```
 
-`reason` es obligatorio en la watchlist.
-
 ### Valores permitidos
 
 | Campo | Valores |
@@ -105,15 +116,13 @@ Opcionales: `type`, `openapi`, `pricing`, `pricing_url`.
 | `type` | `api`, `dataset`, `portal` |
 | `status` | `active`, `stale`, `broken`, `offline`, `no_endpoint`, `endpoint_empty` |
 
-`status` inicial sugerido: `active` si lo verificaste tú, `broken`/`offline` si el endpoint está caído, `no_endpoint` si la entrada no tiene endpoints.
-
 ## 🔍 Antes de enviar el PR
 
 Verifica que:
 
 - ✅ El endpoint responda (2xx, o 401/403 si exige credenciales; también vale un redirect)
 - ✅ La documentación sea accesible públicamente
-- ✅ No esté duplicado en `apis-database.json` ni en `watchlist.json`
+- ✅ No esté duplicado en `data/apis/` ni en `data/watchlist/`
 - ✅ La descripción sea objetiva y sin marketing
 
 Health check de una sola entrada (sin escribir la base de datos):
@@ -122,31 +131,27 @@ Health check de una sola entrada (sin escribir la base de datos):
 pnpm validate --id=nombre-api
 ```
 
-Si quieres guardar el resultado en la base de datos:
-
-```bash
-pnpm validate --id=nombre-api --update
-```
+Evita correr `pnpm validate --update` en un PR: reescribe `last_checked` y `data/meta.json`, y ensucia el diff.
 
 ## 🤖 Scripts
 
 ```bash
 pnpm install
-pnpm validate:json   # estructura de database, watchlist, categorías y regiones
+pnpm validate:json   # estructura de las entradas, meta, categorías y regiones
 pnpm find:duplicates # IDs y URLs repetidas
 pnpm generate        # regenera README.md, dist/readme/ y AGENTS.md
-pnpm check           # todo lo anterior + verifica que los generados estén al día
+pnpm check           # validate:json + find:duplicates + generate
 pnpm lint            # ESLint
 ```
 
 Flujo típico:
 
-1. Edita `apis-database.json` o `watchlist.json`.
-2. Corre `pnpm validate:json` y `pnpm generate`.
-3. Commitea también `README.md` y `dist/readme/` regenerados: el CI falla si quedan desactualizados. `AGENTS.md` se regenera igual; commitéalo si cambió el árbol de archivos.
+1. Crea o edita `data/apis/<id>.json` o `data/watchlist/<id>.json`.
+2. Corre `pnpm validate:json` y `pnpm find:duplicates`.
+3. Si quieres previsualizar los listados, corre `pnpm generate`, pero **no commitees** `README.md`, `dist/readme/` ni `AGENTS.md`: el CI los regenera en `main` después del merge.
 4. Abre el PR con el enlace a la documentación del servicio.
 
-El CI (`.github/workflows/validate.yml`) valida la estructura JSON y que la documentación generada coincida con las fuentes.
+En PRs el CI valida la estructura JSON y los duplicados. Al mergear a `main`, un workflow corre `pnpm generate` y commitea los documentos actualizados. Si el repositorio tiene branch protection que impida al bot escribir en `main`, un maintainer debe regenerar y commitear los docs a mano.
 
 ## 📝 Criterios para una buena descripción
 

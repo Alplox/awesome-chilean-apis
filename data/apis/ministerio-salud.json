@@ -1,0 +1,23 @@
+{
+  "id": "ministerio-salud",
+  "name": "MINSAL - Ministerio de Salud",
+  "url": "https://www.minsal.cl",
+  "category": "health",
+  "type": "portal",
+  "description": "Sitio institucional del Ministerio de Salud: información epidemiológica, campañas y servicios de salud pública. Incluye el repositorio de datos de DEIS.",
+  "endpoints": [
+    {
+      "id": "minsal-deis-establecimientos-2025",
+      "name": "Base de Establecimientos de Salud 2025 (XLSX)",
+      "url": "https://repositoriodeis.minsal.cl/ContenidoSitioWeb2020/Establecimientos/Base%20de%20Establecimientos%202025.xlsx",
+      "method": "GET",
+      "auth": "none",
+      "format": "XML",
+      "description": "Registro de establecimientos de salud del país, año 2025 (XLSX, ~1 MB), desde el repositorio de datos de DEIS",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "XML",
+      "last_checked": "2026-12-13T22:42:15.124Z"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "nubox",
+  "name": "Nubox - API de Facturación y Gestión",
+  "url": "https://developers.nubox.com/",
+  "category": "business",
+  "pricing": "paid",
+  "description": "API REST de Nubox para emisión de documentos tributarios electrónicos, compras, boletas y recaudación, orientada a contadores y PYMES chilenas",
+  "endpoints": [
+    {
+      "id": "nubox-api",
+      "name": "API Pyme (producción)",
+      "url": "https://api.pyme.nubox.com/nbxpymapi-environment-pyme/v1",
+      "method": "GET",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "Base URL de producción de la API Pyme. Requiere token de autenticación",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:43:19.230Z"
+    },
+    {
+      "id": "nubox-ventas",
+      "name": "Documentos de Venta",
+      "url": "https://api.pyme.nubox.com/nbxpymapi-environment-pyme/v1/sales/",
+      "method": "GET",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "Listado y gestión de documentos de venta emitidos",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:43:20.823Z"
+    }
+  ]
+}

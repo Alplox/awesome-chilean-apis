@@ -1,0 +1,23 @@
+{
+  "id": "chipax",
+  "name": "Chipax - Automatización Financiera Pymes",
+  "url": "https://www.chipax.com/",
+  "category": "finance",
+  "pricing": "paid",
+  "description": "Software de automatización financiera para pymes: sincroniza bancos y SII, conciliación automática, reportes",
+  "endpoints": [
+    {
+      "id": "chipax-api",
+      "name": "Chipax API",
+      "url": "https://api.chipax.com/",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "API de datos financieros: movimientos bancarios, DTEs del SII, conciliación",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:42:18.469Z"
+    }
+  ]
+}

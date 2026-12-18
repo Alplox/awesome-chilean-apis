@@ -1,0 +1,36 @@
+{
+  "id": "laborum",
+  "name": "Laborum - API del buscador de empleos",
+  "url": "https://www.laborum.cl/",
+  "category": "business",
+  "description": "API interna del portal de empleos Laborum: filtros del buscador y total de avisos.",
+  "reason": "Cloudflare bloquea el acceso incluso desde un Firefox automatizado (\"Sorry, you have been blocked\"); requiere navegador humano.",
+  "endpoints": [
+    {
+      "id": "laborum-filtros",
+      "name": "Filtros del Buscador",
+      "url": "https://www.laborum.cl/api/avisos/filtersV2",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Opciones de filtros de búsqueda de avisos",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-14T03:36:56.583Z"
+    },
+    {
+      "id": "laborum-total-avisos",
+      "name": "Total de Avisos",
+      "url": "https://www.laborum.cl/api/avisos/total",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Conteo total de avisos publicados",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-14T03:36:56.583Z"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "finsin-ioc",
+  "name": "FINSIN - Feeds de IoC",
+  "url": "https://ioc.finsin.cl/",
+  "category": "security",
+  "type": "dataset",
+  "pricing": "free",
+  "description": "Feeds públicos de indicadores de compromiso extraídos del MISP de FINSIN: IPs, dominios, URLs y hashes, actualizados automáticamente. También publica reglas Suricata en /Output_FINSIN.rules",
+  "endpoints": [
+    {
+      "id": "finsin-ioc-ip",
+      "name": "IPs Maliciosas",
+      "url": "https://ioc.finsin.cl/Output_FINSIN_IP",
+      "method": "GET",
+      "auth": "none",
+      "format": "Other",
+      "description": "Listado de IPs maliciosas en texto plano, una por línea",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-18T18:36:43.074Z"
+    },
+    {
+      "id": "finsin-ioc-dominios",
+      "name": "Dominios Maliciosos",
+      "url": "https://ioc.finsin.cl/Output_FINSIN_Domain",
+      "method": "GET",
+      "auth": "none",
+      "format": "Other",
+      "description": "Listado de dominios maliciosos en texto plano",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-18T18:36:44.130Z"
+    },
+    {
+      "id": "finsin-ioc-urls",
+      "name": "URLs Maliciosas",
+      "url": "https://ioc.finsin.cl/Output_FINSIN_URL",
+      "method": "GET",
+      "auth": "none",
+      "format": "Other",
+      "description": "Listado de URLs maliciosas en texto plano",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-18T18:36:46.556Z"
+    },
+    {
+      "id": "finsin-ioc-md5",
+      "name": "Hashes MD5",
+      "url": "https://ioc.finsin.cl/Output_FINSIN_MD5",
+      "method": "GET",
+      "auth": "none",
+      "format": "Other",
+      "description": "Hashes MD5 de archivos maliciosos",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-18T18:36:47.695Z"
+    },
+    {
+      "id": "finsin-ioc-sha1",
+      "name": "Hashes SHA1",
+      "url": "https://ioc.finsin.cl/Output_FINSIN_SHA1",
+      "method": "GET",
+      "auth": "none",
+      "format": "Other",
+      "description": "Hashes SHA1 de archivos maliciosos",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-18T18:36:50.129Z"
+    },
+    {
+      "id": "finsin-ioc-sha256",
+      "name": "Hashes SHA256",
+      "url": "https://ioc.finsin.cl/Output_FINSIN_SHA256",
+      "method": "GET",
+      "auth": "none",
+      "format": "Other",
+      "description": "Hashes SHA256 de archivos maliciosos",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-18T18:36:52.792Z"
+    }
+  ]
+}

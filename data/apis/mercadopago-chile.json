@@ -1,0 +1,23 @@
+{
+  "id": "mercadopago-chile",
+  "name": "Mercado Pago Chile - API de Pagos",
+  "url": "https://www.mercadopago.cl/developers/es",
+  "category": "business",
+  "pricing": "freemium",
+  "description": "API de pagos para Chile: Checkout API, pagos recurrentes, Checkout Pro. Base URL: api.mercadopago.com",
+  "endpoints": [
+    {
+      "id": "mercadopago-api",
+      "name": "Mercado Pago API",
+      "url": "https://api.mercadopago.com/v1/payments",
+      "method": "POST",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "API de pagos: creación de pagos, consultas, reembolsos. Autenticación vía Access Token",
+      "status": "active",
+      "last_status_code": 405,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-12T21:42:11.542Z"
+    }
+  ]
+}

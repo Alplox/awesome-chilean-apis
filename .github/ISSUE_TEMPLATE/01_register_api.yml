@@ -1,5 +1,5 @@
 name: 📡 Registrar nueva API
-description: Sugiere una API chilena que no esté en el directorio
+description: Sugiere una API, dataset o portal de datos de Chile que no esté en el directorio
 labels: [new-api]
 body:
   - type: input
@@ -38,6 +38,7 @@ body:
         - utilities
         - notifications
         - community
+        - security
     validations:
       required: true
 

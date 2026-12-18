@@ -1,0 +1,24 @@
+{
+  "id": "roison-cl",
+  "name": "api.roison.cl",
+  "url": "https://api.roison.cl",
+  "category": "business",
+  "description": "API REST que entrega feriados chilenos (incluye regionales) en formato JSON",
+  "reason": "Endpoint caído (devuelve HTML 404 desde agosto 2026). Antes retornaba datos correctos",
+  "endpoints": [
+    {
+      "id": "roison-cl-api",
+      "name": "Feriados chilenos",
+      "url": "https://api.roison.cl/feriados",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Feriados chilenos con regionales",
+      "status": "broken",
+      "last_checked": "2026-09-02T00:00:00.000Z",
+      "last_status_code": 404,
+      "last_response_format": "error",
+      "last_error": "HTTP 404 (returns HTML Page Not Found)"
+    }
+  ]
+}

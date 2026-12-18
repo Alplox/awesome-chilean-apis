@@ -1,0 +1,36 @@
+{
+  "id": "ide-chile",
+  "name": "IDE Chile - Infraestructura de Datos Geoespaciales",
+  "url": "https://www.ide.cl",
+  "category": "maps",
+  "pricing": "free",
+  "description": "Portal institucional de la Infraestructura de Datos Geoespaciales de Chile. El catálogo y visor viven en Geoportal, con servicios OGC y ArcGIS de organismos del Estado. Sin autenticación",
+  "endpoints": [
+    {
+      "id": "ide-csw-getcapabilities",
+      "name": "Catálogo CSW GetCapabilities",
+      "url": "https://geoportal.cl/csw?SERVICE=CSW&REQUEST=GetCapabilities",
+      "method": "GET",
+      "auth": "none",
+      "format": "XML",
+      "description": "Servicio OGC CSW del Catálogo Nacional de Información Geoespacial (pycsw). Responde XML con las operaciones GetCapabilities, GetRecords y GetRecordById",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "XML",
+      "last_checked": "2026-12-12T21:42:49.527Z"
+    },
+    {
+      "id": "ide-ciclovias-featureserver",
+      "name": "Capa Ciclovías (FeatureServer)",
+      "url": "https://services6.arcgis.com/feQ9HId8vmgonvvD/ArcGIS/rest/services/CICLOV_validVisor_WFL1/FeatureServer?f=pjson",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Capa de ejemplo del Catálogo Nacional de Información Geoespacial (ciclovías SECTRA). Metadata del FeatureServer en JSON",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:42:50.053Z"
+    }
+  ]
+}

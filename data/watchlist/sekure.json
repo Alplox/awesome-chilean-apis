@@ -1,0 +1,9 @@
+{
+  "id": "sekure",
+  "name": "Sekure - API de Seguros",
+  "url": "https://skr.developer.azure-api.net/",
+  "category": "business",
+  "description": "APIs para cotizar y confirmar seguros de más de 12 compañías en Chile e identificar al cliente.",
+  "reason": "Portal Azure API Management con suscripción; no hay endpoint público sin credenciales.",
+  "endpoints": []
+}

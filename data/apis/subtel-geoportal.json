@@ -1,0 +1,36 @@
+{
+  "id": "subtel-geoportal",
+  "name": "SUBTEL - Servicios Geoespaciales",
+  "url": "https://licancabur.subtel.gob.cl/portal",
+  "category": "maps",
+  "pricing": "free",
+  "description": "Portal ArcGIS REST de la Subsecretaría de Telecomunicaciones con información geoespacial de infraestructura y cobertura de telecomunicaciones en Chile",
+  "endpoints": [
+    {
+      "id": "subtel-portal-info",
+      "name": "Información del Portal",
+      "url": "https://licancabur.subtel.gob.cl/portal/sharing/rest/portals/self?f=json",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Metadatos del portal ArcGIS (nombre, organización, servicios publicados)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:43:22.166Z"
+    },
+    {
+      "id": "subtel-search",
+      "name": "Búsqueda de Contenidos",
+      "url": "https://licancabur.subtel.gob.cl/portal/sharing/rest/search?q=*&f=json",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Búsqueda de capas, mapas y servicios publicados en el portal",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:43:23.800Z"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "banco-chile-api-store",
+  "name": "Banco de Chile - API Store",
+  "url": "https://sitiospublicos.bancochile.cl/api-store",
+  "category": "finance",
+  "pricing": "paid",
+  "description": "APIs del Banco de Chile: abonos en línea, saldos y movimientos. Transferencias 24/7 a otros bancos",
+  "endpoints": [
+    {
+      "id": "banco-chile-abonos",
+      "name": "API Abonos en Línea",
+      "url": "https://sitiospublicos.bancochile.cl/api-store/abono-en-linea",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "HTML",
+      "description": "Transferencias electrónicas automáticas desde cuentas de la empresa hacia clientes",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "HTML",
+      "last_checked": "2026-12-12T21:42:12.377Z"
+    }
+  ]
+}

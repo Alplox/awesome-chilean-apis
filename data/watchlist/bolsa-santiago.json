@@ -1,0 +1,9 @@
+{
+  "id": "bolsa-santiago",
+  "name": "Bolsa de Santiago - API para Developers",
+  "url": "https://www.bolsadesantiago.com/",
+  "category": "finance",
+  "description": "APIs de la Bolsa de Santiago para acceder a datos del mercado chileno: cotizaciones, indicadores y valores financieros",
+  "reason": "No hay endpoint público documentado. La API interna requiere credenciales de broker. SDK community en GitHub (LautaroParada/bolsa-santiago) pero sin acceso público",
+  "endpoints": []
+}

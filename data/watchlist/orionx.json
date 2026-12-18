@@ -1,0 +1,24 @@
+{
+  "id": "orionx",
+  "name": "OrionX - Exchange de Activos Digitales",
+  "url": "https://docs.orionx.com",
+  "category": "finance",
+  "description": "Exchange chileno de criptomonedas con API GraphQL documentada para trading y pagos.",
+  "reason": "El host GraphQL api2.orionx.com no resuelve DNS desde la red de verificación; la documentación existe en docs.orionx.com.",
+  "endpoints": [
+    {
+      "id": "orionx-graphql",
+      "name": "API GraphQL",
+      "url": "https://api2.orionx.com/graphql",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Endpoint GraphQL del exchange",
+      "status": "offline",
+      "last_status_code": 0,
+      "last_response_format": "error",
+      "last_checked": "2026-12-12T21:10:55.618Z",
+      "last_error": "getaddrinfo ENOTFOUND"
+    }
+  ]
+}

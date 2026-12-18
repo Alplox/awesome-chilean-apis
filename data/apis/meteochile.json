@@ -1,0 +1,10 @@
+{
+  "id": "meteochile",
+  "name": "Dirección Meteorológica de Chile",
+  "url": "https://www.meteochile.gob.cl",
+  "category": "weather",
+  "type": "portal",
+  "description": "Portal de la Dirección Meteorológica de Chile: pronósticos, estaciones meteorológicas y alertas climáticas.",
+  "reason": "Sin endpoint API público verificado",
+  "endpoints": []
+}

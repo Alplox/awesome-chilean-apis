@@ -1,0 +1,24 @@
+{
+  "id": "cryptomkt",
+  "name": "CryptoMKT - Exchange de Criptomonedas",
+  "url": "https://api.exchange.cryptomkt.com",
+  "category": "finance",
+  "description": "Exchange chileno de criptomonedas con API REST pública de mercado y trading.",
+  "reason": "El host de la API (api.exchange.cryptomkt.com) no resuelve DNS desde la red de verificación; api.cryptomkt.com solo redirige ahí. Re-chequear cuando el DNS esté disponible.",
+  "endpoints": [
+    {
+      "id": "cryptomkt-api",
+      "name": "API REST",
+      "url": "https://api.exchange.cryptomkt.com",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "API pública de mercado y trading del exchange",
+      "status": "offline",
+      "last_status_code": 0,
+      "last_response_format": "error",
+      "last_checked": "2026-12-12T21:10:55.618Z",
+      "last_error": "getaddrinfo ENOTFOUND"
+    }
+  ]
+}

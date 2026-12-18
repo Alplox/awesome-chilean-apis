@@ -1,0 +1,23 @@
+{
+  "id": "feriados-cl-netlify",
+  "name": "Feriados Chile",
+  "url": "https://feriados-cl.netlify.app",
+  "category": "government",
+  "description": "API de feriados oficiales para Chile con datos actualizados",
+  "endpoints": [
+    {
+      "id": "feriados-cl-api",
+      "name": "API de Feriados",
+      "url": "https://feriados-cl.netlify.app/holidays/2026",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Feriados oficiales de Chile años 2026-2027",
+      "status": "broken",
+      "last_checked": "2026-12-12T21:38:55.524Z",
+      "last_status_code": 404,
+      "last_response_format": "empty",
+      "last_error": "HTTP 404"
+    }
+  ]
+}

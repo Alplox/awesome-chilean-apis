@@ -1,0 +1,50 @@
+{
+  "id": "claveunica",
+  "name": "ClaveÚnica - Identidad Digital del Estado",
+  "url": "https://accounts.claveunica.gob.cl",
+  "category": "government",
+  "pricing": "free",
+  "description": "Proveedor de identidad digital OpenID Connect / OAuth 2.0 del Estado chileno para autenticar ciudadanos en servicios públicos y privados",
+  "endpoints": [
+    {
+      "id": "claveunica-authorize",
+      "name": "Autorización OIDC",
+      "url": "https://accounts.claveunica.gob.cl/openid/authorize",
+      "method": "GET",
+      "auth": "oauth",
+      "format": "HTML",
+      "description": "Inicio del flujo de autorización. Requiere client_id, response_type=code, scope y redirect_uri; redirige al login de ClaveÚnica",
+      "status": "active",
+      "last_status_code": 302,
+      "last_response_format": "redirect",
+      "last_checked": "2026-12-12T21:42:59.997Z",
+      "last_error": "HTTP 302"
+    },
+    {
+      "id": "claveunica-token",
+      "name": "Token OIDC",
+      "url": "https://accounts.claveunica.gob.cl/openid/token",
+      "method": "POST",
+      "auth": "oauth",
+      "format": "JSON",
+      "description": "Canjea el authorization code por access_token e id_token",
+      "status": "active",
+      "last_status_code": 405,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-12T21:43:01.469Z"
+    },
+    {
+      "id": "claveunica-userinfo",
+      "name": "Información del Usuario",
+      "url": "https://accounts.claveunica.gob.cl/openid/userinfo",
+      "method": "GET",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "Datos del usuario autenticado (RUN, nombre, correo) a partir del access token obtenido en /openid/token",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:43:03.481Z"
+    }
+  ]
+}

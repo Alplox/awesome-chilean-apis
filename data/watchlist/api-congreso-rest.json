@@ -1,0 +1,9 @@
+{
+  "id": "api-congreso-rest",
+  "name": "API REST del Congreso",
+  "url": "https://congresorest.appspot.com/",
+  "category": "government",
+  "description": "Servicio open source y gratuito que mapea el contenido generado por el Congreso Nacional de Chile para que desarrolladores construyan aplicaciones",
+  "reason": "Endpoint congresorest.appspot.com devuelve HTTP 500. El servicio parece discontinuado en Google App Engine",
+  "endpoints": []
+}

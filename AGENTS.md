@@ -24,6 +24,10 @@ Directorio curado de APIs chilenas públicas y privadas, con endpoints verificad
 ├── config  ← Configuración y datos de referencia
 │   ├── categories.json  ← Definición de categorías con slugs
 │   └── regions.json  ← Regiones de Chile
+├── data  ← Fuente de datos (una entrada por archivo)
+│   ├── apis  ← 159 entradas (una por archivo)
+│   ├── watchlist  ← 35 entradas (una por archivo)
+│   └── meta.json  ← Metadatos globales (last_updated)
 ├── dist  ← Artefactos generados (no editar a mano)
 │   └── readme  ← Documentación extendida del README
 │       ├── categories  ← Listados completos por categoría
@@ -58,28 +62,26 @@ Directorio curado de APIs chilenas públicas y privadas, con endpoints verificad
 │       └── validate-json.js  ← Valida estructura JSON (CI)
 ├── .nvmrc
 ├── AGENTS.md  ← Este archivo (auto-generado)
-├── apis-database.json  ← Base de datos central de APIs (NO EDITABLE MANUALMENTE)
 ├── CODE_OF_CONDUCT.md  ← Código de conducta
 ├── CONTRIBUTING.md  ← Guía de contribución
 ├── eslint.config.js  ← Configuración ESLint
 ├── LICENSE
 ├── package.json  ← Dependencias y scripts
 ├── README.md  ← Generado por scripts/core/generate.js
-├── scripts-readme.md  ← Documentación de los scripts
-└── watchlist.json  ← Entradas pendientes sin nada válido verificado
+└── scripts-readme.md  ← Documentación de los scripts
 
 ```
 
 ## 🔄 Flujo de datos
 
 ```
-humano/PR edita apis-database.json o watchlist.json
+humano/PR edita data/apis/<id>.json o data/watchlist/<id>.json
         │
         ▼
 pnpm validate:json ──► valida estructura de todos los JSON
         │
         ▼
-pnpm validate ───────► health checks HTTP; actualiza status/last_checked en la DB
+pnpm validate ───────► health checks HTTP; actualiza status/last_checked en data/apis/
         │
         ▼
 pnpm generate ───────► regenera README.md, listados, watchlist.md y este archivo (AGENTS.md)
@@ -92,12 +94,12 @@ pnpm generate ───────► regenera README.md, listados, watchlist.m
 
 | Comando | Descripción |
 |---------|-------------|
-| `pnpm generate` | Regenera README.md, los listados por categoría en `dist/readme/categories/`, el listado del watchlist en `dist/readme/watchlist.md` y AGENTS.md desde `apis-database.json` + `watchlist.json` + `config/categories.json` |
+| `pnpm generate` | Regenera README.md, los listados por categoría en `dist/readme/categories/`, el listado del watchlist en `dist/readme/watchlist.md` y AGENTS.md desde `data/apis/` + `data/watchlist/` + `config/categories.json` |
 | `pnpm validate` | Health checks de los endpoints; con `--update` persiste resultados en la DB |
 | `pnpm validate:json` | Valida estructura de database + watchlist + categorías + regiones. Exit 1 si hay errores |
 | `pnpm find:duplicates` | Detecta IDs/URLs duplicados en database y watchlist (y cruces entre ambos). Exit 1 si encuentra |
 | `pnpm lint` | ESLint |
-| `pnpm check` | `validate:json` + `find:duplicates` + `generate` + `git diff --exit-code README.md dist/readme` |
+| `pnpm check` | `validate:json` + `find:duplicates` + `generate` (los documentos generados se commitean en main) |
 
 ### Flags de `pnpm validate`
 
@@ -108,19 +110,19 @@ pnpm generate ───────► regenera README.md, listados, watchlist.m
 --type=<t>        filtra por tipo de entrada (api, dataset, portal)
 --limit=<n>       valida solo las primeras N APIs
 --missing-date    solo endpoints sin last_checked
---update          escribe los resultados en apis-database.json
+--update          escribe los resultados en data/apis/
 ```
 
-## 📝 Cómo agregar una API (base de datos)
+## 📝 Cómo agregar una entrada (data/apis)
 
-1. Agrega la entrada en `apis-database.json` dentro del array `"apis"`
+1. Crea `data/apis/<id>.json` con una sola entrada (el nombre del archivo debe coincidir con su `id`)
 2. Ejecuta `pnpm validate:json` para verificar la estructura
 3. Ejecuta `pnpm generate` para regenerar README
 
-Usa esta vía cuando la API tenga **al menos un endpoint verificado** (que responda o exija credenciales).
-Si no hay endpoints comprobables, usa el watchlist (ver sección siguiente).
+Usa esta vía cuando la entrada tenga **algo consumible verificado**: una API con al menos un endpoint que responda o exija credenciales, o un dataset/portal con sitio público (aunque no tenga endpoint de API).
+Si no hay nada comprobable, usa el watchlist (ver sección siguiente).
 
-### Formato de entrada en apis-database.json
+### Formato de entrada en data/apis/<id>.json
 
 ```json
 {
@@ -172,12 +174,12 @@ Si no hay endpoints comprobables, usa el watchlist (ver sección siguiente).
 
 ## 🗂️ Cómo proponer una entrada (watchlist)
 
-Usa `watchlist.json` cuando el recurso **no tenga nada consumible verificado**: endpoints caídos,
+Usa `data/watchlist/` cuando el recurso **no tenga nada consumible verificado**: endpoints caídos,
 acceso solo por registro/correo/convenio, documentación sin servicio, etc. Los datasets y portales
-con sitio público viven en `apis-database.json` con su `type`, aunque no tengan endpoint de API.
+con sitio público viven en `data/apis/` con su `type`, aunque no tengan endpoint de API.
 El watchlist se publica en `dist/readme/watchlist.md` agrupado por `type`.
 
-### Formato de entrada en watchlist.json
+### Formato de entrada en data/watchlist/<id>.json
 
 ```json
 {
@@ -193,8 +195,8 @@ El watchlist se publica en `dist/readme/watchlist.md` agrupado por `type`.
 
 - El campo `reason` es **obligatorio** y debe explicar qué falta para promocionarla.
 - El campo opcional `type` distingue la forma de acceso: `api` (default), `dataset` (archivos descargables) o `portal` (catálogo HTML). No reemplaza a `category`, que sigue siendo el eje temático.
-- Cuando exista un endpoint verificado, mueve la entrada a `apis-database.json` y elimínala del watchlist.
-- `pnpm find:duplicates` detecta entradas presentes en ambos archivos a la vez.
+- Cuando exista un endpoint verificado, mueve el archivo con `git mv data/watchlist/<id>.json data/apis/<id>.json`.
+- `pnpm find:duplicates` detecta entradas presentes en ambos directorios a la vez.
 
 ## 🏷️ Categorías disponibles
 

@@ -1,0 +1,25 @@
+{
+  "id": "impish-api",
+  "name": "Impish API - Vigencia Documento Identidad",
+  "url": "https://impishapi.com/vigencia-documento-identidad/",
+  "openapi": "https://impishapi.com/assets/downloads/regcivil.yml",
+  "category": "business",
+  "pricing": "freemium",
+  "description": "API SaaS para consultar vigencia de cédula de identidad o pasaporte chileno. Conexión directa con Registro Civil. CLP$5 por consulta, 10 gratis/hora",
+  "endpoints": [
+    {
+      "id": "impish-vigencia",
+      "name": "Vigencia Documento Identidad",
+      "url": "https://regcivil.impish.top/query",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Vigencia de cedula/pasaporte via POST (run + tipo y numero de documento). Key por correo; tier gratuito limita 10 req/hora por IP. Verificado manualmente: POST sin key devuelve 400 INVALID_PARAM",
+      "status": "active",
+      "last_status_code": 404,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:41:42.684Z",
+      "last_error": "HTTP 404 (auth required)"
+    }
+  ]
+}

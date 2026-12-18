@@ -1,0 +1,48 @@
+{
+  "id": "buda",
+  "name": "Buda.com",
+  "url": "https://api.buda.com/#la-api-de-buda-com",
+  "category": "finance",
+  "description": "API REST del exchange de criptomonedas Buda.com, con órdenes, abonos e información del mercado en tiempo real",
+  "endpoints": [
+    {
+      "id": "buda-llamadas-publicas-mercados",
+      "name": "Buda API Llamadas Públicas - Mercados",
+      "url": "https://www.buda.com/api/v2/markets",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Endpoint público que devuelve la lista de todos los mercados disponibles en Buda, junto con la configuración de cada uno",
+      "status": "active",
+      "last_checked": "2026-12-12T21:39:10.957Z",
+      "last_status_code": 200,
+      "last_response_format": "JSON"
+    },
+    {
+      "id": "buda-llamadas-publicas-tickers",
+      "name": "Buda API Llamadas Públicas - Tickers",
+      "url": "https://www.buda.com/api/v2/tickers",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Entrega la varianción del precio en el último día y en la última semana, junto con el precio de la última transacción (last_price) para cada mercado",
+      "status": "active",
+      "last_checked": "2026-12-12T21:39:13.017Z",
+      "last_status_code": 200,
+      "last_response_format": "JSON"
+    },
+    {
+      "id": "buda-llamadas-privadas",
+      "name": "Buda API Llamadas Privadas",
+      "url": "https://www.buda.com/api/",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "XML",
+      "description": "Las llamadas privadas consisten en endpoints que acceden a información privada del usuario que las invocan, les permiten crear o cancelar órdenes o les permiten abonar o retirar dinero hacia o desde el exchange",
+      "status": "active",
+      "last_checked": "2026-12-12T21:39:14.217Z",
+      "last_status_code": 403,
+      "last_response_format": "auth_required"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "alienvault-otx",
+  "name": "AlienVault OTX - Open Threat Exchange",
+  "url": "https://otx.alienvault.com/api",
+  "category": "security",
+  "description": "Plataforma comunitaria de threat intelligence: pulses con indicadores (IP, dominios, URLs, hashes), actores, malware y metadato targeted_countries",
+  "reason": "La API exige API key (403 sin credenciales) y no se pudo confirmar un filtro por país del lado del servidor; el filtro por Chile sería del lado del cliente sobre targeted_countries",
+  "endpoints": []
+}

@@ -1,5 +1,5 @@
-import { readFileSync } from 'node:fs';
-import { join, dirname } from 'node:path';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   ALLOWED_STATUSES,
@@ -9,6 +9,9 @@ import {
   ALLOWED_RESPONSE_FORMATS,
   ALLOWED_PRICING,
   ALLOWED_TYPES,
+  APIS_DIR,
+  WATCHLIST_DIR,
+  META_PATH,
   readJson,
 } from '../../lib/api-utils.js';
 
@@ -139,6 +142,10 @@ function validateEndpoint(ep, epPath) {
     }
   }
 
+  if (ep.last_checked !== undefined && (typeof ep.last_checked !== 'string' || Number.isNaN(Date.parse(ep.last_checked)))) {
+    error(`${epPath}.last_checked`, 'Must be an ISO date string');
+  }
+
   if (ep.verified !== undefined) {
     warn(`${epPath}.verified`, 'Field "verified" is deprecated. Use last_status_code + last_response_format instead');
   }
@@ -181,48 +188,49 @@ function validateApiCommon(api, apiPath) {
 }
 
 /**
- * Valida la estructura completa de `apis-database.json`:
- * metadatos globales, APIs y sus endpoints.
+ * Carga las entradas de un directorio (una por archivo JSON), reportando
+ * archivos ilegibles sin detener el resto de la validación.
+ *
+ * @param {string} dir Directorio relativo a la raíz.
+ * @returns {{ filePath: string, entry: any }[]} Entradas con su ruta.
  */
-function validateDatabase() {
-  console.log('\n📦 Validating apis-database.json...\n');
-
-  /** @type {any} */
-  let data;
-  try {
-    data = JSON.parse(readFileSync(join(ROOT, 'apis-database.json'), 'utf-8'));
-  } catch (e) {
-    error('apis-database.json', `Cannot parse: ${/** @type {Error} */(e).message}`);
-    return;
+function loadEntryFiles(dir) {
+  const fullPath = join(ROOT, dir);
+  if (!existsSync(fullPath)) {
+    error(dir, 'Directory not found');
+    return [];
   }
 
-  if (!data.last_updated || typeof data.last_updated !== 'string') {
-    error('last_updated', 'Must be a non-empty ISO date string');
-  }
-
-  if (typeof data.total_endpoints !== 'number' || data.total_endpoints < 0) {
-    error('total_endpoints', 'Must be a non-negative number');
-  }
-
-  if (!Array.isArray(data.apis)) {
-    error('apis', 'Must be an array');
-    return;
-  }
-
-  if (typeof data.total_endpoints === 'number') {
-    const actual = data.apis.reduce((sum, api) => sum + (Array.isArray(api?.endpoints) ? api.endpoints.length : 0), 0);
-    if (actual !== data.total_endpoints) {
-      warn('total_endpoints', `Declared ${data.total_endpoints} but endpoints add up to ${actual}; run pnpm validate --update`);
+  const entries = [];
+  for (const name of readdirSync(fullPath).filter((n) => n.endsWith('.json')).sort()) {
+    const filePath = `${dir}/${name}`;
+    try {
+      entries.push({ filePath, entry: JSON.parse(readFileSync(join(fullPath, name), 'utf-8')) });
+    } catch (e) {
+      error(filePath, `Cannot parse: ${/** @type {Error} */(e).message}`);
     }
   }
+  return entries;
+}
 
+/**
+ * Valida la estructura de cada entrada en `data/apis/`:
+ * campos comunes, endpoints y metadatos por endpoint.
+ */
+function validateDatabase() {
+  console.log('\n📦 Validating data/apis/...\n');
+
+  const files = loadEntryFiles(APIS_DIR);
   const ids = new Set();
 
-  for (let i = 0; i < data.apis.length; i++) {
-    const api = data.apis[i];
-    const apiPath = `apis[${i}]`;
+  for (const { filePath, entry: api } of files) {
+    const apiPath = filePath;
 
     if (!validateApiCommon(api, apiPath)) continue;
+
+    if (basename(filePath, '.json') !== api.id) {
+      error(filePath, `File name must match the entry ID "${api.id}"`);
+    }
 
     if (ids.has(api.id)) error(`${apiPath}.id`, `Duplicate ID: ${api.id}`);
     ids.add(api.id);
@@ -264,41 +272,30 @@ function validateDatabase() {
     }
 
     if ((api.type || 'api') === 'api' && api.endpoints.length === 0) {
-      warn(`${apiPath}.endpoints`, 'API entry without endpoints; consider moving it to watchlist.json');
+      warn(`${apiPath}.endpoints`, 'API entry without endpoints; consider moving it to data/watchlist/');
     }
   }
 }
 
 /**
- * Valida `watchlist.json`: mismo esquema base que la base de datos pero
+ * Valida `data/watchlist/`: mismo esquema base que la base de datos pero
  * más permisivo (sin endpoints verificados, sin pricing ni status obligatorios,
  * y con campo `reason` requerido).
  */
 function validateWatchlist() {
-  console.log('\n📦 Validating watchlist.json...\n');
+  console.log('\n📦 Validating data/watchlist/...\n');
 
-  /** @type {any} */
-  let data;
-  try {
-    data = JSON.parse(readFileSync(join(ROOT, 'watchlist.json'), 'utf-8'));
-  } catch (e) {
-    error('watchlist.json', `Cannot parse: ${/** @type {Error} */(e).message}`);
-    return;
-  }
-
-  const apis = Array.isArray(data) ? data : data.apis;
-  if (!Array.isArray(apis)) {
-    error('watchlist', 'Must be an array (or an object with an "apis" array)');
-    return;
-  }
-
+  const files = loadEntryFiles(WATCHLIST_DIR);
   const ids = new Set();
 
-  for (let i = 0; i < apis.length; i++) {
-    const api = apis[i];
-    const apiPath = `watchlist[${i}]`;
+  for (const { filePath, entry: api } of files) {
+    const apiPath = filePath;
 
     if (!validateApiCommon(api, apiPath)) continue;
+
+    if (basename(filePath, '.json') !== api.id) {
+      error(filePath, `File name must match the entry ID "${api.id}"`);
+    }
 
     if (ids.has(api.id)) error(`${apiPath}.id`, `Duplicate ID: ${api.id}`);
     ids.add(api.id);
@@ -316,6 +313,24 @@ function validateWatchlist() {
     for (let j = 0; j < api.endpoints.length; j++) {
       validateEndpoint(api.endpoints[j], `${apiPath}.endpoints[${j}]`);
     }
+  }
+}
+
+/** Valida `data/meta.json` (metadatos globales de la base de datos). */
+function validateMeta() {
+  console.log('📦 Validating data/meta.json...\n');
+  let data;
+  try {
+    data = JSON.parse(readFileSync(join(ROOT, META_PATH), 'utf-8'));
+  } catch (e) {
+    error(META_PATH, `Cannot parse: ${/** @type {Error} */(e).message}`);
+    return;
+  }
+
+  if (!data.last_updated || typeof data.last_updated !== 'string') {
+    error(`${META_PATH}.last_updated`, 'Must be a non-empty ISO date string');
+  } else if (Number.isNaN(Date.parse(data.last_updated))) {
+    error(`${META_PATH}.last_updated`, `Invalid date: ${data.last_updated}`);
   }
 }
 
@@ -352,6 +367,7 @@ function validateRegions() {
 
 // --- Entry point ---
 
+validateMeta();
 validateDatabase();
 validateWatchlist();
 validateCategories();

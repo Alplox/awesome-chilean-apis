@@ -1,0 +1,52 @@
+{
+  "id": "apipyme",
+  "name": "ApiPyme - API SII Chile",
+  "url": "https://apipyme.cl/",
+  "category": "finance",
+  "pricing": "paid",
+  "description": "API REST: Registro de Compras, Ventas, F29 y honorarios del SII. Datos actualizados cada 2 horas",
+  "endpoints": [
+    {
+      "id": "apipyme-ventas",
+      "name": "Consulta Ventas",
+      "url": "https://apipyme.cl/api/v1/ventas/{periodo}",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Descarga del libro de ventas del SII con detalle de documentos tributarios",
+      "status": "active",
+      "last_status_code": 301,
+      "last_response_format": "redirect",
+      "last_checked": "2026-12-12T21:42:13.684Z",
+      "last_error": "HTTP 301"
+    },
+    {
+      "id": "apipyme-compras",
+      "name": "Consulta Compras",
+      "url": "https://apipyme.cl/api/v1/compras/{periodo}",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Documentos recibidos consolidados para integración contable",
+      "status": "active",
+      "last_status_code": 301,
+      "last_response_format": "redirect",
+      "last_checked": "2026-12-12T21:42:15.226Z",
+      "last_error": "HTTP 301"
+    },
+    {
+      "id": "apipyme-f29",
+      "name": "Formulario 29",
+      "url": "https://apipyme.cl/api/v1/f29/{periodo}",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Datos del F29 declarado: IVA débito, crédito, ventas y compras afectas",
+      "status": "active",
+      "last_status_code": 301,
+      "last_response_format": "redirect",
+      "last_checked": "2026-12-12T21:42:17.237Z",
+      "last_error": "HTTP 301"
+    }
+  ]
+}

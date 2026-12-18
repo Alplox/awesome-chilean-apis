@@ -1,0 +1,10 @@
+{
+  "id": "shoa",
+  "name": "SHOA - Servicio Hidrográfico y Oceanográfico",
+  "url": "https://www.shoa.cl",
+  "category": "environment",
+  "type": "portal",
+  "description": "Sitio del Servicio Hidrográfico y Oceanográfico de la Armada: pronósticos de mareas, nivel del mar y datos oceanográficos.",
+  "reason": "Los datos se publican en páginas HTML y publicaciones; no hay API REST documentada.",
+  "endpoints": []
+}

@@ -1,0 +1,10 @@
+{
+  "id": "pjud",
+  "name": "Poder Judicial - Consulta de Causas",
+  "url": "https://www.pjud.cl",
+  "category": "government",
+  "type": "portal",
+  "description": "Consulta pública de causas judiciales de Chile en el sitio del Poder Judicial.",
+  "reason": "Sin API oficial documentada; la consulta web exige captcha. Las APIs de terceros (Nexulex, Khipu) son comerciales.",
+  "endpoints": []
+}

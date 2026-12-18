@@ -6,7 +6,7 @@ body:
     id: api_id
     attributes:
       label: ID de la API
-      description: El identificador en apis-database.json (campo "id")
+      description: El identificador de la entrada (campo "id" en data/apis/<id>.json o data/watchlist/<id>.json)
       placeholder: ej. nombre-api
     validations:
       required: true

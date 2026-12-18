@@ -43,9 +43,43 @@ jobs:
       - name: Generate README
         run: pnpm generate
 
-      - name: Check generated docs are up-to-date
-        run: git diff --exit-code README.md dist/readme
-
       - name: Validate endpoints
         run: pnpm validate -- --automatic
         continue-on-error: true
+
+  # En main los documentos generados se producen después del merge:
+  # los PRs solo editan data/ y nunca compiten por README.md o dist/readme/.
+  regenerate:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Generate docs
+        run: pnpm generate
+
+      - name: Commit generated docs
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Generated docs already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md dist/readme AGENTS.md
+          git commit -m "chore: regenerate docs [skip ci]"
+          git push

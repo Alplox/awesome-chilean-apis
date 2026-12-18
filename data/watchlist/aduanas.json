@@ -1,0 +1,9 @@
+{
+  "id": "aduanas",
+  "name": "Servicio Nacional de Aduanas",
+  "url": "https://www.aduana.cl",
+  "category": "government",
+  "description": "Servicios web de Aduanas para declaraciones y trámites de comercio exterior (SICEX/DIPS).",
+  "reason": "Los web services SOAP requieren certificado digital y autorización; no hay endpoints públicos GET documentados.",
+  "endpoints": []
+}

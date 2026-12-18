@@ -1,0 +1,89 @@
+{
+  "id": "feriados-io",
+  "name": "feriados.io - Motor de Calendario Operativo LATAM",
+  "url": "https://feriados.io/docs",
+  "category": "business",
+  "pricing": "freemium",
+  "pricing_url": "https://feriados.io/pricing",
+  "description": "API REST con feriados, días hábiles y calendarios personalizados para 11 países LATAM. Plan Free: 1,000 req/mes. Para Chile: feriados civiles, religiosos y regionales",
+  "endpoints": [
+    {
+      "id": "feriados-io-countries",
+      "name": "Países Soportados",
+      "url": "https://api.feriados.io/v1/countries",
+      "method": "GET",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "Lista los países soportados con sus códigos ISO y nombres",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:40:49.014Z"
+    },
+    {
+      "id": "feriados-io-holidays",
+      "name": "Feriados por Año",
+      "url": "https://api.feriados.io/v1/CL/holidays/{year}",
+      "method": "GET",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "Retorna los feriados de Chile para un año específico (incluye regionales)",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:40:50.917Z"
+    },
+    {
+      "id": "feriados-io-is-business-day",
+      "name": "Validar Día Hábil",
+      "url": "https://api.feriados.io/v1/CL/is-business-day/{date}",
+      "method": "GET",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "Indica si una fecha es día hábil (Free: limitado a 90 días adelante)",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:40:52.917Z"
+    },
+    {
+      "id": "feriados-io-next-holiday",
+      "name": "Próximo Feriado",
+      "url": "https://api.feriados.io/v1/CL/next-holiday",
+      "method": "GET",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "Retorna el próximo feriado en el calendario chileno",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:40:54.925Z"
+    },
+    {
+      "id": "feriados-io-calendar",
+      "name": "Calendario Anual",
+      "url": "https://api.feriados.io/v1/CL/calendar/{year}",
+      "method": "GET",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "Retorna el calendario anual completo (cada día marcado como hábil o feriado)",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:40:56.929Z"
+    },
+    {
+      "id": "feriados-io-business-days-add",
+      "name": "Sumar Días Hábiles",
+      "url": "https://api.feriados.io/v1/CL/business-days/add",
+      "method": "POST",
+      "auth": "bearer",
+      "format": "JSON",
+      "description": "Calcula fecha sumando o restando días hábiles desde una fecha base (plan Developer+)",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:40:58.943Z"
+    }
+  ]
+}

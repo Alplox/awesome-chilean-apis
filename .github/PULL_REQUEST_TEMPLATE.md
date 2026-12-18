@@ -11,10 +11,10 @@
 
 ## ✅ Checklist
 
-- [ ] Los endpoints fueron verificados (`pnpm validate --automatic`)
-- [ ] `pnpm generate` ejecutado sin errores
+- [ ] Los endpoints fueron verificados (`pnpm validate --id=<id>`)
+- [ ] `pnpm validate:json` y `pnpm find:duplicates` pasan
 - [ ] `pnpm lint` pasa sin errores ni warnings
-- [ ] La entrada sigue el formato de `apis-database.json`
+- [ ] La entrada sigue el formato de `data/apis/<id>.json` (o `data/watchlist/<id>.json`)
 - [ ] No hay duplicados con APIs existentes
 
 ## 📸 Evidencia (opcional)

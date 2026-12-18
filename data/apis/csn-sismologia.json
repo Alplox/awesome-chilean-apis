@@ -1,0 +1,48 @@
+{
+  "id": "csn-sismologia",
+  "name": "CSN - Centro Sismológico Nacional",
+  "url": "https://eew.csn.uchile.cl/",
+  "category": "notifications",
+  "description": "API FDSN Web Services del Centro Sismológico Nacional con datos sísmicos en tiempo real, estaciones y disponibilidad",
+  "endpoints": [
+    {
+      "id": "csn-stations",
+      "name": "Información de Estaciones (FDSNWS)",
+      "url": "https://eew.csn.uchile.cl/fdsnws/station/1/",
+      "method": "GET",
+      "auth": "none",
+      "format": "HTML",
+      "description": "Información de estaciones sismológicas de la red del CSN vía FDSNWS",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "HTML",
+      "last_checked": "2026-12-12T21:39:21.136Z"
+    },
+    {
+      "id": "csn-dataselect",
+      "name": "Descarga de Datos (FDSNWS)",
+      "url": "https://eew.csn.uchile.cl/fdsnws/dataselect/1/",
+      "method": "GET",
+      "auth": "none",
+      "format": "HTML",
+      "description": "Descarga de datos sísmicos en formato MiniSEED vía FDSNWS",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "HTML",
+      "last_checked": "2026-12-12T21:39:23.086Z"
+    },
+    {
+      "id": "csn-availability",
+      "name": "Disponibilidad de Datos (FDSNWS)",
+      "url": "https://eew.csn.uchile.cl/fdsnws/availability/1/",
+      "method": "GET",
+      "auth": "none",
+      "format": "HTML",
+      "description": "Disponibilidad de datos sísmicos por estación vía FDSNWS",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "HTML",
+      "last_checked": "2026-12-12T21:39:25.101Z"
+    }
+  ]
+}

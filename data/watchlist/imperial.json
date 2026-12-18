@@ -1,0 +1,9 @@
+{
+  "id": "imperial",
+  "name": "Imperial - API de tienda (Oracle Commerce)",
+  "url": "https://www.imperial.cl/",
+  "category": "business",
+  "description": "API REST de la tienda Imperial sobre Oracle Commerce Cloud: categorías, países de envío y configuración pública.",
+  "reason": "En Firefox devuelve JSON, pero vía HTTP es intermitente: responde 200 con headers y 520 (Cloudflare) en otras ejecuciones.",
+  "endpoints": []
+}

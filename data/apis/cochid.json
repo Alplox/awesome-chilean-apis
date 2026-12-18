@@ -1,0 +1,24 @@
+{
+  "id": "cochid",
+  "name": "COCHID - Compañía Chilena de Inteligencia de Datos",
+  "url": "https://datos.cochid.cl/catalogo",
+  "openapi": "https://datos.cochid.cl/api/openapi.json",
+  "category": "community",
+  "pricing": "free",
+  "description": "API pública en JSON, sin registro, que normaliza más de 130 conjuntos de datos públicos chilenos (Banco Central, DIPRES, elecciones, salud, etc.) con límite de 120 consultas por minuto",
+  "endpoints": [
+    {
+      "id": "cochid-coverage",
+      "name": "Cobertura de Datos",
+      "url": "https://datos.cochid.cl/api/coverage/",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Cobertura y estado de los conjuntos de datos cargados",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:42:59.241Z"
+    }
+  ]
+}

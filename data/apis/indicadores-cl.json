@@ -1,0 +1,23 @@
+{
+  "id": "indicadores-cl",
+  "name": "Indicadores.cl - Indicadores Económicos",
+  "url": "https://indicadores.cl/api",
+  "category": "finance",
+  "pricing": "free",
+  "description": "API gratuita de indicadores económicos chilenos (UF, dólar, UTM, IPC y previsionales) en JSON y CSV con los valores oficiales del día",
+  "endpoints": [
+    {
+      "id": "indicadores-index",
+      "name": "Índice de Indicadores",
+      "url": "https://indicadores.cl/api/v1/index.json",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Índice con la metadata de cada indicador y su serie de valores",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:43:16.452Z"
+    }
+  ]
+}

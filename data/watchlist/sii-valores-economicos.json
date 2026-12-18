@@ -1,0 +1,9 @@
+{
+  "id": "sii-valores-economicos",
+  "name": "SII - Valores Económicos (RSS)",
+  "url": "https://www.sii.cl",
+  "category": "finance",
+  "description": "RSS con valores diarios de dólar, UF y mensual de UTM del Servicio de Impuestos Internos",
+  "reason": "Los URLs RSS documentados (sii.cl/documentacion/sii/rss/) devuelven 404. El SII no expone una API REST pública",
+  "endpoints": []
+}

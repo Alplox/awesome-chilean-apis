@@ -6,12 +6,6 @@
 
 **APIs de calidad del aire, biodiversidad y datos ambientales**
 
-- **SINCA - Sistema de Información Nacional de Calidad del Aire** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
-  - 🌐 [https://sinca.mma.gob.cl](https://sinca.mma.gob.cl)
-  - 📝 API Pública (Sin Documentación) con información en tiempo real de calidad del aire de estaciones de monitoreo en todo Chile
-  - **Endpoints:**
-    - ✅ `403` `auth_required` `GET` [`https://sinca.mma.gob.cl/index.php/json/listadomapa2k19`](https://sinca.mma.gob.cl/index.php/json/listadomapa2k19) — Datos en tiempo real de estaciones de calidad del aire
-
 - **ARClim - Atlas de Riesgo Climático** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://arclim.mma.gob.cl/atlas/api](https://arclim.mma.gob.cl/atlas/api)
   - 📝 Indicadores climáticos históricos y proyectados con capas geográficas para análisis de riesgos climáticos
@@ -32,6 +26,18 @@
     - ✅ `200` `JSON` `GET` [`https://datospararesiliencia.cl/api/search?q=sismo&type=dataset`](https://datospararesiliencia.cl/api/search?q=sismo&type=dataset) — Búsqueda pública de datasets. Parámetros: q, type, sort, order, fq, start, rows
     - ✅ 🔑 `200` `JSON` `GET` [`https://datospararesiliencia.cl/api/dataverses/inicio`](https://datospararesiliencia.cl/api/dataverses/inicio) — Info de colecciones, datasets y administración. Usa header X-Dataverse-key para autenticación
 
+- **SINCA - Sistema de Información Nacional de Calidad del Aire** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
+  - 🌐 [https://sinca.mma.gob.cl](https://sinca.mma.gob.cl)
+  - 📝 API Pública (Sin Documentación) con información en tiempo real de calidad del aire de estaciones de monitoreo en todo Chile
+  - **Endpoints:**
+    - ✅ `403` `auth_required` `GET` [`https://sinca.mma.gob.cl/index.php/json/listadomapa2k19`](https://sinca.mma.gob.cl/index.php/json/listadomapa2k19) — Datos en tiempo real de estaciones de calidad del aire
+
+- **Encuestas Nacionales del Medio Ambiente (MMA)** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://mma.gob.cl/encuestas-nacionales-del-medio-ambiente/](https://mma.gob.cl/encuestas-nacionales-del-medio-ambiente/)
+  - 📝 Bases de datos de las Encuestas Nacionales de Medio Ambiente del Ministerio del Medio Ambiente, desde 2014, en XLSX y ZIP.
+  - **Endpoints:**
+    - ✅ `200` `Other` `GET` [`https://mma.gob.cl/wp-content/uploads/2018/01/Base-en-excel_2016.zip`](https://mma.gob.cl/wp-content/uploads/2018/01/Base-en-excel_2016.zip) — Base de datos de la encuesta 2016 (ZIP, ~4,6 MB)
+
 - **SHOA - Servicio Hidrográfico y Oceanográfico** ![portal](https://img.shields.io/badge/portal-purple)
   - 🌐 [https://www.shoa.cl](https://www.shoa.cl)
   - 📝 Sitio del Servicio Hidrográfico y Oceanográfico de la Armada: pronósticos de mareas, nivel del mar y datos oceanográficos.
@@ -42,11 +48,5 @@
   - 📝 Sistema Nacional de Inventarios de Gases de Efecto Invernadero de Chile: emisiones y absorciones por sector, con bases descargables en XLSX y ZIP.
   - **Endpoints:**
     - ✅ `200` `XML` `GET` [`https://snichile.mma.gob.cl/wp-content/uploads/2025/01/2024_IRCN_web.xlsx`](https://snichile.mma.gob.cl/wp-content/uploads/2025/01/2024_IRCN_web.xlsx) — Inventario de reservorios de carbono nacional, año 2024 (XLSX, ~2,8 MB)
-
-- **Encuestas Nacionales del Medio Ambiente (MMA)** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
-  - 🌐 [https://mma.gob.cl/encuestas-nacionales-del-medio-ambiente/](https://mma.gob.cl/encuestas-nacionales-del-medio-ambiente/)
-  - 📝 Bases de datos de las Encuestas Nacionales de Medio Ambiente del Ministerio del Medio Ambiente, desde 2014, en XLSX y ZIP.
-  - **Endpoints:**
-    - ✅ `200` `Other` `GET` [`https://mma.gob.cl/wp-content/uploads/2018/01/Base-en-excel_2016.zip`](https://mma.gob.cl/wp-content/uploads/2018/01/Base-en-excel_2016.zip) — Base de datos de la encuesta 2016 (ZIP, ~4,6 MB)
 
 [⬆ Volver al índice](../../../README.md)

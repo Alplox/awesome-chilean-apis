@@ -1,0 +1,24 @@
+{
+  "id": "simpleapi",
+  "name": "SimpleAPI - Facturación Electrónica SII",
+  "url": "https://www.simpleapi.cl/",
+  "category": "business",
+  "pricing": "freemium",
+  "pricing_url": "https://www.simpleapi.cl/",
+  "description": "API REST y SDK .NET para integración con el SII: emisión de facturas, boletas, guías de despacho y cesiones. Gratuita hasta 500 req/mes",
+  "endpoints": [
+    {
+      "id": "simpleapi-dte",
+      "name": "API REST SimpleAPI",
+      "url": "https://www.simpleapi.cl/api/",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Emisión de DTEs al SII. Requiere certificado digital y CAF autorizado",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:41:32.233Z"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "mifuturo-matriculados",
+  "name": "MiFuturo - Bases de Datos de Matriculados",
+  "url": "https://www.mifuturo.cl/bases-de-datos-de-matriculados/",
+  "category": "education",
+  "type": "dataset",
+  "pricing": "free",
+  "description": "Bases de datos de matrícula en educación superior del Ministerio de Educación, publicadas por año en ZIP.",
+  "endpoints": [
+    {
+      "id": "mifuturo-matricula-2026",
+      "name": "Matrícula 2026 (ZIP)",
+      "url": "https://www.mifuturo.cl/wp-content/uploads/2026/07/Matricula_2026_WEB_10_07_2026.zip",
+      "method": "GET",
+      "auth": "none",
+      "format": "Other",
+      "description": "Base de matrícula en educación superior 2026 (ZIP, ~700 KB)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-14T00:58:29.923Z"
+    }
+  ]
+}

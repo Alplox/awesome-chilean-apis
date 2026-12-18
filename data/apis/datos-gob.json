@@ -1,0 +1,87 @@
+{
+  "id": "datos-gob",
+  "name": "datos.gob.cl - Portal de Datos Abiertos",
+  "url": "https://datos.gob.cl/guide_faq",
+  "category": "government",
+  "description": "Catálogo central de datasets públicos del Estado chileno, implementado sobre CKAN",
+  "endpoints": [
+    {
+      "id": "datos-gob-catalogo",
+      "name": "Listado de Datasets",
+      "url": "https://datos.gob.cl/api/3/action/package_list",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado de todos los datasets disponibles",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:38:34.657Z"
+    },
+    {
+      "id": "datos-gob-busqueda",
+      "name": "Búsqueda de Datasets",
+      "url": "https://datos.gob.cl/api/3/action/package_search",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Búsqueda avanzada en el catálogo de datasets con parámetros: q, rows, start",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:38:35.840Z"
+    },
+    {
+      "id": "datos-gob-datastore-search",
+      "name": "Consulta DataStore",
+      "url": "https://datos.gob.cl/api/action/datastore_search",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Consulta de datos de un recurso del DataStore. Parámetros: resource_id (obligatorio), limit, offset, q, records_format",
+      "status": "active",
+      "last_status_code": 409,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-12T21:38:37.933Z"
+    },
+    {
+      "id": "datos-gob-datastore-sql",
+      "name": "Consulta SQL DataStore",
+      "url": "https://datos.gob.cl/api/action/datastore_search_sql",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Consulta de datos del DataStore mediante SQL. Parámetro: sql (obligatorio)",
+      "status": "active",
+      "last_status_code": 400,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-12T21:38:39.627Z"
+    },
+    {
+      "id": "datos-gob-tags",
+      "name": "Listado de Etiquetas",
+      "url": "https://datos.gob.cl/api/3/action/tag_list",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Lista todas las etiquetas (tags) del catálogo de datos",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:38:41.699Z"
+    },
+    {
+      "id": "farmacias-turno-json",
+      "name": "Farmacias en JSON",
+      "url": "https://datos.gob.cl/dataset/farmacias-en-chile",
+      "method": "GET",
+      "auth": "none",
+      "format": "HTML",
+      "description": "Farmacias del país con turnos nocturnos",
+      "status": "active",
+      "last_checked": "2026-12-12T21:38:43.666Z",
+      "last_status_code": 200,
+      "last_response_format": "HTML"
+    }
+  ]
+}

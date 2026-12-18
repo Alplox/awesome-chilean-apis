@@ -1,0 +1,24 @@
+{
+  "id": "cne-combustibles",
+  "name": "CNE - API de Combustibles",
+  "url": "https://apidocs.cne.cl/",
+  "category": "government",
+  "pricing": "free",
+  "description": "API gratuita (con registro) de la Comisión Nacional de Energía con datos de precios de combustibles en Chile: bencina, gas, parafina y estaciones de servicio a nivel nacional",
+  "endpoints": [
+    {
+      "id": "cne-combustibles-api",
+      "name": "API Combustibles CNE",
+      "url": "https://api.tramites.cne.cl/api/v1/bencina",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Datos de estaciones de servicio y precios de combustibles vehiculares. Requiere registro gratuito en api.tramites.cne.cl/register",
+      "status": "offline",
+      "last_status_code": 0,
+      "last_response_format": "error",
+      "last_checked": "2026-12-12T21:40:38.624Z",
+      "last_error": "getaddrinfo ENOTFOUND api.tramites.cne.cl"
+    }
+  ]
+}

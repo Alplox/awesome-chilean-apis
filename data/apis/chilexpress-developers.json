@@ -1,0 +1,50 @@
+{
+  "id": "chilexpress-developers",
+  "name": "Chilexpress Developers - API Logística",
+  "url": "https://developers.wschilexpress.com/",
+  "category": "transport",
+  "pricing": "paid",
+  "description": "API REST de Chilexpress para integración logística: cotización de envíos, generación de órdenes de transporte, seguimiento (tracking), coberturas y georeferenciación de direcciones. Requiere registro y TCC",
+  "endpoints": [
+    {
+      "id": "chilexpress-cobertura",
+      "name": "API Cobertura",
+      "url": "https://services.wschilexpress.com/georeference/api/v1/regions",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado de regiones con cobertura. Base georeference: tambien expone comunas, calles, numeraciones y oficinas de entrega",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:42:29.912Z"
+    },
+    {
+      "id": "chilexpress-cotizador",
+      "name": "API Cotizador",
+      "url": "https://services.wschilexpress.com/rating/api/v1.0/rates/courier",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Tarificacion de envios courier (POST). Requiere header Ocp-Apim-Subscription-Key. Existe variante /rates/business para tarifas empresariales",
+      "status": "active",
+      "last_status_code": 404,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:42:31.090Z",
+      "last_error": "HTTP 404 (auth required)"
+    },
+    {
+      "id": "chilexpress-envios",
+      "name": "API Envíos",
+      "url": "https://services.wschilexpress.com/transport-orders/api/v1.0/transport-orders",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Generacion y consulta de ordenes de transporte (OT) y etiquetas (POST). Requiere header Ocp-Apim-Subscription-Key",
+      "status": "active",
+      "last_status_code": 400,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-12T21:42:33.097Z"
+    }
+  ]
+}

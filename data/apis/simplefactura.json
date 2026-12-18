@@ -1,0 +1,24 @@
+{
+  "id": "simplefactura",
+  "name": "SimpleFactura - API Facturación Electrónica",
+  "url": "https://www.simplefactura.cl/soluciones/desarrolladores",
+  "category": "business",
+  "pricing": "paid",
+  "description": "API de SimpleFactura (ChileSystems) para emitir DTE y boletas de honorarios, recuperar PDF y XML, administrar folios, clientes, productos y sucursales. Integración con el SII en un solo paso",
+  "endpoints": [
+    {
+      "id": "simplefactura-api",
+      "name": "API SimpleFactura",
+      "url": "https://api.simplefactura.cl/",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Emisión de DTEs, boletas de honorarios, gestión de folios y clientes",
+      "status": "active",
+      "last_status_code": 404,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:41:32.530Z",
+      "last_error": "HTTP 404 (auth required)"
+    }
+  ]
+}

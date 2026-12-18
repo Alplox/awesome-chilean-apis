@@ -1,0 +1,23 @@
+{
+  "id": "correos-chile-developers",
+  "name": "CorreosChile Developers",
+  "url": "https://developers.correos.cl/",
+  "category": "transport",
+  "pricing": "paid",
+  "description": "APIs oficiales de CorreosChile (SOAP v1 y REST v2): tarifificación, cobertura, regiones y comunas, sucursales, admisión de envíos, etiquetas y trazabilidad. Requiere ser cliente y credenciales de integración",
+  "endpoints": [
+    {
+      "id": "correos-chile-servicios",
+      "name": "Servicios disponibles",
+      "url": "https://cert-apib2bv2.correos.cl:8000/servicios",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Consulta los servicios disponibles del cliente (ambiente de certificación documentado). Requiere header Authorization",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:42:49.353Z"
+    }
+  ]
+}

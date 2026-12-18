@@ -1,0 +1,9 @@
+{
+  "id": "cschile-inteligencia",
+  "name": "CSCHILE - Inteligencia de Amenazas",
+  "url": "https://www.cschile.com/inteligencia.html",
+  "category": "security",
+  "description": "Servicios de inteligencia de amenazas para OIV: análisis APT, vulnerabilidades, OSINT regional, feeds de IoC y cumplimiento de la Ley 21.663",
+  "reason": "Solo página comercial de servicios; no expone API ni feed público de IoC verificable",
+  "endpoints": []
+}

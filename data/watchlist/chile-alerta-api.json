@@ -1,0 +1,9 @@
+{
+  "id": "chile-alerta-api",
+  "name": "Chile Alerta API",
+  "url": "https://app.chilealerta.com/",
+  "category": "notifications",
+  "description": "API con boletines de tsunami, sismos en Chile y el mundo. Múltiples fuentes de información sísmica",
+  "reason": "Endpoint api.chilealerta.com no resuelve DNS. La app móvil sigue funcionando pero la API pública no está disponible",
+  "endpoints": []
+}

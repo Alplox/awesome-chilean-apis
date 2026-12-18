@@ -1,0 +1,25 @@
+{
+  "id": "tupana",
+  "name": "Tupana - API Facturación Electrónica SII",
+  "url": "https://www.tupana.ai/api-factura",
+  "openapi": "https://docs.tupana.ai/api-reference/openapi-v2.json",
+  "category": "business",
+  "pricing": "paid",
+  "description": "API REST que replica el facturador MiPyme del SII: emisión de facturas, boletas, notas de crédito y más. Multicredencial, webhooks, 100% programable",
+  "endpoints": [
+    {
+      "id": "tupana-api",
+      "name": "API Tupana",
+      "url": "https://api.tupana.ai/v1/",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Facturación electrónica al SII: emisión de DTEs, consultas y webhooks",
+      "status": "active",
+      "last_status_code": 404,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:42:33.747Z",
+      "last_error": "HTTP 404 (auth required)"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "kupos-turbus",
+  "name": "Kupos / Turbus - API de pasajes",
+  "url": "https://www.turbus.cl/",
+  "category": "transport",
+  "pricing": "free",
+  "description": "API JSON de la plataforma Kupos que alimenta la venta de pasajes de Turbus: datos maestros de la tienda y ciudades de origen/destino.",
+  "endpoints": [
+    {
+      "id": "kupos-turbus-maestros",
+      "name": "Datos Maestros de la Tienda",
+      "url": "https://prod-turbus.kupos.cl/api/masters.json",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Bancos, monedas, medios de pago y parámetros de la tienda",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T03:37:18.588Z"
+    },
+    {
+      "id": "kupos-turbus-ciudades",
+      "name": "Ciudades de Chile",
+      "url": "https://prod-turbus.kupos.cl/api/uniq_cities",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Ciudades de origen/destino con su id interno",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T03:37:20.156Z"
+    },
+    {
+      "id": "kupos-turbus-ciudades-operador",
+      "name": "Ciudades por Operador",
+      "url": "https://prod-turbus.kupos.cl/api/operator_uniq_cities",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Ciudades servidas por los operadores (incluye destinos internacionales)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-14T03:37:22.183Z"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "dpa-subdere",
+  "name": "API División Político Administrativa - SUBDERE",
+  "url": "https://apis.digital.gob.cl/dpa/",
+  "category": "government",
+  "description": "API oficial del gobierno para consultar regiones, provincias y comunas de Chile según la división político-administrativa vigente",
+  "reason": "Endpoint oficial (apis.digital.gob.cl/dpa) no resuelve DNS desde 2024. Existe recreación community en GitHub (mapacheverdugo/api-dpa-geo-chile) pero sin endpoint hospedado",
+  "endpoints": []
+}

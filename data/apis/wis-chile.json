@@ -1,0 +1,24 @@
+{
+  "id": "wis-chile",
+  "name": "WIS-Chile - Clima y Agua",
+  "url": "https://wischile.meteochile.gob.cl/oapi",
+  "openapi": "https://wischile.meteochile.gob.cl/oapi/openapi",
+  "category": "weather",
+  "pricing": "free",
+  "description": "API OGC (OGC API - Features) de la Dirección Meteorológica de Chile con colecciones de datos climáticos, agroclimáticos y de estaciones de la red nacional",
+  "endpoints": [
+    {
+      "id": "wis-chile-collections",
+      "name": "Colecciones",
+      "url": "https://wischile.meteochile.gob.cl/oapi/collections",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado de colecciones de datos disponibles (observaciones, pronósticos, variables agroclimáticas)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:43:05.537Z"
+    }
+  ]
+}

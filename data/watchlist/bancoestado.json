@@ -1,0 +1,9 @@
+{
+  "id": "bancoestado",
+  "name": "BancoEstado - Open Banking",
+  "url": "https://www.bancoestado.cl",
+  "category": "finance",
+  "description": "Cuentas y movimientos de BancoEstado vía APIs bancarias.",
+  "reason": "Sin portal de desarrolladores público propio; el acceso se ofrece mediante agregadores como Khipu y Tupana.",
+  "endpoints": []
+}

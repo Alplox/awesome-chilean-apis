@@ -1,0 +1,24 @@
+{
+  "id": "duodte",
+  "name": "DUODTE - API Facturación Electrónica SII",
+  "url": "https://duodte.cl/api-docs.html",
+  "category": "business",
+  "pricing": "freemium",
+  "description": "API REST para integración con el SII de Chile: emisión de facturas, boletas, notas de crédito, guías de despacho y cesión de documentos. Respaldo automático y PDF",
+  "endpoints": [
+    {
+      "id": "duodte-emision",
+      "name": "Emisión de DTE",
+      "url": "https://api.duodte.cl/v1/dte",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Emisión de documentos tributarios electrónicos al SII",
+      "status": "active",
+      "last_status_code": 404,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:42:28.950Z",
+      "last_error": "HTTP 404 (auth required)"
+    }
+  ]
+}

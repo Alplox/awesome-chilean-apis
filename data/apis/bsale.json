@@ -1,0 +1,23 @@
+{
+  "id": "bsale",
+  "name": "Bsale - API Punto de Venta",
+  "url": "https://docs.bsale.dev/",
+  "category": "business",
+  "pricing": "paid",
+  "description": "API REST para integración con Bsale: facturación electrónica, inventario, clientes y e-commerce para PyMEs en Chile",
+  "endpoints": [
+    {
+      "id": "bsale-api",
+      "name": "API Bsale",
+      "url": "https://api.bsale.io/v1/",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "API REST para gestión de ventas, inventario y facturación",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:41:36.675Z"
+    }
+  ]
+}

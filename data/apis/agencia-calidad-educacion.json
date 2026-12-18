@@ -1,0 +1,23 @@
+{
+  "id": "agencia-calidad-educacion",
+  "name": "Agencia de Calidad de la Educación - Bases de Datos",
+  "url": "https://informacionestadistica.agenciaeducacion.cl/",
+  "category": "education",
+  "pricing": "free",
+  "description": "Bases de datos de resultados de acceso público de la Agencia de Calidad de la Educación",
+  "endpoints": [
+    {
+      "id": "agencia-calidad-bases",
+      "name": "Familias de Bases de Datos (REST)",
+      "url": "https://informacionestadistica.agenciaeducacion.cl/rest/familia/getAllByClasificador/0",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado JSON de familias de bases de datos nacionales disponibles (SIMCE, indicadores, categorías de desempeño)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-13T20:00:33.866Z"
+    }
+  ]
+}

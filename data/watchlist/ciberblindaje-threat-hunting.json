@@ -1,0 +1,9 @@
+{
+  "id": "ciberblindaje-threat-hunting",
+  "name": "CiberBlindaje - Threat Hunting & Intelligence",
+  "url": "https://ciberblindaje.cl/servicios/threat-hunting.html",
+  "category": "security",
+  "description": "Servicios de threat hunting, CTI regional, monitoreo de dark web y feeds de IoC (YARA/Sigma) para empresas chilenas",
+  "reason": "Los feeds de IoC forman parte del servicio contratado; no hay API ni feed público verificado",
+  "endpoints": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "shodan",
+  "name": "Shodan - Búsqueda de Dispositivos Expuestos",
+  "url": "https://developer.shodan.io",
+  "category": "security",
+  "description": "Motor de búsqueda de dispositivos y servicios expuestos en internet, con filtro por país para acotar la superficie de exposición chilena",
+  "endpoints": [
+    {
+      "id": "shodan-search-chile",
+      "name": "Búsqueda de Hosts en Chile",
+      "url": "https://api.shodan.io/shodan/host/search?query=country%3ACL",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Hosts expuestos en Chile usando el filtro country:CL; requiere API key",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-18T18:41:50.658Z"
+    }
+  ]
+}

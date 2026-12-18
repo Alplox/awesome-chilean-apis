@@ -1,0 +1,23 @@
+{
+  "id": "senado-chile",
+  "name": "Senado de Chile - Datos Abiertos Legislativos",
+  "url": "https://www.senado.cl/transparencia/datos-abiertos-legislativos",
+  "category": "government",
+  "pricing": "free",
+  "description": "Portal de datos abiertos del Senado de Chile: senadores, sesiones, proyectos de ley, votaciones y transparencia activa",
+  "endpoints": [
+    {
+      "id": "senado-datos-abiertos",
+      "name": "Web Service Senadores Vigentes",
+      "url": "https://tramitacion.senado.cl/wspublico/senadores_vigentes.php",
+      "method": "GET",
+      "auth": "none",
+      "format": "XML",
+      "description": "Servicio público XML con el listado de senadores vigentes; protegido por WAF Cloudflare frente a clientes automatizados",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-13T20:00:36.359Z"
+    }
+  ]
+}

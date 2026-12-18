@@ -1,0 +1,23 @@
+{
+  "id": "chilenvios",
+  "name": "Chilenvíos - API Multi-courier",
+  "url": "https://chilenvios.cl/",
+  "category": "transport",
+  "pricing": "paid",
+  "description": "API de envíos multi-courier para Chile: Starken, Chilexpress y Bluexpress en una sola integración JSON",
+  "endpoints": [
+    {
+      "id": "chilenvios-api",
+      "name": "Chilenvíos API",
+      "url": "https://multicourier.p.rapidapi.com/quote",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Cotizacion multi-courier (POST /quote): Starken, Chilexpress, Bluexpress. Hospedada en RapidAPI, requiere x-rapidapi-key",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:42:10.980Z"
+    }
+  ]
+}

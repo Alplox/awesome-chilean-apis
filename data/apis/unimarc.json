@@ -1,0 +1,36 @@
+{
+  "id": "unimarc",
+  "name": "Unimarc - API de catálogo",
+  "url": "https://www.unimarc.cl/",
+  "category": "business",
+  "pricing": "free",
+  "description": "API JSON de los BFF de Unimarc: árbol de categorías del catálogo y sugerencias de búsqueda populares.",
+  "endpoints": [
+    {
+      "id": "unimarc-categorias",
+      "name": "Categorías del Catálogo",
+      "url": "https://bff-unimarc-web.unimarc.cl/bff-api/categories/2",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Árbol de categorías del catálogo por id de categoría; responde 403 a clientes sin User-Agent de navegador",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-14T03:38:11.598Z"
+    },
+    {
+      "id": "unimarc-mas-buscados",
+      "name": "Términos Más Buscados",
+      "url": "https://bff-unimarc-ecommerce.unimarc.cl/catalog/suggestions/most-wanted",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Sugerencias de búsqueda populares; responde 403 a clientes sin User-Agent de navegador",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-14T03:38:11.699Z"
+    }
+  ]
+}

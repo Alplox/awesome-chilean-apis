@@ -1,0 +1,51 @@
+{
+  "id": "khipu",
+  "name": "Khipu - Pagos Online",
+  "url": "https://docs.khipu.com/products",
+  "category": "business",
+  "pricing": "paid",
+  "pricing_url": "https://www.khipu.com/page/tarifas-instantaneos-chile",
+  "description": "APIs de Khipu: Pagos Instantáneos, Pagos Automáticos y Open Finance para acceder a información bancaria",
+  "endpoints": [
+    {
+      "id": "khipu-instant-payments",
+      "name": "API Pagos Instantáneos",
+      "url": "https://payment-api.khipu.com/v3/banks",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Convierte transferencias bancarias en pagos digitales",
+      "status": "active",
+      "last_checked": "2026-12-12T21:39:28.207Z",
+      "last_status_code": 403,
+      "last_response_format": "auth_required"
+    },
+    {
+      "id": "khipu-automatic-payments",
+      "name": "API Pagos Automáticos",
+      "url": "https://payment-api.khipu.com/v1/automatic-payment/subscription",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Automatiza cobros recurrentes",
+      "status": "active",
+      "last_checked": "2026-12-12T21:39:30.142Z",
+      "last_status_code": 405,
+      "last_response_format": "Other"
+    },
+    {
+      "id": "khipu-open-finance",
+      "name": "Open Finance (API & WaaS)",
+      "url": "https://api.khipu.com/v1/cl/banking/business",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Open Finance Khipu: datos bancarios de empresas en Chile. Requiere credenciales de partner; el gateway solo enruta rutas exactas",
+      "status": "active",
+      "last_checked": "2026-12-12T21:39:30.228Z",
+      "last_status_code": 404,
+      "last_response_format": "auth_required",
+      "last_error": "HTTP 404 (auth required)"
+    }
+  ]
+}

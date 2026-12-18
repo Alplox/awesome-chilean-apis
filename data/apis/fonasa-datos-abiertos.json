@@ -1,0 +1,10 @@
+{
+  "id": "fonasa-datos-abiertos",
+  "name": "FONASA - Datos Abiertos",
+  "url": "https://datosabiertos.fonasa.cl",
+  "category": "health",
+  "type": "dataset",
+  "description": "Estadísticas de beneficiarios, cotizantes, prestaciones y financiamiento del seguro público.",
+  "reason": "Portal WordPress con datasets descargables; no hay API de datos documentada (solo la API del CMS).",
+  "endpoints": []
+}

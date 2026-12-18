@@ -1,0 +1,23 @@
+{
+  "id": "centro-estudios-mineduc",
+  "name": "Centro de Estudios Mineduc - Datos Abiertos",
+  "url": "https://datosabiertos.mineduc.cl/",
+  "category": "education",
+  "pricing": "free",
+  "description": "Plataforma de datos abiertos del Ministerio de Educación: 21+ conjuntos de datos sobre matrícula, docentes, establecimientos y sostenedores",
+  "endpoints": [
+    {
+      "id": "mineduc-datos-abiertos",
+      "name": "Resumen de Matrícula por Establecimiento 2026",
+      "url": "https://datosabiertos.mineduc.cl/wp-content/uploads/2026/10/Resumen-de-Matricula-EE-2026.rar",
+      "method": "GET",
+      "auth": "none",
+      "format": "Other",
+      "description": "Base de datos comprimida (RAR) con el resumen de matrícula por establecimiento educacional, año 2026",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-13T20:00:32.820Z"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "chileatiende",
+  "name": "ChileAtiende",
+  "url": "https://www.chileatiende.gob.cl/desarrolladores",
+  "category": "government",
+  "description": "API REST del Portal de Servicios del Estado, con fichas de trámites, servicios (instituciones) y sucursales en formato JSON o XML, requiere access_token",
+  "endpoints": [
+    {
+      "id": "chileatiende-fichas",
+      "name": "Fichas",
+      "url": "https://www.chileatiende.gob.cl/api/fichas",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Lista todas las fichas con paginación y búsqueda por texto. Para obtener por ID: GET /api/fichas/{id}",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:38:46.717Z"
+    },
+    {
+      "id": "chileatiende-servicios",
+      "name": "Servicios (Instituciones)",
+      "url": "https://www.chileatiende.gob.cl/api/servicios",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Lista todos los servicios que publican en el portal. Para obtener por ID: GET /api/servicios/{id}",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:38:48.147Z"
+    },
+    {
+      "id": "chileatiende-sucursales",
+      "name": "Sucursales",
+      "url": "https://www.chileatiende.gob.cl/api/sucursales",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Lista todas las sucursales, con filtro opcional por oficinas móviles. Para obtener por ID: GET /api/sucursales/{id}",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:38:50.164Z"
+    }
+  ]
+}

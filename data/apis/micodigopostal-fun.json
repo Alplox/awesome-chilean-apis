@@ -1,0 +1,50 @@
+{
+  "id": "micodigopostal-fun",
+  "name": "MiCódigoPostal.Fun - Códigos Postales de Chile",
+  "url": "https://micodigopostal.fun/developers/",
+  "openapi": "https://micodigopostal.fun/v1/openapi.json",
+  "category": "maps",
+  "pricing": "free",
+  "description": "API pública y gratuita de códigos postales de Chile por comuna, calle y número, con búsqueda inversa desde coordenadas y listado de regiones y comunas; sin API key",
+  "endpoints": [
+    {
+      "id": "micodigopostal-regions",
+      "name": "Regiones y Comunas",
+      "url": "https://micodigopostal.fun/v1/regions",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Regiones de Chile con sus comunas",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:43:07.805Z"
+    },
+    {
+      "id": "micodigopostal-search",
+      "name": "Búsqueda de Código Postal",
+      "url": "https://micodigopostal.fun/v1/postal-codes/search?commune=Nunoa",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Código postal por comuna y, opcionalmente, calle y número (parámetros commune, street, number)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:43:09.783Z"
+    },
+    {
+      "id": "micodigopostal-health",
+      "name": "Estado del Servicio",
+      "url": "https://micodigopostal.fun/v1/health",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Health check del servicio",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-12T21:43:11.811Z"
+    }
+  ]
+}

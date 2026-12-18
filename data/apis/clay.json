@@ -1,0 +1,25 @@
+{
+  "id": "clay",
+  "name": "Clay - API Bancos, SII, Contabilidad e IA",
+  "url": "https://www.clay.cl/apis-bancarias-y-sii",
+  "openapi": "https://api.clay.cl/openapi.json",
+  "category": "finance",
+  "pricing": "paid",
+  "description": "API REST: movimientos bancarios (14 bancos), DTEs del SII, asientos contables. Compatible con LLMs y agentes IA. Actualización cada 2 horas",
+  "endpoints": [
+    {
+      "id": "clay-api",
+      "name": "Clay API",
+      "url": "https://api.clay.cl/",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "API de datos financieros: bancos, SII, contabilidad. Un token para todas las empresas",
+      "status": "active",
+      "last_status_code": 307,
+      "last_response_format": "redirect",
+      "last_checked": "2026-12-12T21:42:13.080Z",
+      "last_error": "HTTP 307"
+    }
+  ]
+}

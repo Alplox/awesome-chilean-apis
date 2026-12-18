@@ -1,0 +1,24 @@
+{
+  "id": "snichile",
+  "name": "SNICHILE - Inventario Nacional de GEI",
+  "url": "https://snichile.mma.gob.cl/documentos/",
+  "category": "environment",
+  "type": "dataset",
+  "pricing": "free",
+  "description": "Sistema Nacional de Inventarios de Gases de Efecto Invernadero de Chile: emisiones y absorciones por sector, con bases descargables en XLSX y ZIP.",
+  "endpoints": [
+    {
+      "id": "snichile-ircn-2024",
+      "name": "Inventario de Reservorios de Carbono 2024 (XLSX)",
+      "url": "https://snichile.mma.gob.cl/wp-content/uploads/2025/01/2024_IRCN_web.xlsx",
+      "method": "GET",
+      "auth": "none",
+      "format": "XML",
+      "description": "Inventario de reservorios de carbono nacional, año 2024 (XLSX, ~2,8 MB)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "XML",
+      "last_checked": "2026-12-14T00:58:28.264Z"
+    }
+  ]
+}

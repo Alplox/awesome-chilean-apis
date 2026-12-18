@@ -1,0 +1,50 @@
+{
+  "id": "facturador-pulsando",
+  "name": "Facturador Pulsando - API Facturación Electrónica SII",
+  "url": "https://docs.facturador.pulsandotech.cl/",
+  "category": "business",
+  "pricing": "paid",
+  "description": "API REST completa para emisión y consulta de DTEs chilenos: facturas, boletas, notas de crédito/débito, guías de despacho. Multi-RUT, RCV, folios (CAF), webhooks, sandbox gratuito, integración MCP/IA. OpenAPI 1.3",
+  "endpoints": [
+    {
+      "id": "pulsando-emision",
+      "name": "Emisión de DTE",
+      "url": "https://api.facturador.pulsandotech.cl/api/public/v1/dte",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Emisión de DTEs al SII con estados asíncronos. Soporta factura (33/34), boleta (39/41), NC (61/56), ND (55/46), GD (52)",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:42:35.775Z"
+    },
+    {
+      "id": "pulsando-rcv",
+      "name": "RCV - Registro Compras y Ventas",
+      "url": "https://api.facturador.pulsandotech.cl/api/public/v1/rcv",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Consulta y sincronización del Registro de Compras y Ventas desde el SII",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:42:37.545Z"
+    },
+    {
+      "id": "pulsando-contribuyentes",
+      "name": "Consulta Contribuyente SII",
+      "url": "https://api.facturador.pulsandotech.cl/api/public/v1/contribuyentes",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Consulta de contribuyente en el padrón del SII",
+      "status": "active",
+      "last_status_code": 404,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:42:39.564Z",
+      "last_error": "HTTP 404 (auth required)"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "greynoise",
+  "name": "GreyNoise - Inteligencia de Escaneo de Internet",
+  "url": "https://developer.greynoise.io/",
+  "category": "security",
+  "description": "Clasifica IPs que escanean internet como maliciosas, sospechosas o benignas, con soporte de consulta por país de destino (Chile incluido en su red de sensores)",
+  "endpoints": [
+    {
+      "id": "greynoise-gnql-chile",
+      "name": "Consulta GNQL por Destino Chile",
+      "url": "https://api.greynoise.io/v3/gnql?query=destination_country_code%3ACL",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "IPs observadas escaneando hacia Chile (campo GNQL destination_country_code:CL); requiere API key",
+      "status": "active",
+      "last_status_code": 401,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-18T19:11:56.130Z"
+    }
+  ]
+}

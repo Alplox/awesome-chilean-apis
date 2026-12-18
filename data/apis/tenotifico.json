@@ -1,0 +1,23 @@
+{
+  "id": "tenotifico",
+  "name": "TeNotifico - Monitoreo de Normativa Chilena",
+  "url": "https://tenotifico.cl/api-docs",
+  "category": "business",
+  "pricing": "paid",
+  "description": "API REST para consultar desde software propio los temas monitoreados en SAG, Diario Oficial, Aduanas y SII, con historial y cambios detectados",
+  "endpoints": [
+    {
+      "id": "tenotifico-api",
+      "name": "API v1",
+      "url": "https://api.tenotifico.cl/v1",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Base URL de la API. Requiere API key; la documentación está en tenotifico.cl/api-docs",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:43:21.777Z"
+    }
+  ]
+}

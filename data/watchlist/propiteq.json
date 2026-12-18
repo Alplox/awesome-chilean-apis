@@ -1,0 +1,9 @@
+{
+  "id": "propiteq",
+  "name": "Propiteq - API Inmobiliaria",
+  "url": "https://www.propiteq.com/conexiones-propiteq/api",
+  "category": "business",
+  "description": "API REST inmobiliaria chilena: tasación automática por rol, datos de propiedad, ofertas de mercado, transacciones y normativa territorial.",
+  "reason": "La API requiere API-KEY y contrato comercial; la documentación técnica es dinámica y no expone un endpoint público verificable sin credenciales.",
+  "endpoints": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "belvo",
+  "name": "Belvo - Open Finance API LATAM",
+  "url": "https://belvo.com/",
+  "category": "finance",
+  "pricing": "paid",
+  "description": "Open Banking API para Latinoamérica: datos bancarios, empleo y pagos. Soporta Chile, Brasil, México, Colombia",
+  "endpoints": [
+    {
+      "id": "belvo-api",
+      "name": "Belvo API",
+      "url": "https://api.belvo.com/",
+      "method": "POST",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Open Banking: aggregación de datos bancarios y pagos A2A",
+      "status": "active",
+      "last_status_code": 403,
+      "last_response_format": "auth_required",
+      "last_checked": "2026-12-12T21:41:38.683Z"
+    }
+  ]
+}
