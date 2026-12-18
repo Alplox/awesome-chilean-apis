@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T03:37:29.094Z"
+      "last_checked": "2026-12-18T20:47:09.315Z"
     },
     {
       "id": "falabella-config-comercio",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T03:37:31.083Z"
+      "last_checked": "2026-12-18T20:47:11.332Z"
     }
   ]
 }

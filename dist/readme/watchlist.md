@@ -1,14 +1,14 @@
 <a id="watchlist"></a>
 
-# 🗂️ Sin endpoint verificado (35 entradas)
+# 🗂️ Sin endpoint verificado (36 entradas)
 
 [⬅ Volver al índice](../../../README.md)
 
 Sitios y servicios **útiles** que todavía no cumplen el estándar de la base de datos: no tienen un endpoint de API público y verificable. Se listan para no perderlos de vista; cuando aparezca uno se promueven a `data/apis/`.
 
-🔌 35 APIs
+🔌 36 APIs
 
-## 🔌 APIs pendientes de endpoint (35)
+## 🔌 APIs pendientes de endpoint (36)
 
 APIs reales o anunciadas sin endpoint público verificable: requieren credenciales o convenio, o su host está caído.
 
@@ -40,6 +40,10 @@ APIs reales o anunciadas sin endpoint público verificable: requieren credencial
   - 🌐 [https://app.chilealerta.com/](https://app.chilealerta.com/)
   - 📝 API con boletines de tsunami, sismos en Chile y el mundo. Múltiples fuentes de información sísmica
   - ⏳ Endpoint api.chilealerta.com no resuelve DNS. La app móvil sigue funcionando pero la API pública no está disponible
+- **Chile Abierto** · 🏛️ Gobierno y Datos Públicos
+  - 🌐 [https://www.chileabierto.cl/api](https://www.chileabierto.cl/api)
+  - 📝 API pública con indicadores comunales de Chile: economía, demografía, educación, salud, seguridad, medio ambiente y gobierno. No requiere autenticación, 60 req/min
+  - ⏳ El dominio chileabierto.cl ya no sirve la API: redirige todo (incluyendo /api/v1/*) a https://displace.agency. Sin endpoint verificado; se puede promocionar si la API reaparece en una URL nueva
 - **Chilean Cities API** · 🗺️ Geografía y Mapas
   - 🌐 [https://gonzalobulnes.docs.apiary.io/](https://gonzalobulnes.docs.apiary.io/)
   - 📝 API REST con subsets de áreas administrativas chilenas (regiones, provincias, comunas) en formato JSON

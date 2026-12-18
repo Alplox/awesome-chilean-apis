@@ -16,7 +16,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "HTML",
-      "last_checked": "2026-12-12T21:39:21.136Z"
+      "last_checked": "2026-12-18T20:46:18.528Z"
     },
     {
       "id": "csn-dataselect",
@@ -29,7 +29,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "HTML",
-      "last_checked": "2026-12-12T21:39:23.086Z"
+      "last_checked": "2026-12-18T20:46:20.385Z"
     },
     {
       "id": "csn-availability",
@@ -42,7 +42,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "HTML",
-      "last_checked": "2026-12-12T21:39:25.101Z"
+      "last_checked": "2026-12-18T20:46:22.388Z"
     }
   ]
 }

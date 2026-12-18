@@ -18,7 +18,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:39:55.094Z"
+      "last_checked": "2026-12-18T20:46:25.466Z"
     },
     {
       "id": "dataestado-autoridades",
@@ -31,7 +31,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:39:56.852Z"
+      "last_checked": "2026-12-18T20:46:27.462Z"
     },
     {
       "id": "dataestado-gobiernos",
@@ -44,7 +44,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:39:58.393Z"
+      "last_checked": "2026-12-18T20:46:28.985Z"
     },
     {
       "id": "dataestado-ministerios",
@@ -57,7 +57,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:40:00.650Z"
+      "last_checked": "2026-12-18T20:46:31.206Z"
     },
     {
       "id": "dataestado-personas",
@@ -70,7 +70,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:40:02.638Z"
+      "last_checked": "2026-12-18T20:46:33.206Z"
     },
     {
       "id": "dataestado-estadisticas",
@@ -83,7 +83,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:40:04.423Z"
+      "last_checked": "2026-12-18T20:46:35.004Z"
     },
     {
       "id": "dataestado-search",
@@ -96,7 +96,7 @@
       "status": "active",
       "last_status_code": 400,
       "last_response_format": "Other",
-      "last_checked": "2026-12-12T21:40:06.465Z"
+      "last_checked": "2026-12-18T20:46:36.984Z"
     }
   ]
 }

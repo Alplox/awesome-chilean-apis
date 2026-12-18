@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:54:10.734Z"
+      "last_checked": "2026-12-18T20:46:06.229Z"
     },
     {
       "id": "comexchile-sources",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:54:11.991Z"
+      "last_checked": "2026-12-18T20:46:07.944Z"
     }
   ]
 }

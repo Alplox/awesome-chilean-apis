@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 404,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-13T21:21:15.760Z",
+      "last_checked": "2026-12-18T20:45:02.425Z",
       "last_error": "HTTP 404 (auth required)"
     },
     {
@@ -31,7 +31,7 @@
       "status": "active",
       "last_status_code": 404,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-13T21:21:17.718Z",
+      "last_checked": "2026-12-18T20:45:04.381Z",
       "last_error": "HTTP 404 (auth required)"
     }
   ]

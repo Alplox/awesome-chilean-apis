@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:42:18.759Z"
+      "last_checked": "2026-12-18T20:47:46.780Z"
     },
     {
       "id": "gael-monedas-codigo",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:42:20.562Z"
+      "last_checked": "2026-12-18T20:47:48.675Z"
     },
     {
       "id": "gael-clima",
@@ -43,7 +43,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:42:22.581Z"
+      "last_checked": "2026-12-18T20:47:50.722Z"
     },
     {
       "id": "gael-sismos",
@@ -56,7 +56,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:42:24.562Z"
+      "last_checked": "2026-12-18T20:47:52.653Z"
     },
     {
       "id": "gael-previred",
@@ -69,7 +69,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:42:26.597Z"
+      "last_checked": "2026-12-18T20:47:54.679Z"
     },
     {
       "id": "gael-impuesto-unico",
@@ -82,7 +82,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:42:28.584Z"
+      "last_checked": "2026-12-18T20:47:56.768Z"
     }
   ]
 }

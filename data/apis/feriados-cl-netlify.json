@@ -14,7 +14,7 @@
       "format": "JSON",
       "description": "Feriados oficiales de Chile años 2026-2027",
       "status": "broken",
-      "last_checked": "2026-12-12T21:38:55.524Z",
+      "last_checked": "2026-12-18T20:47:11.878Z",
       "last_status_code": 404,
       "last_response_format": "empty",
       "last_error": "HTTP 404"

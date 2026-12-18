@@ -89,7 +89,7 @@
   - 🌐 [https://api.sbif.cl/index.html](https://api.sbif.cl/index.html)
   - 📝 Indicadores financieros, instituciones fiscalizadas y reportes del mercado financiero chileno
   - **Endpoints:**
-    - ✅ 🔑 `302` `redirect` `GET` [`https://api.sbif.cl/api-sbifv3/`](https://api.sbif.cl/api-sbifv3/) — Indicadores financieros históricos (UF, UTM, dólar, etc.)
+    - ✅ 🔑 `422` `Other` `GET` [`https://api.sbif.cl/api-sbifv3/recursos_api/uf?formato=json`](https://api.sbif.cl/api-sbifv3/recursos_api/uf?formato=json) — Indicadores financieros históricos (UF, UTM, dólar, etc.). Requiere API key
 
 - **DolarApi.com** ![Active](https://img.shields.io/badge/7_endpoints-active-brightgreen)
   - 🌐 [https://cl.dolarapi.com](https://cl.dolarapi.com)
@@ -148,7 +148,7 @@
   - 🌐 [https://mindicador.cl](https://mindicador.cl)
   - 📝 Web service open source con los principales indicadores económicos de Chile en formato JSON
   - **Endpoints:**
-    - ✅ `200` `JSON` `GET` [`https://mindicador.cl/api`](https://mindicador.cl/api) — Indicadores diarios e históricos en formato JSON
+    - ✅ `301` `redirect` `GET` [`https://mindicador.cl/api`](https://mindicador.cl/api) — Indicadores diarios e históricos en formato JSON
 
 - **Queplan - API del comparador** ![Active](https://img.shields.io/badge/8_endpoints-active-brightgreen)
   - 🌐 [https://queplan.cl/](https://queplan.cl/)

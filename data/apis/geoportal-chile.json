@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-13T22:33:05.698Z"
+      "last_checked": "2026-12-18T20:48:00.236Z"
     },
     {
       "id": "geoportal-metadata-xml",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "XML",
-      "last_checked": "2026-12-13T22:33:05.989Z"
+      "last_checked": "2026-12-18T20:48:00.529Z"
     }
   ]
 }

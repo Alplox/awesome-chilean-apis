@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-13T20:04:20.858Z"
+      "last_checked": "2026-12-18T20:48:23.493Z"
     },
     {
       "id": "red-paradas",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-13T20:04:22.897Z"
+      "last_checked": "2026-12-18T20:48:25.409Z"
     }
   ]
 }

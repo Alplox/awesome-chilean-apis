@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T03:37:32.126Z"
+      "last_checked": "2026-12-18T20:52:53.757Z"
     },
     {
       "id": "tottus-config-comercio",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T03:37:33.875Z"
+      "last_checked": "2026-12-18T20:52:55.779Z"
     }
   ]
 }

@@ -8,16 +8,15 @@
     {
       "id": "cmf-indicadores",
       "name": "Indicadores Financieros",
-      "url": "https://api.sbif.cl/api-sbifv3/",
+      "url": "https://api.sbif.cl/api-sbifv3/recursos_api/uf?formato=json",
       "method": "GET",
       "auth": "api-key",
       "format": "JSON",
-      "description": "Indicadores financieros históricos (UF, UTM, dólar, etc.)",
+      "description": "Indicadores financieros históricos (UF, UTM, dólar, etc.). Requiere API key",
       "status": "active",
-      "last_status_code": 302,
-      "last_response_format": "redirect",
-      "last_checked": "2026-12-12T21:38:57.136Z",
-      "last_error": "HTTP 302"
+      "last_status_code": 422,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-18T22:58:51.427Z"
     }
   ]
 }

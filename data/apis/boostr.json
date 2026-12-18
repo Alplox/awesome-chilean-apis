@@ -7,20 +7,6 @@
   "description": "Colección de APIs útiles y gratuitas para diversos propósitos",
   "endpoints": [
     {
-      "id": "boostr-api",
-      "name": "API boostr",
-      "url": "https://api.boostr.cl/",
-      "method": "GET",
-      "auth": "none",
-      "format": "JSON",
-      "description": "Múltiples APIs de uso libre",
-      "status": "active",
-      "last_checked": "2026-12-12T21:39:33.809Z",
-      "last_status_code": 301,
-      "last_response_format": "redirect",
-      "last_error": "HTTP 301"
-    },
-    {
       "id": "boostr-vehicle",
       "name": "Consulta por Patente",
       "url": "https://api.boostr.cl/vehicle/{patente}.json",
@@ -31,7 +17,7 @@
       "status": "active",
       "last_status_code": 403,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:39:35.591Z"
+      "last_checked": "2026-12-18T22:58:55.831Z"
     },
     {
       "id": "boostr-holidays",
@@ -44,7 +30,7 @@
       "status": "active",
       "last_status_code": 403,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:39:37.611Z"
+      "last_checked": "2026-12-18T22:58:57.797Z"
     },
     {
       "id": "boostr-sismos",
@@ -57,7 +43,7 @@
       "status": "active",
       "last_status_code": 403,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:39:39.606Z"
+      "last_checked": "2026-12-18T22:58:59.871Z"
     },
     {
       "id": "boostr-rut",
@@ -70,7 +56,7 @@
       "status": "active",
       "last_status_code": 403,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:39:41.623Z"
+      "last_checked": "2026-12-18T22:59:01.830Z"
     }
   ]
 }

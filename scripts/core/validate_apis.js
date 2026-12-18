@@ -151,8 +151,9 @@ async function validateAll(args) {
         const icon = endpoint.status === 'active' ? '✅' : endpoint.status === 'stale' ? '⚠️' : '❌';
         const codeStr = endpoint.last_status_code !== null && endpoint.last_status_code !== undefined ? ` ${endpoint.last_status_code}` : '';
         const fmtStr = endpoint.last_response_format ? ` ${endpoint.last_response_format}` : '';
+        const errStr = endpoint.last_error ? ` — ${endpoint.last_error}` : '';
         const changeStr = changed ? ` (was ${previousStatus})` : '';
-        process.stdout.write(`\r  ${label} ${icon}${authTag} ${api.id}/${endpoint.id} →${codeStr}${fmtStr} (${elapsed}s)${changeStr}\n`);
+        process.stdout.write(`\r  ${label} ${icon}${authTag} ${api.id}/${endpoint.id} →${codeStr}${fmtStr}${errStr} (${elapsed}s)${changeStr}\n`);
 
         switch (endpoint.status) {
           case 'active': active++; break;

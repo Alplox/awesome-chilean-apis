@@ -18,7 +18,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:40:07.007Z"
+      "last_checked": "2026-12-18T20:48:38.568Z"
     },
     {
       "id": "magnet-data-holidays",
@@ -31,7 +31,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:40:08.675Z"
+      "last_checked": "2026-12-18T20:48:39.941Z"
     },
     {
       "id": "magnet-data-health",
@@ -44,7 +44,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:40:10.688Z"
+      "last_checked": "2026-12-18T20:48:41.940Z"
     },
     {
       "id": "magnet-data-pension",
@@ -57,7 +57,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:40:12.765Z"
+      "last_checked": "2026-12-18T20:48:43.963Z"
     }
   ]
 }

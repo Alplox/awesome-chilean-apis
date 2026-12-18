@@ -13,12 +13,12 @@
       "method": "GET",
       "auth": "oauth",
       "format": "HTML",
-      "description": "Inicio del flujo de autorización. Requiere client_id, response_type=code, scope y redirect_uri; redirige al login de ClaveÚnica",
+      "description": "Inicio del flujo de autorización. Requiere client_id, response_type=code, scope y redirect_uri; redirige al login de ClaveÚnica. Sin un client_id válido redirige a /accounts/error (comportamiento esperado)",
       "status": "active",
       "last_status_code": 302,
       "last_response_format": "redirect",
-      "last_checked": "2026-12-12T21:42:59.997Z",
-      "last_error": "HTTP 302"
+      "last_checked": "2026-12-18T22:59:08.598Z",
+      "last_error": "HTTP 302 → https://accounts.claveunica.gob.cl/accounts/error?error_code=CLIENT_ID_ERROR (200)"
     },
     {
       "id": "claveunica-token",
@@ -31,7 +31,7 @@
       "status": "active",
       "last_status_code": 405,
       "last_response_format": "Other",
-      "last_checked": "2026-12-12T21:43:01.469Z"
+      "last_checked": "2026-12-18T22:59:09.923Z"
     },
     {
       "id": "claveunica-userinfo",
@@ -44,7 +44,20 @@
       "status": "active",
       "last_status_code": 401,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:43:03.481Z"
+      "last_checked": "2026-12-18T22:59:11.931Z"
+    },
+    {
+      "id": "claveunica-openid-config",
+      "name": "Configuración OIDC (discovery)",
+      "url": "https://accounts.claveunica.gob.cl/openid/.well-known/openid-configuration",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Metadatos OpenID Connect: endpoints de autorización, token y userinfo, scopes y algoritmos soportados",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-18T22:59:13.926Z"
     }
   ]
 }

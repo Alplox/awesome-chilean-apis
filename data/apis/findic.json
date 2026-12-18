@@ -14,7 +14,7 @@
       "format": "JSON",
       "description": "Indicadores económicos diarios e históricos",
       "status": "active",
-      "last_checked": "2026-12-12T21:38:58.068Z",
+      "last_checked": "2026-12-18T20:47:22.058Z",
       "last_status_code": 301,
       "last_response_format": "redirect",
       "last_error": "HTTP 301"

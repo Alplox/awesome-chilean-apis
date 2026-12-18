@@ -18,7 +18,7 @@
       "status": "active",
       "last_status_code": 401,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:40:39.428Z"
+      "last_checked": "2026-12-18T20:47:35.904Z"
     },
     {
       "id": "floid-get-credit-cards",
@@ -31,7 +31,7 @@
       "status": "active",
       "last_status_code": 401,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:40:40.827Z"
+      "last_checked": "2026-12-18T20:47:37.906Z"
     },
     {
       "id": "floid-consent-create",
@@ -44,7 +44,7 @@
       "status": "active",
       "last_status_code": 401,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:40:42.834Z"
+      "last_checked": "2026-12-18T20:47:39.907Z"
     },
     {
       "id": "floid-list-consents",
@@ -57,7 +57,7 @@
       "status": "active",
       "last_status_code": 401,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:40:44.846Z"
+      "last_checked": "2026-12-18T20:47:41.911Z"
     },
     {
       "id": "floid-revoke-consent",
@@ -70,7 +70,7 @@
       "status": "active",
       "last_status_code": 401,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:40:46.857Z"
+      "last_checked": "2026-12-18T20:47:43.907Z"
     },
     {
       "id": "floid-get-loans",
@@ -83,7 +83,7 @@
       "status": "active",
       "last_status_code": 401,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:40:48.860Z"
+      "last_checked": "2026-12-18T20:47:45.909Z"
     }
   ]
 }

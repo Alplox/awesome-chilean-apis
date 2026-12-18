@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T03:37:09.344Z"
+      "last_checked": "2026-12-18T20:46:12.593Z"
     },
     {
       "id": "cruzverde-zonas",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T03:37:10.656Z"
+      "last_checked": "2026-12-18T20:46:13.862Z"
     },
     {
       "id": "cruzverde-cobertura",
@@ -43,7 +43,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T03:37:12.895Z"
+      "last_checked": "2026-12-18T20:46:16.303Z"
     }
   ]
 }

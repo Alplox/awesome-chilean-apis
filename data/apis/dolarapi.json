@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:38:58.366Z"
+      "last_checked": "2026-12-18T20:46:50.598Z"
     },
     {
       "id": "dolarapi-cotizaciones-usd",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:39:00.128Z"
+      "last_checked": "2026-12-18T20:46:52.546Z"
     },
     {
       "id": "dolarapi-cotizaciones-eur",
@@ -43,7 +43,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:39:02.322Z"
+      "last_checked": "2026-12-18T20:46:54.522Z"
     },
     {
       "id": "dolarapi-cotizaciones-brl",
@@ -56,7 +56,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:39:04.310Z"
+      "last_checked": "2026-12-18T20:46:56.526Z"
     },
     {
       "id": "dolarapi-cotizaciones-ars",
@@ -69,7 +69,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:39:06.322Z"
+      "last_checked": "2026-12-18T20:46:58.587Z"
     },
     {
       "id": "dolarapi-cotizaciones-uyu",
@@ -82,7 +82,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:39:08.394Z"
+      "last_checked": "2026-12-18T20:47:00.505Z"
     },
     {
       "id": "dolarapi-estado",
@@ -95,7 +95,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:39:10.172Z"
+      "last_checked": "2026-12-18T20:47:02.559Z"
     }
   ]
 }

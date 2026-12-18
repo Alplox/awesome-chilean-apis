@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:54:03.961Z"
+      "last_checked": "2026-12-18T20:48:44.075Z"
     },
     {
       "id": "marketdata-sismos",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:54:05.641Z"
+      "last_checked": "2026-12-18T20:48:45.991Z"
     }
   ]
 }

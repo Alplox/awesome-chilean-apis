@@ -1,0 +1,9 @@
+{
+  "id": "chileabierto",
+  "name": "Chile Abierto",
+  "url": "https://www.chileabierto.cl/api",
+  "category": "government",
+  "description": "API pública con indicadores comunales de Chile: economía, demografía, educación, salud, seguridad, medio ambiente y gobierno. No requiere autenticación, 60 req/min",
+  "reason": "El dominio chileabierto.cl ya no sirve la API: redirige todo (incluyendo /api/v1/*) a https://displace.agency. Sin endpoint verificado; se puede promocionar si la API reaparece en una URL nueva",
+  "endpoints": []
+}

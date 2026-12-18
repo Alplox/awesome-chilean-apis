@@ -17,8 +17,8 @@
       "status": "active",
       "last_status_code": 301,
       "last_response_format": "redirect",
-      "last_checked": "2026-12-12T21:42:13.684Z",
-      "last_error": "HTTP 301"
+      "last_checked": "2026-12-18T23:13:26.044Z",
+      "last_error": "HTTP 301 → https://apipyme.cl/api/v1/ventas/%7Bperiodo%7D/ (401)"
     },
     {
       "id": "apipyme-compras",
@@ -31,8 +31,8 @@
       "status": "active",
       "last_status_code": 301,
       "last_response_format": "redirect",
-      "last_checked": "2026-12-12T21:42:15.226Z",
-      "last_error": "HTTP 301"
+      "last_checked": "2026-12-18T23:13:27.408Z",
+      "last_error": "HTTP 301 → https://apipyme.cl/api/v1/compras/%7Bperiodo%7D/ (401)"
     },
     {
       "id": "apipyme-f29",
@@ -45,8 +45,8 @@
       "status": "active",
       "last_status_code": 301,
       "last_response_format": "redirect",
-      "last_checked": "2026-12-12T21:42:17.237Z",
-      "last_error": "HTTP 301"
+      "last_checked": "2026-12-18T23:13:29.406Z",
+      "last_error": "HTTP 301 → https://apipyme.cl/api/v1/f29/%7Bperiodo%7D/ (401)"
     }
   ]
 }

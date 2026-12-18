@@ -14,7 +14,7 @@
       "format": "JSON",
       "description": "Datos meteorológicos en tiempo real e históricos",
       "status": "active",
-      "last_checked": "2026-12-12T21:39:21.057Z",
+      "last_checked": "2026-12-18T20:48:47.028Z",
       "last_status_code": 200,
       "last_response_format": "JSON"
     }

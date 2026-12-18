@@ -15,7 +15,7 @@
       "format": "JSON",
       "description": "Intentos de pago via API v1. Requiere header Authorization Bearer con secret key; sin key responde 401",
       "status": "active",
-      "last_checked": "2026-12-12T21:39:32.361Z",
+      "last_checked": "2026-12-18T20:47:33.708Z",
       "last_status_code": 401,
       "last_response_format": "auth_required"
     }

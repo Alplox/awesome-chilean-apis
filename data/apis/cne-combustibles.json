@@ -17,7 +17,7 @@
       "status": "offline",
       "last_status_code": 0,
       "last_response_format": "error",
-      "last_checked": "2026-12-12T21:40:38.624Z",
+      "last_checked": "2026-12-18T20:46:04.241Z",
       "last_error": "getaddrinfo ENOTFOUND api.tramites.cne.cl"
     }
   ]

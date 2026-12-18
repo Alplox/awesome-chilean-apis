@@ -1,6 +1,6 @@
 <a id="cat-government"></a>
 
-# 🏛️ Gobierno y Datos Públicos (24 APIs · 7 datasets · 4 portales · 73 endpoints)
+# 🏛️ Gobierno y Datos Públicos (23 APIs · 7 datasets · 4 portales · 69 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -42,16 +42,6 @@
   - **Endpoints:**
     - ✅ `200` `XML` `GET` [`https://opendata.camara.cl/wscamaradiputados.asmx?WSDL`](https://opendata.camara.cl/wscamaradiputados.asmx?WSDL) — WSDL del servicio SOAP de datos abiertos de la Cámara: diputados vigentes, períodos y votaciones
 
-- **Chile Abierto** ![Active](https://img.shields.io/badge/5_endpoints-active-brightgreen)
-  - 🌐 [https://www.chileabierto.cl/api](https://www.chileabierto.cl/api)
-  - 📝 API pública con indicadores comunales de Chile: economía, demografía, educación, salud, seguridad, medio ambiente y gobierno. No requiere autenticación, 60 req/min
-  - **Endpoints:**
-    - ✅ `301` `redirect` `GET` [`https://chileabierto.cl/api/v1/comunas`](https://chileabierto.cl/api/v1/comunas) — Retorna listado de todas las comunas con datos básicos. Filtros: region, search
-    - ✅ `301` `redirect` `GET` [`https://chileabierto.cl/api/v1/comunas/13101`](https://chileabierto.cl/api/v1/comunas/13101) — Retorna datos de una comuna específica con todos sus indicadores. Parámetro: code
-    - ✅ `301` `redirect` `GET` [`https://chileabierto.cl/api/v1/indicators`](https://chileabierto.cl/api/v1/indicators) — Retorna listado de todos los indicadores disponibles con metadatos. Filtro: category
-    - ✅ `301` `redirect` `GET` [`https://chileabierto.cl/api/v1/indicators/poverty_rate_pct`](https://chileabierto.cl/api/v1/indicators/poverty_rate_pct) — Retorna metadatos de un indicador con valores de todas las comunas. Parámetro: code
-    - ✅ `301` `redirect` `GET` [`https://chileabierto.cl/api/v1/compare?comunas=13101,13119&indicators=crime_rate_per_100k,poverty_rate_pct`](https://chileabierto.cl/api/v1/compare?comunas=13101,13119&indicators=crime_rate_per_100k,poverty_rate_pct) — Compara 2+ comunas en múltiples indicadores. Parámetros: comunas, indicators
-
 - **ChileAtiende** ![Active](https://img.shields.io/badge/3_endpoints-active-brightgreen)
   - 🌐 [https://www.chileatiende.gob.cl/desarrolladores](https://www.chileatiende.gob.cl/desarrolladores)
   - 📝 API REST del Portal de Servicios del Estado, con fichas de trámites, servicios (instituciones) y sucursales en formato JSON o XML, requiere access_token
@@ -76,13 +66,14 @@
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://www.chileencifras.cl/api/datos/v1/`](https://www.chileencifras.cl/api/datos/v1/) — Lista de conjuntos de datos disponibles (sin llave); cada conjunto se consulta en /api/datos/v1/{recurso} con X-API-Key
 
-- **ClaveÚnica - Identidad Digital del Estado** ![Active](https://img.shields.io/badge/3_endpoints-active-brightgreen)
+- **ClaveÚnica - Identidad Digital del Estado** ![Active](https://img.shields.io/badge/4_endpoints-active-brightgreen)
   - 🌐 [https://accounts.claveunica.gob.cl](https://accounts.claveunica.gob.cl)
   - 📝 Proveedor de identidad digital OpenID Connect / OAuth 2.0 del Estado chileno para autenticar ciudadanos en servicios públicos y privados
   - **Endpoints:**
-    - ✅ 🔑 `302` `redirect` `GET` [`https://accounts.claveunica.gob.cl/openid/authorize`](https://accounts.claveunica.gob.cl/openid/authorize) — Inicio del flujo de autorización. Requiere client_id, response_type=code, scope y redirect_uri; redirige al login de ClaveÚnica
+    - ✅ 🔑 `302` `redirect` `GET` [`https://accounts.claveunica.gob.cl/openid/authorize`](https://accounts.claveunica.gob.cl/openid/authorize) — Inicio del flujo de autorización. Requiere client_id, response_type=code, scope y redirect_uri; redirige al login de ClaveÚnica. Sin un client_id válido redirige a /accounts/error (comportamiento esperado)
     - ✅ 🔑 `405` `Other` `POST` [`https://accounts.claveunica.gob.cl/openid/token`](https://accounts.claveunica.gob.cl/openid/token) — Canjea el authorization code por access_token e id_token
     - ✅ 🔑 `401` `auth_required` `GET` [`https://accounts.claveunica.gob.cl/openid/userinfo`](https://accounts.claveunica.gob.cl/openid/userinfo) — Datos del usuario autenticado (RUN, nombre, correo) a partir del access token obtenido en /openid/token
+    - ✅ `200` `JSON` `GET` [`https://accounts.claveunica.gob.cl/openid/.well-known/openid-configuration`](https://accounts.claveunica.gob.cl/openid/.well-known/openid-configuration) — Metadatos OpenID Connect: endpoints de autorización, token y userinfo, scopes y algoritmos soportados
 
 - **CNE - API de Combustibles**
   - 🌐 [https://apidocs.cne.cl/](https://apidocs.cne.cl/)
@@ -175,15 +166,15 @@
     - ✅ `200` `JSON` `GET` [`https://api.presupuestoabierto.gob.cl/api/v1/providers/96987050-9`](https://api.presupuestoabierto.gob.cl/api/v1/providers/96987050-9) — Ficha de un proveedor o receptor de recursos del Estado por RUT (ejemplo: 96987050-9). Patrón: /api/v1/providers/{rut}
     - ✅ `200` `JSON` `GET` [`https://api.presupuestoabierto.gob.cl/api/v1/data/pagos?group-by=[%22partida%22,%22capitulo%22,%22area%22]&where={%22periodo%22:2026}`](https://api.presupuestoabierto.gob.cl/api/v1/data/pagos?group-by=[%22partida%22,%22capitulo%22,%22area%22]&where={%22periodo%22:2026}) — Consulta de pagos del Gobierno Central agrupados por partida, capítulo y área para el periodo 2026. Retorna JSON con totales y detalles de pagos
 
-- **Rielx** ![Active](https://img.shields.io/badge/4_endpoints-active-brightgreen)
-  - 🌐 [https://rielx.ai/devs](https://rielx.ai/devs)
-  - 📜 [OpenAPI Spec](https://rielx.ai/openapi.json)
+- **Propilot (ex Rielx)** ![Active](https://img.shields.io/badge/4_endpoints-active-brightgreen)
+  - 🌐 [https://propilot.ai/devs](https://propilot.ai/devs)
+  - 📜 [OpenAPI Spec](https://propilot.ai/openapi.json)
   - 📝 API REST y servidor MCP para consultar registros públicos estructurados de Chile (empresas SII/RES, combustibles CNE, carreras MiFuturo, Bonos PAD Fonasa, indicadores macro y compras públicas) con fuente oficial y período
   - **Endpoints:**
-    - ✅ `200` `JSON` `GET` [`https://rielx.ai/api/cl/fuels?comuna=nunoa&fuel=93&limit=10`](https://rielx.ai/api/cl/fuels?comuna=nunoa&fuel=93&limit=10) — Precios actualizados de combustibles por estación y comuna desde CNE Bencina en Línea
-    - ✅ `200` `JSON` `GET` [`https://rielx.ai/api/cl/education/careers?q=Medicina&exact=true&limit=10`](https://rielx.ai/api/cl/education/careers?q=Medicina&exact=true&limit=10) — Ingresos medianos, empleabilidad y aranceles de carreras de educación superior en Chile (MINEDUC MiFuturo)
-    - ✅ `200` `JSON` `GET` [`https://rielx.ai/api/cl/health-insurance/pad?limit=10`](https://rielx.ai/api/cl/health-insurance/pad?limit=10) — Aranceles, bonificación y copago fijo de prestaciones PAD de FONASA
-    - ✅ `200` `JSON` `GET` [`https://rielx.ai/api/cl/chile-hoy/v2`](https://rielx.ai/api/cl/chile-hoy/v2) — Series económicas y pulso mensual de Chile (BCCh, INE, CEN, CMF, ODEPA y compras públicas)
+    - ✅ `200` `JSON` `GET` [`https://propilot.ai/api/cl/fuels?comuna=nunoa&fuel=93&limit=10`](https://propilot.ai/api/cl/fuels?comuna=nunoa&fuel=93&limit=10) — Precios actualizados de combustibles por estación y comuna desde CNE Bencina en Línea
+    - ✅ `200` `JSON` `GET` [`https://propilot.ai/api/cl/education/careers?q=Medicina&exact=true&limit=10`](https://propilot.ai/api/cl/education/careers?q=Medicina&exact=true&limit=10) — Ingresos medianos, empleabilidad y aranceles de carreras de educación superior en Chile (MINEDUC MiFuturo)
+    - ✅ `200` `JSON` `GET` [`https://propilot.ai/api/cl/health-insurance/pad?limit=10`](https://propilot.ai/api/cl/health-insurance/pad?limit=10) — Aranceles, bonificación y copago fijo de prestaciones PAD de FONASA
+    - ✅ `200` `JSON` `GET` [`https://propilot.ai/api/cl/chile-hoy/v2`](https://propilot.ai/api/cl/chile-hoy/v2) — Series económicas y pulso mensual de Chile (BCCh, INE, CEN, CMF, ODEPA y compras públicas)
 
 - **Senado de Chile - Datos Abiertos Legislativos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://www.senado.cl/transparencia/datos-abiertos-legislativos](https://www.senado.cl/transparencia/datos-abiertos-legislativos)

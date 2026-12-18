@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:42:54.757Z"
+      "last_checked": "2026-12-18T20:50:00.840Z"
     },
     {
       "id": "odepa-package-search",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:42:56.855Z"
+      "last_checked": "2026-12-18T20:50:02.895Z"
     }
   ]
 }

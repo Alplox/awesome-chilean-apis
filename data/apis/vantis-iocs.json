@@ -18,7 +18,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "Other",
-      "last_checked": "2026-12-18T18:36:53.576Z"
+      "last_checked": "2026-12-18T20:52:57.272Z"
     },
     {
       "id": "vantis-iocs-csv",
@@ -31,7 +31,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "CSV",
-      "last_checked": "2026-12-18T18:36:55.536Z"
+      "last_checked": "2026-12-18T20:52:59.078Z"
     },
     {
       "id": "vantis-iocs-json",
@@ -44,7 +44,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-18T18:36:57.551Z"
+      "last_checked": "2026-12-18T20:53:01.022Z"
     }
   ]
 }

@@ -16,7 +16,7 @@
       "format": "JSON",
       "description": "Convierte transferencias bancarias en pagos digitales",
       "status": "active",
-      "last_checked": "2026-12-12T21:39:28.207Z",
+      "last_checked": "2026-12-18T20:48:30.727Z",
       "last_status_code": 403,
       "last_response_format": "auth_required"
     },
@@ -29,7 +29,7 @@
       "format": "JSON",
       "description": "Automatiza cobros recurrentes",
       "status": "active",
-      "last_checked": "2026-12-12T21:39:30.142Z",
+      "last_checked": "2026-12-18T20:48:32.646Z",
       "last_status_code": 405,
       "last_response_format": "Other"
     },
@@ -42,7 +42,7 @@
       "format": "JSON",
       "description": "Open Finance Khipu: datos bancarios de empresas en Chile. Requiere credenciales de partner; el gateway solo enruta rutas exactas",
       "status": "active",
-      "last_checked": "2026-12-12T21:39:30.228Z",
+      "last_checked": "2026-12-18T20:48:32.739Z",
       "last_status_code": 404,
       "last_response_format": "auth_required",
       "last_error": "HTTP 404 (auth required)"

@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:42:29.912Z"
+      "last_checked": "2026-12-18T20:45:51.745Z"
     },
     {
       "id": "chilexpress-cotizador",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 404,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:42:31.090Z",
+      "last_checked": "2026-12-18T20:45:53.215Z",
       "last_error": "HTTP 404 (auth required)"
     },
     {
@@ -44,7 +44,7 @@
       "status": "active",
       "last_status_code": 400,
       "last_response_format": "Other",
-      "last_checked": "2026-12-12T21:42:33.097Z"
+      "last_checked": "2026-12-18T20:45:55.163Z"
     }
   ]
 }

@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:42:52.431Z"
+      "last_checked": "2026-12-18T20:50:09.369Z"
     },
     {
       "id": "presupuesto-abierto-pagos",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:42:54.141Z"
+      "last_checked": "2026-12-18T20:50:11.188Z"
     }
   ]
 }

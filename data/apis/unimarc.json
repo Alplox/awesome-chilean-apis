@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 403,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-14T03:38:11.598Z"
+      "last_checked": "2026-12-18T20:52:56.745Z"
     },
     {
       "id": "unimarc-mas-buscados",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 403,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-14T03:38:11.699Z"
+      "last_checked": "2026-12-18T20:52:56.852Z"
     }
   ]
 }

@@ -14,7 +14,7 @@
       "format": "JSON",
       "description": "Animales en adopción, perdidos y encontrados por región",
       "status": "active",
-      "last_checked": "2026-12-12T21:39:33.540Z",
+      "last_checked": "2026-12-18T20:48:26.266Z",
       "last_status_code": 200,
       "last_response_format": "JSON"
     }

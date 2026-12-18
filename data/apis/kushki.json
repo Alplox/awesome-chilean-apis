@@ -16,7 +16,7 @@
       "format": "JSON",
       "description": "Pagos globales con múltiples medios de pago",
       "status": "active",
-      "last_checked": "2026-12-12T21:39:31.417Z",
+      "last_checked": "2026-12-18T20:48:37.259Z",
       "last_status_code": 403,
       "last_response_format": "auth_required"
     }

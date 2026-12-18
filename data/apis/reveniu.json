@@ -16,7 +16,7 @@
       "format": "JSON",
       "description": "Planes de suscripcion via POST con header Reveniu-Secret-Key. Verificado: sin key responde 401",
       "status": "active",
-      "last_checked": "2026-12-12T21:39:32.066Z",
+      "last_checked": "2026-12-18T20:50:40.870Z",
       "last_status_code": 301,
       "last_response_format": "redirect",
       "last_error": "HTTP 301"

@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "XML",
-      "last_checked": "2026-12-12T21:42:49.527Z"
+      "last_checked": "2026-12-18T20:48:26.573Z"
     },
     {
       "id": "ide-ciclovias-featureserver",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:42:50.053Z"
+      "last_checked": "2026-12-18T20:48:27.075Z"
     }
   ]
 }

@@ -18,7 +18,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:43:14.015Z"
+      "last_checked": "2026-12-18T20:52:53.157Z"
     },
     {
       "id": "toolrail-feriados",
@@ -31,7 +31,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:43:16.049Z"
+      "last_checked": "2026-12-18T20:52:53.672Z"
     }
   ]
 }

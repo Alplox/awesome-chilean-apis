@@ -1,15 +1,15 @@
 {
   "id": "rielx",
-  "name": "Rielx",
-  "url": "https://rielx.ai/devs",
-  "openapi": "https://rielx.ai/openapi.json",
+  "name": "Propilot (ex Rielx)",
+  "url": "https://propilot.ai/devs",
+  "openapi": "https://propilot.ai/openapi.json",
   "category": "government",
   "description": "API REST y servidor MCP para consultar registros públicos estructurados de Chile (empresas SII/RES, combustibles CNE, carreras MiFuturo, Bonos PAD Fonasa, indicadores macro y compras públicas) con fuente oficial y período",
   "endpoints": [
     {
       "id": "rielx-cl-fuels",
       "name": "Precios de Combustibles CNE por Comuna",
-      "url": "https://rielx.ai/api/cl/fuels?comuna=nunoa&fuel=93&limit=10",
+      "url": "https://propilot.ai/api/cl/fuels?comuna=nunoa&fuel=93&limit=10",
       "method": "GET",
       "auth": "none",
       "format": "JSON",
@@ -17,12 +17,12 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T01:22:06.438Z"
+      "last_checked": "2026-12-18T22:58:39.814Z"
     },
     {
       "id": "rielx-cl-careers",
       "name": "Sueldos y Empleabilidad de Carreras MiFuturo",
-      "url": "https://rielx.ai/api/cl/education/careers?q=Medicina&exact=true&limit=10",
+      "url": "https://propilot.ai/api/cl/education/careers?q=Medicina&exact=true&limit=10",
       "method": "GET",
       "auth": "none",
       "format": "JSON",
@@ -30,12 +30,12 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T01:22:06.935Z"
+      "last_checked": "2026-12-18T22:58:41.393Z"
     },
     {
       "id": "rielx-cl-pad",
       "name": "Bonos PAD Fonasa",
-      "url": "https://rielx.ai/api/cl/health-insurance/pad?limit=10",
+      "url": "https://propilot.ai/api/cl/health-insurance/pad?limit=10",
       "method": "GET",
       "auth": "none",
       "format": "JSON",
@@ -43,12 +43,12 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T01:22:08.960Z"
+      "last_checked": "2026-12-18T22:58:43.390Z"
     },
     {
       "id": "rielx-cl-chile-hoy",
       "name": "Chile Hoy v2 — Indicadores Macro y Pulso",
-      "url": "https://rielx.ai/api/cl/chile-hoy/v2",
+      "url": "https://propilot.ai/api/cl/chile-hoy/v2",
       "method": "GET",
       "auth": "none",
       "format": "JSON",
@@ -56,7 +56,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T01:22:11.540Z"
+      "last_checked": "2026-12-18T22:58:45.923Z"
     }
   ]
 }

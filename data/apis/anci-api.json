@@ -18,7 +18,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-18T18:43:32.457Z"
+      "last_checked": "2026-12-18T20:44:26.775Z"
     },
     {
       "id": "anci-api-noticias",
@@ -31,7 +31,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-18T18:43:32.609Z"
+      "last_checked": "2026-12-18T20:44:27.029Z"
     },
     {
       "id": "anci-api-documentos",
@@ -44,7 +44,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-18T18:43:34.539Z"
+      "last_checked": "2026-12-18T20:44:28.949Z"
     },
     {
       "id": "anci-api-eventos",
@@ -55,9 +55,9 @@
       "format": "JSON",
       "description": "Eventos aún no finalizados, en orden cronológico; paginación page/page_size",
       "status": "active",
-      "last_status_code": 200,
-      "last_response_format": "JSON",
-      "last_checked": "2026-12-18T18:43:36.527Z"
+      "last_status_code": 429,
+      "last_response_format": "Other",
+      "last_checked": "2026-12-18T20:44:30.898Z"
     },
     {
       "id": "anci-api-galerias",
@@ -68,9 +68,9 @@
       "format": "JSON",
       "description": "Galerías de imágenes de ANCI; paginación page/page_size",
       "status": "active",
-      "last_status_code": 200,
+      "last_status_code": 429,
       "last_response_format": "Other",
-      "last_checked": "2026-12-18T18:43:38.481Z"
+      "last_checked": "2026-12-18T20:44:32.895Z"
     }
   ]
 }

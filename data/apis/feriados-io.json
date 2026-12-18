@@ -18,7 +18,7 @@
       "status": "active",
       "last_status_code": 401,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:40:49.014Z"
+      "last_checked": "2026-12-18T20:47:12.031Z"
     },
     {
       "id": "feriados-io-holidays",
@@ -31,7 +31,7 @@
       "status": "active",
       "last_status_code": 401,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:40:50.917Z"
+      "last_checked": "2026-12-18T20:47:13.927Z"
     },
     {
       "id": "feriados-io-is-business-day",
@@ -44,7 +44,7 @@
       "status": "active",
       "last_status_code": 401,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:40:52.917Z"
+      "last_checked": "2026-12-18T20:47:15.918Z"
     },
     {
       "id": "feriados-io-next-holiday",
@@ -57,7 +57,7 @@
       "status": "active",
       "last_status_code": 401,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:40:54.925Z"
+      "last_checked": "2026-12-18T20:47:17.930Z"
     },
     {
       "id": "feriados-io-calendar",
@@ -70,7 +70,7 @@
       "status": "active",
       "last_status_code": 401,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:40:56.929Z"
+      "last_checked": "2026-12-18T20:47:19.914Z"
     },
     {
       "id": "feriados-io-business-days-add",
@@ -83,7 +83,7 @@
       "status": "active",
       "last_status_code": 401,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:40:58.943Z"
+      "last_checked": "2026-12-18T20:47:21.905Z"
     }
   ]
 }

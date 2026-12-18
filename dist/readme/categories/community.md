@@ -1,16 +1,15 @@
 <a id="cat-community"></a>
 
-# 🤝 Comunidad y Otros (7 APIs · 19 endpoints)
+# 🤝 Comunidad y Otros (7 APIs · 18 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
 **APIs comunitarias, adopción animal, feriados y utilidades varias**
 
-- **boostr.cl - APIs de Uso Libre** ![Active](https://img.shields.io/badge/5_endpoints-active-brightgreen) ![freemium](https://img.shields.io/badge/freemium-orange)
+- **boostr.cl - APIs de Uso Libre** ![Active](https://img.shields.io/badge/4_endpoints-active-brightgreen) ![freemium](https://img.shields.io/badge/freemium-orange)
   - 🌐 [https://docs.boostr.cl/reference/welcome](https://docs.boostr.cl/reference/welcome)
   - 📝 Colección de APIs útiles y gratuitas para diversos propósitos
   - **Endpoints:**
-    - ✅ `301` `redirect` `GET` [`https://api.boostr.cl/`](https://api.boostr.cl/) — Múltiples APIs de uso libre
     - ✅ 🔑 `403` `auth_required` `GET` [`https://api.boostr.cl/vehicle/{patente}.json`](https://api.boostr.cl/vehicle/{patente}.json) — Información del vehículo: marca, modelo, año, motor, transmisión, tipo combustible
     - ✅ `403` `auth_required` `GET` [`https://api.boostr.cl/holidays.json`](https://api.boostr.cl/holidays.json) — Todos los días feriados del año actual en Chile
     - ✅ `403` `auth_required` `GET` [`https://api.boostr.cl/sismos.json`](https://api.boostr.cl/sismos.json) — Información sísmológica reciente de Chile. Fuente: sismologia.cl

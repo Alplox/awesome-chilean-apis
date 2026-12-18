@@ -14,7 +14,7 @@
       "format": "JSON",
       "description": "Licitaciones diarias, por código, diarias por estado, por día, por estado y día, por código de organismo público o proveedor",
       "status": "active",
-      "last_checked": "2026-12-12T21:38:51.013Z",
+      "last_checked": "2026-12-18T20:45:40.301Z",
       "last_status_code": 200,
       "last_response_format": "JSON"
     },
@@ -27,7 +27,7 @@
       "format": "JSON",
       "description": "Permite obtener, de forma estructurada y paginada, la información publicada en el mecanismo Compra Ágil de Mercado Público",
       "status": "active",
-      "last_checked": "2026-12-12T21:38:51.517Z",
+      "last_checked": "2026-12-18T20:45:40.818Z",
       "last_status_code": 403,
       "last_response_format": "auth_required"
     },
@@ -40,7 +40,7 @@
       "format": "JSON",
       "description": "Órdenes de compra diarias, de compra por código, de compra diarias por estado, de compra por día, de compra por estado y día, de compra por código de organismo público o proveedor",
       "status": "active",
-      "last_checked": "2026-12-12T21:38:52.336Z",
+      "last_checked": "2026-12-18T20:45:41.858Z",
       "last_status_code": 200,
       "last_response_format": "JSON"
     },
@@ -53,7 +53,7 @@
       "format": "JSON",
       "description": "Lista todos los organismos públicos de la plataforma Mercado Público",
       "status": "active",
-      "last_checked": "2026-12-12T21:38:54.470Z",
+      "last_checked": "2026-12-18T20:45:43.556Z",
       "last_status_code": 200,
       "last_response_format": "JSON"
     }

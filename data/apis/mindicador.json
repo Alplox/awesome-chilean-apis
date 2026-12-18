@@ -14,9 +14,10 @@
       "format": "JSON",
       "description": "Indicadores diarios e históricos en formato JSON",
       "status": "active",
-      "last_checked": "2026-12-12T21:38:57.882Z",
-      "last_status_code": 200,
-      "last_response_format": "JSON"
+      "last_checked": "2026-12-18T20:49:23.354Z",
+      "last_status_code": 301,
+      "last_response_format": "redirect",
+      "last_error": "HTTP 301"
     }
   ]
 }

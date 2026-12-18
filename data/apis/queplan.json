@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T01:09:13.073Z"
+      "last_checked": "2026-12-18T20:50:12.000Z"
     },
     {
       "id": "queplan-menu",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T01:09:14.864Z"
+      "last_checked": "2026-12-18T20:50:14.530Z"
     },
     {
       "id": "queplan-business-line",
@@ -43,7 +43,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T01:09:16.886Z"
+      "last_checked": "2026-12-18T20:50:15.790Z"
     },
     {
       "id": "queplan-sitemap-static",
@@ -56,7 +56,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "XML",
-      "last_checked": "2026-12-14T01:09:16.967Z"
+      "last_checked": "2026-12-18T20:50:16.507Z"
     },
     {
       "id": "queplan-sitemap-landings",
@@ -69,7 +69,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "XML",
-      "last_checked": "2026-12-14T01:09:18.937Z"
+      "last_checked": "2026-12-18T20:50:18.297Z"
     },
     {
       "id": "queplan-sitemap-productos",
@@ -82,7 +82,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "XML",
-      "last_checked": "2026-12-14T01:09:20.939Z"
+      "last_checked": "2026-12-18T20:50:21.078Z"
     },
     {
       "id": "queplan-sitemap-productos-isapres",
@@ -95,7 +95,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "XML",
-      "last_checked": "2026-12-14T01:09:22.936Z"
+      "last_checked": "2026-12-18T20:50:22.774Z"
     },
     {
       "id": "queplan-sitemap-organizations",
@@ -108,7 +108,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "XML",
-      "last_checked": "2026-12-14T01:09:24.966Z"
+      "last_checked": "2026-12-18T20:50:24.503Z"
     }
   ]
 }

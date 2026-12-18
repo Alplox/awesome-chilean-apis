@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "HTML",
-      "last_checked": "2026-12-12T21:38:45.412Z"
+      "last_checked": "2026-12-18T20:45:04.523Z"
     },
     {
       "id": "bcn-datos-recurso",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:38:45.841Z"
+      "last_checked": "2026-12-18T20:45:06.482Z"
     }
   ]
 }

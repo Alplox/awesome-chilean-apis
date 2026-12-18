@@ -18,7 +18,7 @@
       "status": "active",
       "last_status_code": 405,
       "last_response_format": "Other",
-      "last_checked": "2026-12-18T18:23:42.033Z"
+      "last_checked": "2026-12-18T20:49:24.579Z"
     },
     {
       "id": "misp-csirt-ioc-ip-amenazas",
@@ -31,7 +31,7 @@
       "status": "active",
       "last_status_code": 405,
       "last_response_format": "Other",
-      "last_checked": "2026-12-18T18:23:43.951Z"
+      "last_checked": "2026-12-18T20:49:26.509Z"
     },
     {
       "id": "misp-csirt-ioc-dominios",
@@ -44,7 +44,7 @@
       "status": "active",
       "last_status_code": 405,
       "last_response_format": "Other",
-      "last_checked": "2026-12-18T18:23:45.955Z"
+      "last_checked": "2026-12-18T20:49:28.504Z"
     },
     {
       "id": "misp-csirt-ioc-hashes",
@@ -57,7 +57,7 @@
       "status": "active",
       "last_status_code": 405,
       "last_response_format": "Other",
-      "last_checked": "2026-12-18T18:23:47.953Z"
+      "last_checked": "2026-12-18T20:49:30.548Z"
     },
     {
       "id": "misp-csirt-ioc-urls",
@@ -70,7 +70,7 @@
       "status": "active",
       "last_status_code": 405,
       "last_response_format": "Other",
-      "last_checked": "2026-12-18T18:23:49.956Z"
+      "last_checked": "2026-12-18T20:49:32.531Z"
     },
     {
       "id": "misp-csirt-ioc-archivos",
@@ -83,7 +83,7 @@
       "status": "active",
       "last_status_code": 405,
       "last_response_format": "Other",
-      "last_checked": "2026-12-18T18:23:51.975Z"
+      "last_checked": "2026-12-18T20:49:34.515Z"
     },
     {
       "id": "misp-csirt-ioc-correos-phishing",
@@ -96,7 +96,7 @@
       "status": "active",
       "last_status_code": 405,
       "last_response_format": "Other",
-      "last_checked": "2026-12-18T18:23:53.956Z"
+      "last_checked": "2026-12-18T20:49:36.514Z"
     },
     {
       "id": "misp-csirt-apt-info",
@@ -109,7 +109,7 @@
       "status": "active",
       "last_status_code": 405,
       "last_response_format": "Other",
-      "last_checked": "2026-12-18T18:23:55.980Z"
+      "last_checked": "2026-12-18T20:49:38.519Z"
     },
     {
       "id": "misp-csirt-apt-ttp",
@@ -122,7 +122,7 @@
       "status": "active",
       "last_status_code": 405,
       "last_response_format": "Other",
-      "last_checked": "2026-12-18T18:23:57.980Z"
+      "last_checked": "2026-12-18T20:49:40.515Z"
     },
     {
       "id": "misp-csirt-ttp-info",
@@ -135,7 +135,7 @@
       "status": "active",
       "last_status_code": 405,
       "last_response_format": "Other",
-      "last_checked": "2026-12-18T18:23:59.960Z"
+      "last_checked": "2026-12-18T20:49:42.518Z"
     }
   ]
 }

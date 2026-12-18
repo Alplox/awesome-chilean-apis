@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:40:12.951Z"
+      "last_checked": "2026-12-18T20:49:54.673Z"
     },
     {
       "id": "observatorio-metadata",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:40:14.859Z"
+      "last_checked": "2026-12-18T20:49:56.542Z"
     },
     {
       "id": "observatorio-data",
@@ -43,7 +43,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-12T21:40:16.886Z"
+      "last_checked": "2026-12-18T20:49:58.564Z"
     }
   ]
 }

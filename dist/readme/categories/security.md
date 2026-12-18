@@ -20,8 +20,8 @@
     - ✅ `200` `JSON` `GET` [`https://anci.gob.cl/api/v1/alerts/`](https://anci.gob.cl/api/v1/alerts/) — Alertas con IoC, vulnerabilidades y evidencias; filtros from_date/to_date y paginación page/page_size
     - ✅ `200` `JSON` `GET` [`https://anci.gob.cl/api/v1/news/`](https://anci.gob.cl/api/v1/news/) — Artículos publicados por ANCI, más recientes primero; paginación page/page_size
     - ✅ `200` `JSON` `GET` [`https://anci.gob.cl/api/v1/documents/`](https://anci.gob.cl/api/v1/documents/) — Documentos publicados con título, descripción y archivo; paginación page/page_size
-    - ✅ `200` `JSON` `GET` [`https://anci.gob.cl/api/v1/events/`](https://anci.gob.cl/api/v1/events/) — Eventos aún no finalizados, en orden cronológico; paginación page/page_size
-    - ✅ `200` `Other` `GET` [`https://anci.gob.cl/api/v1/galleries/`](https://anci.gob.cl/api/v1/galleries/) — Galerías de imágenes de ANCI; paginación page/page_size
+    - ✅ `429` `Other` `GET` [`https://anci.gob.cl/api/v1/events/`](https://anci.gob.cl/api/v1/events/) — Eventos aún no finalizados, en orden cronológico; paginación page/page_size
+    - ✅ `429` `Other` `GET` [`https://anci.gob.cl/api/v1/galleries/`](https://anci.gob.cl/api/v1/galleries/) — Galerías de imágenes de ANCI; paginación page/page_size
 
 - **Censys - Búsqueda de Hosts Expuestos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://docs.censys.com](https://docs.censys.com)

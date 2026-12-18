@@ -16,7 +16,7 @@
       "status": "active",
       "last_status_code": 403,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:38:46.717Z"
+      "last_checked": "2026-12-18T20:45:35.249Z"
     },
     {
       "id": "chileatiende-servicios",
@@ -29,7 +29,7 @@
       "status": "active",
       "last_status_code": 403,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:38:48.147Z"
+      "last_checked": "2026-12-18T20:45:37.172Z"
     },
     {
       "id": "chileatiende-sucursales",
@@ -42,7 +42,7 @@
       "status": "active",
       "last_status_code": 403,
       "last_response_format": "auth_required",
-      "last_checked": "2026-12-12T21:38:50.164Z"
+      "last_checked": "2026-12-18T20:45:39.305Z"
     }
   ]
 }

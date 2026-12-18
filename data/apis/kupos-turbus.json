@@ -17,7 +17,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T03:37:18.588Z"
+      "last_checked": "2026-12-18T20:48:33.738Z"
     },
     {
       "id": "kupos-turbus-ciudades",
@@ -30,7 +30,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T03:37:20.156Z"
+      "last_checked": "2026-12-18T20:48:35.257Z"
     },
     {
       "id": "kupos-turbus-ciudades-operador",
@@ -43,7 +43,7 @@
       "status": "active",
       "last_status_code": 200,
       "last_response_format": "JSON",
-      "last_checked": "2026-12-14T03:37:22.183Z"
+      "last_checked": "2026-12-18T20:48:37.036Z"
     }
   ]
 }
