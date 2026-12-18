@@ -9,17 +9,19 @@ import {
   ALLOWED_RESPONSE_FORMATS,
   ALLOWED_PRICING,
   ALLOWED_TYPES,
+  readJson,
 } from '../../lib/api-utils.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..', '..');
 
-/** Categorías válidas para el campo `category` (deben existir en categories.json). */
-const CATEGORY_KEYS = [
-  'government', 'finance', 'transport', 'weather', 'environment',
-  'education', 'health', 'maps', 'business', 'utilities',
-  'notifications', 'community',
-];
+/** Categorías válidas: las claves de config/categories.json. Si el JSON no se puede leer, validateCategories reporta el error. */
+let CATEGORY_KEYS = [];
+try {
+  CATEGORY_KEYS = Object.keys(readJson('config/categories.json'));
+} catch {
+  // config/categories.json se valida aparte
+}
 
 /** Contadores globales de problemas detectados en toda la ejecución. */
 let errors = 0;
@@ -311,16 +313,16 @@ function validateWatchlist() {
 }
 
 /**
- * Valida la estructura mínima de `categories.json`
+ * Valida la estructura mínima de `config/categories.json`
  * (label, slugs y order por categoría).
  */
 function validateCategories() {
-  console.log('📦 Validating categories.json...\n');
+  console.log('📦 Validating config/categories.json...\n');
   let data;
   try {
-    data = JSON.parse(readFileSync(join(ROOT, 'categories.json'), 'utf-8'));
+    data = JSON.parse(readFileSync(join(ROOT, 'config', 'categories.json'), 'utf-8'));
   } catch (e) {
-    error('categories.json', `Cannot parse: ${/** @type {Error} */(e).message}`);
+    error('config/categories.json', `Cannot parse: ${/** @type {Error} */(e).message}`);
     return;
   }
 
@@ -331,13 +333,13 @@ function validateCategories() {
   }
 }
 
-/** Verifica que `regions.json` sea JSON parseable. */
+/** Verifica que `config/regions.json` sea JSON parseable. */
 function validateRegions() {
-  console.log('📦 Validating regions.json...\n');
+  console.log('📦 Validating config/regions.json...\n');
   try {
-    JSON.parse(readFileSync(join(ROOT, 'regions.json'), 'utf-8'));
+    JSON.parse(readFileSync(join(ROOT, 'config', 'regions.json'), 'utf-8'));
   } catch (e) {
-    error('regions.json', `Cannot parse: ${/** @type {Error} */(e).message}`);
+    error('config/regions.json', `Cannot parse: ${/** @type {Error} */(e).message}`);
   }
 }
 

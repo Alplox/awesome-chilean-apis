@@ -1,14 +1,14 @@
 <a id="watchlist"></a>
 
-# 🗂️ Sin endpoint verificado (30 entradas)
+# 🗂️ Sin endpoint verificado (35 entradas)
 
 [⬅ Volver al índice](../../../README.md)
 
 Sitios y servicios **útiles** que todavía no cumplen el estándar de la base de datos: no tienen un endpoint de API público y verificable. Se listan para no perderlos de vista; cuando aparezca uno se promueven a `apis-database.json`.
 
-🔌 30 APIs
+🔌 35 APIs
 
-## 🔌 APIs pendientes de endpoint (30)
+## 🔌 APIs pendientes de endpoint (35)
 
 APIs reales o anunciadas sin endpoint público verificable: requieren credenciales o convenio, o su host está caído.
 
@@ -157,5 +157,25 @@ APIs reales o anunciadas sin endpoint público verificable: requieren credencial
   - 🌐 [https://www.imperial.cl/](https://www.imperial.cl/)
   - 📝 API REST de la tienda Imperial sobre Oracle Commerce Cloud: categorías, países de envío y configuración pública.
   - ⏳ En Firefox devuelve JSON, pero vía HTTP es intermitente: responde 200 con headers y 520 (Cloudflare) en otras ejecuciones.
+- **CSCHILE - Inteligencia de Amenazas** · 🛡️ Seguridad y Ciberseguridad
+  - 🌐 [https://www.cschile.com/inteligencia.html](https://www.cschile.com/inteligencia.html)
+  - 📝 Servicios de inteligencia de amenazas para OIV: análisis APT, vulnerabilidades, OSINT regional, feeds de IoC y cumplimiento de la Ley 21.663
+  - ⏳ Solo página comercial de servicios; no expone API ni feed público de IoC verificable
+- **CiberBlindaje - Threat Hunting & Intelligence** · 🛡️ Seguridad y Ciberseguridad
+  - 🌐 [https://ciberblindaje.cl/servicios/threat-hunting.html](https://ciberblindaje.cl/servicios/threat-hunting.html)
+  - 📝 Servicios de threat hunting, CTI regional, monitoreo de dark web y feeds de IoC (YARA/Sigma) para empresas chilenas
+  - ⏳ Los feeds de IoC forman parte del servicio contratado; no hay API ni feed público verificado
+- **SOC Research** · 🛡️ Seguridad y Ciberseguridad
+  - 🌐 [https://soc-research.com](https://soc-research.com)
+  - 📝 Consultora de ciberseguridad con base de IoC, análisis de ransomware y amenazas locales
+  - ⏳ El sitio no responde (error de conexión) al validar y no se pudo confirmar una API pública de IoC
+- **AlienVault OTX - Open Threat Exchange** · 🛡️ Seguridad y Ciberseguridad
+  - 🌐 [https://otx.alienvault.com/api](https://otx.alienvault.com/api)
+  - 📝 Plataforma comunitaria de threat intelligence: pulses con indicadores (IP, dominios, URLs, hashes), actores, malware y metadato targeted_countries
+  - ⏳ La API exige API key (403 sin credenciales) y no se pudo confirmar un filtro por país del lado del servidor; el filtro por Chile sería del lado del cliente sobre targeted_countries
+- **IPinfo - Geolocalización e IP Intelligence** · 🛡️ Seguridad y Ciberseguridad
+  - 🌐 [https://ipinfo.io/developers](https://ipinfo.io/developers)
+  - 📝 Geolocalización de IPs, ASN, detección de VPN/proxy/Tor/hosting y redes por organización, con nivel Lite gratuito
+  - ⏳ Sin endpoint ni filtro por país: country_code es un campo de la respuesta por IP; filtrar Chile requiere la base de datos descargable o filtrado del lado del cliente
 
 [⬆ Volver al índice](../../../README.md)

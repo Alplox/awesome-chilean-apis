@@ -498,5 +498,50 @@
     "description": "API REST de la tienda Imperial sobre Oracle Commerce Cloud: categorías, países de envío y configuración pública.",
     "reason": "En Firefox devuelve JSON, pero vía HTTP es intermitente: responde 200 con headers y 520 (Cloudflare) en otras ejecuciones.",
     "endpoints": []
+  },
+  {
+    "id": "cschile-inteligencia",
+    "name": "CSCHILE - Inteligencia de Amenazas",
+    "url": "https://www.cschile.com/inteligencia.html",
+    "category": "security",
+    "description": "Servicios de inteligencia de amenazas para OIV: análisis APT, vulnerabilidades, OSINT regional, feeds de IoC y cumplimiento de la Ley 21.663",
+    "reason": "Solo página comercial de servicios; no expone API ni feed público de IoC verificable",
+    "endpoints": []
+  },
+  {
+    "id": "ciberblindaje-threat-hunting",
+    "name": "CiberBlindaje - Threat Hunting & Intelligence",
+    "url": "https://ciberblindaje.cl/servicios/threat-hunting.html",
+    "category": "security",
+    "description": "Servicios de threat hunting, CTI regional, monitoreo de dark web y feeds de IoC (YARA/Sigma) para empresas chilenas",
+    "reason": "Los feeds de IoC forman parte del servicio contratado; no hay API ni feed público verificado",
+    "endpoints": []
+  },
+  {
+    "id": "soc-research",
+    "name": "SOC Research",
+    "url": "https://soc-research.com",
+    "category": "security",
+    "description": "Consultora de ciberseguridad con base de IoC, análisis de ransomware y amenazas locales",
+    "reason": "El sitio no responde (error de conexión) al validar y no se pudo confirmar una API pública de IoC",
+    "endpoints": []
+  },
+  {
+    "id": "alienvault-otx",
+    "name": "AlienVault OTX - Open Threat Exchange",
+    "url": "https://otx.alienvault.com/api",
+    "category": "security",
+    "description": "Plataforma comunitaria de threat intelligence: pulses con indicadores (IP, dominios, URLs, hashes), actores, malware y metadato targeted_countries",
+    "reason": "La API exige API key (403 sin credenciales) y no se pudo confirmar un filtro por país del lado del servidor; el filtro por Chile sería del lado del cliente sobre targeted_countries",
+    "endpoints": []
+  },
+  {
+    "id": "ipinfo",
+    "name": "IPinfo - Geolocalización e IP Intelligence",
+    "url": "https://ipinfo.io/developers",
+    "category": "security",
+    "description": "Geolocalización de IPs, ASN, detección de VPN/proxy/Tor/hosting y redes por organización, con nivel Lite gratuito",
+    "reason": "Sin endpoint ni filtro por país: country_code es un campo de la respuesta por IP; filtrar Chile requiere la base de datos descargable o filtrado del lado del cliente",
+    "endpoints": []
   }
 ]

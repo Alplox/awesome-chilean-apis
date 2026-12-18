@@ -8,7 +8,7 @@
 
 - **Nombre oficial** de la API o servicio
 - **URL del sitio web** del proveedor
-- **Categoría** existente en `categories.json` (o propón una nueva)
+- **Categoría** existente en `config/categories.json` (o propón una nueva)
 - **Descripción objetiva** sin superlativos ni valoraciones
 - **Endpoints** verificados con método HTTP, formato de respuesta y tipo de autenticación
 

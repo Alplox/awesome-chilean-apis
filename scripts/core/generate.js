@@ -206,7 +206,7 @@ function updateAgentsMd(tree, database, categories) {
     '',
     '| Comando | Descripción |',
     '|---------|-------------|',
-    '| `pnpm generate` | Regenera README.md, los listados por categoría en `dist/readme/categories/`, el listado del watchlist en `dist/readme/watchlist.md` y AGENTS.md desde `apis-database.json` + `watchlist.json` + `categories.json` |',
+    '| `pnpm generate` | Regenera README.md, los listados por categoría en `dist/readme/categories/`, el listado del watchlist en `dist/readme/watchlist.md` y AGENTS.md desde `apis-database.json` + `watchlist.json` + `config/categories.json` |',
     '| `pnpm validate` | Health checks de los endpoints; con `--update` persiste resultados en la DB |',
     '| `pnpm validate:json` | Valida estructura de database + watchlist + categorías + regiones. Exit 1 si hay errores |',
     '| `pnpm find:duplicates` | Detecta IDs/URLs duplicados en database y watchlist (y cruces entre ambos). Exit 1 si encuentra |',
@@ -317,7 +317,7 @@ function updateAgentsMd(tree, database, categories) {
     '',
     '## 🌐 Regiones disponibles',
     '',
-    '`regions.json` contiene el mapa de regiones de Chile (datos de referencia para futuras funciones de filtrado geográfico; actualmente ningún script lo consume).',
+    '`config/regions.json` contiene el mapa de regiones de Chile (datos de referencia para futuras funciones de filtrado geográfico; actualmente ningún script lo consume).',
     '',
   ];
   writeFile('AGENTS.md', lines.join('\n'));
@@ -375,6 +375,7 @@ function getDescription(name) {
     'watchlist.json': '  ← Entradas pendientes sin nada válido verificado',
     'categories.json': '  ← Definición de categorías con slugs',
     'regions.json': '  ← Regiones de Chile',
+    config: '  ← Configuración y datos de referencia',
     'cities.json': '  ← Ciudades por región',
     'AGENTS.md': '  ← Este archivo (auto-generado)',
     'README.md': '  ← Generado por scripts/core/generate.js',
@@ -696,10 +697,10 @@ function generateReadme(database, categories, watchlist = []) {
 /** Punto de entrada: regenera README.md y AGENTS.md. */
 function main() {
   const database = readJson('apis-database.json');
-  const categories = readJson('categories.json');
+  const categories = readJson('config/categories.json');
   const watchlistData = readJson('watchlist.json');
   const watchlist = Array.isArray(watchlistData) ? watchlistData : watchlistData.apis || [];
-  readJson('regions.json'); // Validado por validate-json.js; se lee aquí para fallar temprano si falta.
+  readJson('config/regions.json'); // Validado por validate-json.js; se lee aquí para fallar temprano si falta.
 
   generateReadme(database, categories, watchlist);
   updateAgentsMd('/\n' + buildTree(ROOT), database, categories);

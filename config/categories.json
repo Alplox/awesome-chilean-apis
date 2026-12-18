@@ -70,5 +70,11 @@
     "slugs": ["comunidad", "social", "animales", "ocio"],
     "order": 12,
     "description": "APIs comunitarias, adopción animal, feriados y utilidades varias"
+  },
+  "security": {
+    "label": "🛡️ Seguridad y Ciberseguridad",
+    "slugs": ["ciberseguridad", "seguridad", "threat-intelligence", "ioc", "malware"],
+    "order": 13,
+    "description": "APIs de ciberseguridad, threat intelligence e indicadores de compromiso"
   }
 }

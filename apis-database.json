@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T18:27:16.086Z",
-  "total_endpoints": 288,
+  "last_updated": "2026-12-18T19:11:57.454Z",
+  "total_endpoints": 308,
   "apis": [
     {
       "id": "datos-gob",
@@ -5151,7 +5151,7 @@
       "name": "API MISP del CSIRT Nacional",
       "url": "https://apimisp.csirt.gob.cl/docs",
       "openapi": "https://apimisp.csirt.gob.cl/openapi.json",
-      "category": "government",
+      "category": "security",
       "pricing": "free",
       "description": "API de la plataforma MISP del CSIRT Nacional para consultar IoC (IPs, dominios, hashes, URLs, archivos, correos de phishing) y datos de grupos de amenaza (APT) y TTPs MITRE. Requiere credenciales: POST /token entrega un JWT Bearer válido por 60 minutos",
       "endpoints": [
@@ -5291,7 +5291,7 @@
       "id": "csirt-alertas",
       "name": "API de Alertas del CSIRT Nacional",
       "url": "https://csirt.gob.cl",
-      "category": "government",
+      "category": "security",
       "pricing": "free",
       "description": "API pública de alertas de ciberseguridad del CSIRT Nacional (ANCI): vulnerabilidades, campañas fraudulentas e IoCs asociados (URLs, IPs, hashes, correos), en JSON y TLP:CLEAR",
       "endpoints": [
@@ -5307,6 +5307,353 @@
           "last_status_code": 200,
           "last_response_format": "JSON",
           "last_checked": "2026-12-18T18:27:16.085Z"
+        }
+      ]
+    },
+    {
+      "id": "finsin-ioc",
+      "name": "FINSIN - Feeds de IoC",
+      "url": "https://ioc.finsin.cl/",
+      "category": "security",
+      "type": "dataset",
+      "pricing": "free",
+      "description": "Feeds públicos de indicadores de compromiso extraídos del MISP de FINSIN: IPs, dominios, URLs y hashes, actualizados automáticamente. También publica reglas Suricata en /Output_FINSIN.rules",
+      "endpoints": [
+        {
+          "id": "finsin-ioc-ip",
+          "name": "IPs Maliciosas",
+          "url": "https://ioc.finsin.cl/Output_FINSIN_IP",
+          "method": "GET",
+          "auth": "none",
+          "format": "Other",
+          "description": "Listado de IPs maliciosas en texto plano, una por línea",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-18T18:36:43.074Z"
+        },
+        {
+          "id": "finsin-ioc-dominios",
+          "name": "Dominios Maliciosos",
+          "url": "https://ioc.finsin.cl/Output_FINSIN_Domain",
+          "method": "GET",
+          "auth": "none",
+          "format": "Other",
+          "description": "Listado de dominios maliciosos en texto plano",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-18T18:36:44.130Z"
+        },
+        {
+          "id": "finsin-ioc-urls",
+          "name": "URLs Maliciosas",
+          "url": "https://ioc.finsin.cl/Output_FINSIN_URL",
+          "method": "GET",
+          "auth": "none",
+          "format": "Other",
+          "description": "Listado de URLs maliciosas en texto plano",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-18T18:36:46.556Z"
+        },
+        {
+          "id": "finsin-ioc-md5",
+          "name": "Hashes MD5",
+          "url": "https://ioc.finsin.cl/Output_FINSIN_MD5",
+          "method": "GET",
+          "auth": "none",
+          "format": "Other",
+          "description": "Hashes MD5 de archivos maliciosos",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-18T18:36:47.695Z"
+        },
+        {
+          "id": "finsin-ioc-sha1",
+          "name": "Hashes SHA1",
+          "url": "https://ioc.finsin.cl/Output_FINSIN_SHA1",
+          "method": "GET",
+          "auth": "none",
+          "format": "Other",
+          "description": "Hashes SHA1 de archivos maliciosos",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-18T18:36:50.129Z"
+        },
+        {
+          "id": "finsin-ioc-sha256",
+          "name": "Hashes SHA256",
+          "url": "https://ioc.finsin.cl/Output_FINSIN_SHA256",
+          "method": "GET",
+          "auth": "none",
+          "format": "Other",
+          "description": "Hashes SHA256 de archivos maliciosos",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-18T18:36:52.792Z"
+        }
+      ]
+    },
+    {
+      "id": "vantis-iocs",
+      "name": "Vantis - Feed de IoCs",
+      "url": "https://www.vantis.cl/noticias/iocs",
+      "category": "security",
+      "type": "dataset",
+      "pricing": "free",
+      "description": "Consolidado de IoC publicados por ANCI/CSIRT Nacional en los últimos 30 días, deduplicados y normalizados por Vantis Chile; disponible en texto plano, CSV y JSON",
+      "endpoints": [
+        {
+          "id": "vantis-iocs-txt",
+          "name": "Feed en Texto Plano",
+          "url": "https://www.vantis.cl/noticias/iocs.txt",
+          "method": "GET",
+          "auth": "none",
+          "format": "Other",
+          "description": "Lista de bloqueo para proxy, firewall o DNS",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-18T18:36:53.576Z"
+        },
+        {
+          "id": "vantis-iocs-csv",
+          "name": "Feed CSV",
+          "url": "https://www.vantis.cl/noticias/iocs.csv",
+          "method": "GET",
+          "auth": "none",
+          "format": "CSV",
+          "description": "Indicadores tabulares para importar a SIEM o TIP",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "CSV",
+          "last_checked": "2026-12-18T18:36:55.536Z"
+        },
+        {
+          "id": "vantis-iocs-json",
+          "name": "Feed JSON",
+          "url": "https://www.vantis.cl/noticias/iocs.json",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Indicadores estructurados para automatización propia",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-18T18:36:57.551Z"
+        }
+      ]
+    },
+    {
+      "id": "abuseipdb",
+      "name": "AbuseIPDB - Base de IPs Abusivas",
+      "url": "https://docs.abuseipdb.com",
+      "category": "security",
+      "description": "Base colaborativa internacional de reportes de abuso de IPs, con filtro por país para consultar solo direcciones originadas en Chile",
+      "endpoints": [
+        {
+          "id": "abuseipdb-blacklist-chile",
+          "name": "Blacklist por País (Chile)",
+          "url": "https://api.abuseipdb.com/api/v2/blacklist?onlyCountries=CL",
+          "method": "GET",
+          "auth": "api-key",
+          "format": "JSON",
+          "description": "IPs reportadas como abusivas originadas en Chile (onlyCountries=CL, ISO 3166 alpha-2); requiere API key y el filtro por país es función de suscriptor",
+          "status": "active",
+          "last_status_code": 401,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-18T18:41:50.070Z"
+        }
+      ]
+    },
+    {
+      "id": "shodan",
+      "name": "Shodan - Búsqueda de Dispositivos Expuestos",
+      "url": "https://developer.shodan.io",
+      "category": "security",
+      "description": "Motor de búsqueda de dispositivos y servicios expuestos en internet, con filtro por país para acotar la superficie de exposición chilena",
+      "endpoints": [
+        {
+          "id": "shodan-search-chile",
+          "name": "Búsqueda de Hosts en Chile",
+          "url": "https://api.shodan.io/shodan/host/search?query=country%3ACL",
+          "method": "GET",
+          "auth": "api-key",
+          "format": "JSON",
+          "description": "Hosts expuestos en Chile usando el filtro country:CL; requiere API key",
+          "status": "active",
+          "last_status_code": 403,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-18T18:41:50.658Z"
+        }
+      ]
+    },
+    {
+      "id": "virustotal",
+      "name": "VirusTotal - Threat Intelligence",
+      "url": "https://docs.virustotal.com",
+      "category": "security",
+      "description": "Plataforma de análisis de malware y threat intelligence de Google, con búsqueda avanzada por país para aislar IPs ubicadas en Chile",
+      "endpoints": [
+        {
+          "id": "virustotal-search-ips-chile",
+          "name": "Búsqueda de IPs en Chile",
+          "url": "https://www.virustotal.com/api/v3/intelligence/search?query=entity%3Aip%20country%3ACL",
+          "method": "GET",
+          "auth": "api-key",
+          "format": "JSON",
+          "description": "IPs ubicadas en Chile con el modificador country:CL de VT Intelligence; requiere API key",
+          "status": "active",
+          "last_status_code": 401,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-18T18:41:51.682Z"
+        }
+      ]
+    },
+    {
+      "id": "censys",
+      "name": "Censys - Búsqueda de Hosts Expuestos",
+      "url": "https://docs.censys.com",
+      "category": "security",
+      "description": "Motor de búsqueda de hosts y certificados expuestos en internet, con filtro geográfico para acotar resultados a Chile",
+      "endpoints": [
+        {
+          "id": "censys-search-hosts-chile",
+          "name": "Búsqueda de Hosts en Chile",
+          "url": "https://search.censys.io/api/v2/hosts/search?q=location.country%3AChile",
+          "method": "GET",
+          "auth": "api-key",
+          "format": "JSON",
+          "description": "Hosts expuestos en Chile filtrando por el campo location.country; requiere token de API",
+          "status": "active",
+          "last_status_code": 403,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-18T18:41:52.379Z"
+        }
+      ]
+    },
+    {
+      "id": "anci-api",
+      "name": "ANCI - API Pública de Ciberseguridad",
+      "url": "https://anci.gob.cl/api/v1/docs/",
+      "openapi": "https://anci.gob.cl/api/v1/openapi.json",
+      "category": "security",
+      "pricing": "free",
+      "description": "API pública de la Agencia Nacional de Ciberseguridad (ANCI): alertas con IoC, noticias, documentos, galerías y eventos. Datos bajo licencia CC BY-SA 4.0; las alertas son la misma fuente que publica el CSIRT Nacional",
+      "endpoints": [
+        {
+          "id": "anci-api-alertas",
+          "name": "Listado de Alertas",
+          "url": "https://anci.gob.cl/api/v1/alerts/",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Alertas con IoC, vulnerabilidades y evidencias; filtros from_date/to_date y paginación page/page_size",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-18T18:43:32.457Z"
+        },
+        {
+          "id": "anci-api-noticias",
+          "name": "Listado de Noticias",
+          "url": "https://anci.gob.cl/api/v1/news/",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Artículos publicados por ANCI, más recientes primero; paginación page/page_size",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-18T18:43:32.609Z"
+        },
+        {
+          "id": "anci-api-documentos",
+          "name": "Listado de Documentos",
+          "url": "https://anci.gob.cl/api/v1/documents/",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Documentos publicados con título, descripción y archivo; paginación page/page_size",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-18T18:43:34.539Z"
+        },
+        {
+          "id": "anci-api-eventos",
+          "name": "Listado de Eventos",
+          "url": "https://anci.gob.cl/api/v1/events/",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Eventos aún no finalizados, en orden cronológico; paginación page/page_size",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-18T18:43:36.527Z"
+        },
+        {
+          "id": "anci-api-galerias",
+          "name": "Listado de Galerías",
+          "url": "https://anci.gob.cl/api/v1/galleries/",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "Galerías de imágenes de ANCI; paginación page/page_size",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "Other",
+          "last_checked": "2026-12-18T18:43:38.481Z"
+        }
+      ]
+    },
+    {
+      "id": "greynoise",
+      "name": "GreyNoise - Inteligencia de Escaneo de Internet",
+      "url": "https://developer.greynoise.io/",
+      "category": "security",
+      "description": "Clasifica IPs que escanean internet como maliciosas, sospechosas o benignas, con soporte de consulta por país de destino (Chile incluido en su red de sensores)",
+      "endpoints": [
+        {
+          "id": "greynoise-gnql-chile",
+          "name": "Consulta GNQL por Destino Chile",
+          "url": "https://api.greynoise.io/v3/gnql?query=destination_country_code%3ACL",
+          "method": "GET",
+          "auth": "api-key",
+          "format": "JSON",
+          "description": "IPs observadas escaneando hacia Chile (campo GNQL destination_country_code:CL); requiere API key",
+          "status": "active",
+          "last_status_code": 401,
+          "last_response_format": "auth_required",
+          "last_checked": "2026-12-18T19:11:56.130Z"
+        }
+      ]
+    },
+    {
+      "id": "ripestat",
+      "name": "RIPEstat - Estadísticas de Internet",
+      "url": "https://stat.ripe.net",
+      "category": "security",
+      "description": "API pública del RIPE NCC con estadísticas de recursos de Internet: ASNs, prefijos anunciados y datos BGP por país, consultable para Chile (CL)",
+      "endpoints": [
+        {
+          "id": "ripestat-country-asns-chile",
+          "name": "ASNs de Chile",
+          "url": "https://stat.ripe.net/data/country-asns/data.json?resource=CL",
+          "method": "GET",
+          "auth": "none",
+          "format": "JSON",
+          "description": "ASNs registrados en Chile con sus nombres, sin autenticación",
+          "status": "active",
+          "last_status_code": 200,
+          "last_response_format": "JSON",
+          "last_checked": "2026-12-18T19:11:57.453Z"
         }
       ]
     }

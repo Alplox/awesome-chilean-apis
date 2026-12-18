@@ -6,12 +6,15 @@
 
 Directorio curado de APIs chilenas públicas y privadas, con endpoints verificados, health checks automáticos y documentación centralizada.
 
-**Snapshot actual:** 123 APIs · 14 datasets · 13 portales · 288 endpoints · 284 activos ✅ · 2 rotos ❌ · 2 offline 📡
+**Snapshot actual:** 130 APIs · 16 datasets · 13 portales · 308 endpoints · 304 activos ✅ · 2 rotos ❌ · 2 offline 📡
 
 ## 📁 Estructura del repositorio
 
 ```
 /
+├── config  ← Configuración y datos de referencia
+│   ├── categories.json  ← Definición de categorías con slugs
+│   └── regions.json  ← Regiones de Chile
 ├── dist  ← Artefactos generados (no editar a mano)
 │   └── readme  ← Documentación extendida del README
 │       ├── categories  ← Listados completos por categoría
@@ -24,6 +27,7 @@ Directorio curado de APIs chilenas públicas y privadas, con endpoints verificad
 │       │   ├── health.md
 │       │   ├── maps.md
 │       │   ├── notifications.md
+│       │   ├── security.md
 │       │   ├── transport.md
 │       │   ├── utilities.md
 │       │   └── weather.md
@@ -46,14 +50,12 @@ Directorio curado de APIs chilenas públicas y privadas, con endpoints verificad
 ├── .nvmrc
 ├── AGENTS.md  ← Este archivo (auto-generado)
 ├── apis-database.json  ← Base de datos central de APIs (NO EDITABLE MANUALMENTE)
-├── categories.json  ← Definición de categorías con slugs
 ├── CODE_OF_CONDUCT.md  ← Código de conducta
 ├── CONTRIBUTING.md  ← Guía de contribución
 ├── eslint.config.js  ← Configuración ESLint
 ├── LICENSE
 ├── package.json  ← Dependencias y scripts
 ├── README.md  ← Generado por scripts/core/generate.js
-├── regions.json  ← Regiones de Chile
 ├── scripts-readme.md  ← Documentación de los scripts
 └── watchlist.json  ← Entradas pendientes sin nada válido verificado
 
@@ -81,7 +83,7 @@ pnpm generate ───────► regenera README.md, listados, watchlist.m
 
 | Comando | Descripción |
 |---------|-------------|
-| `pnpm generate` | Regenera README.md, los listados por categoría en `dist/readme/categories/`, el listado del watchlist en `dist/readme/watchlist.md` y AGENTS.md desde `apis-database.json` + `watchlist.json` + `categories.json` |
+| `pnpm generate` | Regenera README.md, los listados por categoría en `dist/readme/categories/`, el listado del watchlist en `dist/readme/watchlist.md` y AGENTS.md desde `apis-database.json` + `watchlist.json` + `config/categories.json` |
 | `pnpm validate` | Health checks de los endpoints; con `--update` persiste resultados en la DB |
 | `pnpm validate:json` | Valida estructura de database + watchlist + categorías + regiones. Exit 1 si hay errores |
 | `pnpm find:duplicates` | Detecta IDs/URLs duplicados en database y watchlist (y cruces entre ambos). Exit 1 si encuentra |
@@ -189,7 +191,7 @@ El watchlist se publica en `dist/readme/watchlist.md` agrupado por `type`.
 
 | Categoría | Clave (`category`) | APIs |
 |-----------|--------------------|------|
-| 🏛️ Gobierno y Datos Públicos | `government` | 26 |
+| 🏛️ Gobierno y Datos Públicos | `government` | 24 |
 | 💰 Finanzas e Impuestos | `finance` | 24 |
 | 🚌 Transporte y Tránsito | `transport` | 11 |
 | 🌤️ Clima y Meteorología | `weather` | 2 |
@@ -201,7 +203,8 @@ El watchlist se publica en `dist/readme/watchlist.md` agrupado por `type`.
 | 🔧 Servicios Básicos | `utilities` | 2 |
 | 📢 Alertas y Notificaciones | `notifications` | 4 |
 | 🤝 Comunidad y Otros | `community` | 7 |
+| 🛡️ Seguridad y Ciberseguridad | `security` | 9 |
 
 ## 🌐 Regiones disponibles
 
-`regions.json` contiene el mapa de regiones de Chile (datos de referencia para futuras funciones de filtrado geográfico; actualmente ningún script lo consume).
+`config/regions.json` contiene el mapa de regiones de Chile (datos de referencia para futuras funciones de filtrado geográfico; actualmente ningún script lo consume).
