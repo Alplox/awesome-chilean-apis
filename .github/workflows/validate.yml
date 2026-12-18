@@ -43,10 +43,6 @@ jobs:
       - name: Generate README
         run: pnpm generate
 
-      - name: Validate endpoints
-        run: pnpm validate -- --automatic
-        continue-on-error: true
-
   # En main los documentos generados se producen después del merge:
   # los PRs solo editan data/ y nunca compiten por README.md o dist/readme/.
   regenerate:
