@@ -1,6 +1,6 @@
 <a id="cat-government"></a>
 
-# 🏛️ Gobierno y Datos Públicos (24 APIs · 7 datasets · 4 portales · 73 endpoints)
+# 🏛️ Gobierno y Datos Públicos (26 APIs · 7 datasets · 4 portales · 84 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -196,6 +196,28 @@
     - ✅ `200` `JSON` `GET` [`https://rielx.ai/api/cl/education/careers?q=Medicina&exact=true&limit=10`](https://rielx.ai/api/cl/education/careers?q=Medicina&exact=true&limit=10) — Ingresos medianos, empleabilidad y aranceles de carreras de educación superior en Chile (MINEDUC MiFuturo)
     - ✅ `200` `JSON` `GET` [`https://rielx.ai/api/cl/health-insurance/pad?limit=10`](https://rielx.ai/api/cl/health-insurance/pad?limit=10) — Aranceles, bonificación y copago fijo de prestaciones PAD de FONASA
     - ✅ `200` `JSON` `GET` [`https://rielx.ai/api/cl/chile-hoy/v2`](https://rielx.ai/api/cl/chile-hoy/v2) — Series económicas y pulso mensual de Chile (BCCh, INE, CEN, CMF, ODEPA y compras públicas)
+
+- **API MISP del CSIRT Nacional** ![Active](https://img.shields.io/badge/10_endpoints-active-brightgreen)
+  - 🌐 [https://apimisp.csirt.gob.cl/docs](https://apimisp.csirt.gob.cl/docs)
+  - 📜 [OpenAPI Spec](https://apimisp.csirt.gob.cl/openapi.json)
+  - 📝 API de la plataforma MISP del CSIRT Nacional para consultar IoC (IPs, dominios, hashes, URLs, archivos, correos de phishing) y datos de grupos de amenaza (APT) y TTPs MITRE. Requiere credenciales: POST /token entrega un JWT Bearer válido por 60 minutos
+  - **Endpoints:**
+    - ✅ 🔑 `405` `Other` `POST` [`https://apimisp.csirt.gob.cl/token`](https://apimisp.csirt.gob.cl/token) — Obtiene un JWT Bearer (60 minutos) a partir de usuario y contraseña
+    - ✅ 🔑 `405` `Other` `POST` [`https://apimisp.csirt.gob.cl/ioc/ip_amenazas`](https://apimisp.csirt.gob.cl/ioc/ip_amenazas) — IPs asociadas a amenazas en un rango de fechas; filtro opcional por amenaza (APT o malware)
+    - ✅ 🔑 `405` `Other` `POST` [`https://apimisp.csirt.gob.cl/ioc/dominios`](https://apimisp.csirt.gob.cl/ioc/dominios) — Dominios sospechosos en un rango de fechas; filtro opcional por TLD
+    - ✅ 🔑 `405` `Other` `POST` [`https://apimisp.csirt.gob.cl/ioc/hashes`](https://apimisp.csirt.gob.cl/ioc/hashes) — Hashes de archivos asociados a amenazas; filtro opcional por amenaza
+    - ✅ 🔑 `405` `Other` `POST` [`https://apimisp.csirt.gob.cl/ioc/urls`](https://apimisp.csirt.gob.cl/ioc/urls) — URLs sospechosas en un rango de fechas
+    - ✅ 🔑 `405` `Other` `POST` [`https://apimisp.csirt.gob.cl/ioc/archivos`](https://apimisp.csirt.gob.cl/ioc/archivos) — Nombres de archivos asociados a amenazas junto con sus hashes (MD5, SHA1, SHA256, SHA512, ssdeep)
+    - ✅ 🔑 `405` `Other` `POST` [`https://apimisp.csirt.gob.cl/ioc/correos_phishing`](https://apimisp.csirt.gob.cl/ioc/correos_phishing) — Direcciones de correo asociadas a phishing con IPs, asunto y URLs relacionadas
+    - ✅ 🔑 `405` `Other` `POST` [`https://apimisp.csirt.gob.cl/apt/info`](https://apimisp.csirt.gob.cl/apt/info) — Descripción, alias y código MITRE de grupos de amenaza (APT), filtrable por nombre
+    - ✅ 🔑 `405` `Other` `POST` [`https://apimisp.csirt.gob.cl/apt/ttp`](https://apimisp.csirt.gob.cl/apt/ttp) — TTPs (MITRE ATT&CK) utilizados por grupos de amenaza
+    - ✅ 🔑 `405` `Other` `POST` [`https://apimisp.csirt.gob.cl/ttp/info`](https://apimisp.csirt.gob.cl/ttp/info) — Información de técnicas y herramientas MITRE por ID (T####, S####) o palabra clave
+
+- **API de Alertas del CSIRT Nacional** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
+  - 🌐 [https://csirt.gob.cl](https://csirt.gob.cl)
+  - 📝 API pública de alertas de ciberseguridad del CSIRT Nacional (ANCI): vulnerabilidades, campañas fraudulentas e IoCs asociados (URLs, IPs, hashes, correos), en JSON y TLP:CLEAR
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://csirt.gob.cl/api/v1/alerts/`](https://csirt.gob.cl/api/v1/alerts/) — Alertas publicadas con IoCs, CVEs, productos afectados y mitigación; paginación con limit/offset
 
 - **Consejo para la Transparencia - Datos Abiertos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
   - 🌐 [https://www.consejotransparencia.cl/datos-abiertos/](https://www.consejotransparencia.cl/datos-abiertos/)

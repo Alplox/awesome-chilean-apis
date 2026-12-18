@@ -2,18 +2,18 @@
 # 🇨🇱 Awesome Chilean APIs
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/alplox/awesome-chilean-apis)
-![APIs](https://img.shields.io/badge/apis-121-brightgreen)
-![Endpoints](https://img.shields.io/badge/endpoints-277-blue)
+![APIs](https://img.shields.io/badge/apis-123-brightgreen)
+![Endpoints](https://img.shields.io/badge/endpoints-288-blue)
 ![Datasets](https://img.shields.io/badge/datasets-14-teal)
 ![Portales](https://img.shields.io/badge/portales-13-purple)
 
-> Directorio curado de APIs chilenas públicas y privadas con endpoints verificados. **121 APIs** y **277 endpoints**, más **27 datasets/portales** sin endpoint de API, organizados por categoría y mantenidos activamente.
+> Directorio curado de APIs chilenas públicas y privadas con endpoints verificados. **123 APIs** y **288 endpoints**, más **27 datasets/portales** sin endpoint de API, organizados por categoría y mantenidos activamente.
 
 ## 📑 Índice
 
 Los listados completos están divididos por categoría en [`dist/readme/categories/`](dist/readme/categories/) para evitar el límite de renderizado de GitHub en el README principal.
 
-- <a id="cat-government"></a>[🏛️ Gobierno y Datos Públicos](dist/readme/categories/government.md) — 24 APIs · 7 datasets · 4 portales · 73 endpoints
+- <a id="cat-government"></a>[🏛️ Gobierno y Datos Públicos](dist/readme/categories/government.md) — 26 APIs · 7 datasets · 4 portales · 84 endpoints
 - <a id="cat-finance"></a>[💰 Finanzas e Impuestos](dist/readme/categories/finance.md) — 24 APIs · 1 dataset · 1 portal · 52 endpoints
 - <a id="cat-transport"></a>[🚌 Transporte y Tránsito](dist/readme/categories/transport.md) — 11 APIs · 1 portal · 30 endpoints
 - <a id="cat-weather"></a>[🌤️ Clima y Meteorología](dist/readme/categories/weather.md) — 2 APIs · 1 portal · 2 endpoints
@@ -27,7 +27,7 @@ Los listados completos están divididos por categoría en [`dist/readme/categori
 - <a id="cat-community"></a>[🤝 Comunidad y Otros](dist/readme/categories/community.md) — 7 APIs · 19 endpoints
 - 🗂️ [Sin endpoint verificado (watchlist)](dist/readme/watchlist.md) — 30 entradas: 30 APIs
 
-> Última actualización: 14 de diciembre de 2026
+> Última actualización: 18 de diciembre de 2026
 
 ---
 

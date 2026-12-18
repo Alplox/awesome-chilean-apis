@@ -6,7 +6,7 @@
 
 Directorio curado de APIs chilenas públicas y privadas, con endpoints verificados, health checks automáticos y documentación centralizada.
 
-**Snapshot actual:** 121 APIs · 14 datasets · 13 portales · 277 endpoints · 273 activos ✅ · 2 rotos ❌ · 2 offline 📡
+**Snapshot actual:** 123 APIs · 14 datasets · 13 portales · 288 endpoints · 284 activos ✅ · 2 rotos ❌ · 2 offline 📡
 
 ## 📁 Estructura del repositorio
 
@@ -189,7 +189,7 @@ El watchlist se publica en `dist/readme/watchlist.md` agrupado por `type`.
 
 | Categoría | Clave (`category`) | APIs |
 |-----------|--------------------|------|
-| 🏛️ Gobierno y Datos Públicos | `government` | 24 |
+| 🏛️ Gobierno y Datos Públicos | `government` | 26 |
 | 💰 Finanzas e Impuestos | `finance` | 24 |
 | 🚌 Transporte y Tránsito | `transport` | 11 |
 | 🌤️ Clima y Meteorología | `weather` | 2 |
