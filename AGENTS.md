@@ -12,6 +12,15 @@ Directorio curado de APIs chilenas públicas y privadas, con endpoints verificad
 
 ```
 /
+├── .github
+│   ├── ISSUE_TEMPLATE
+│   │   ├── 01_register_api.yml
+│   │   ├── 02_update_api.yml
+│   │   ├── 03_report_issue.yml
+│   │   └── config.yml
+│   ├── workflows
+│   │   └── validate.yml  ← CI: valida JSON + health checks
+│   └── PULL_REQUEST_TEMPLATE.md
 ├── config  ← Configuración y datos de referencia
 │   ├── categories.json  ← Definición de categorías con slugs
 │   └── regions.json  ← Regiones de Chile
@@ -88,7 +97,7 @@ pnpm generate ───────► regenera README.md, listados, watchlist.m
 | `pnpm validate:json` | Valida estructura de database + watchlist + categorías + regiones. Exit 1 si hay errores |
 | `pnpm find:duplicates` | Detecta IDs/URLs duplicados en database y watchlist (y cruces entre ambos). Exit 1 si encuentra |
 | `pnpm lint` | ESLint |
-| `pnpm ci` | `validate:json` + `generate` + `git diff --exit-code README.md dist/readme` |
+| `pnpm check` | `validate:json` + `find:duplicates` + `generate` + `git diff --exit-code README.md dist/readme` |
 
 ### Flags de `pnpm validate`
 
@@ -98,7 +107,7 @@ pnpm generate ───────► regenera README.md, listados, watchlist.m
 --status=<s>      filtra por estado del endpoint (active, broken, ...)
 --type=<t>        filtra por tipo de entrada (api, dataset, portal)
 --limit=<n>       valida solo las primeras N APIs
---missing-date    solo endpoints sin last_known_item_date
+--missing-date    solo endpoints sin last_checked
 --update          escribe los resultados en apis-database.json
 ```
 

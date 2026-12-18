@@ -1,5 +1,5 @@
 import { checkEndpoint } from '../../lib/api-validator.js';
-import { readJson, writeJson, recalculateTotalEndpoints, formatError, ALLOWED_TYPES } from '../../lib/api-utils.js';
+import { readJson, writeJson, recalculateTotalEndpoints, formatError, ALLOWED_TYPES, ALLOWED_STATUSES } from '../../lib/api-utils.js';
 import { globalRateLimiter } from '../../lib/rate-limiter.js';
 import { parseArgs } from '../../lib/cli-args.js';
 import { clearSiteCache } from '../../lib/network-utils.js';
@@ -51,6 +51,16 @@ async function validateAll(args) {
   /** @type {typeof apis} */
   let apisToValidate = apis;
 
+  if (args.limit !== undefined && (!Number.isInteger(args.limit) || args.limit < 1)) {
+    console.error(`❌ Invalid limit "${args.limit}". Must be a positive integer.`);
+    process.exit(1);
+  }
+
+  if (args.status && !ALLOWED_STATUSES.includes(args.status)) {
+    console.error(`❌ Invalid status "${args.status}". Allowed: ${ALLOWED_STATUSES.join(', ')}`);
+    process.exit(1);
+  }
+
   if (args.type) {
     if (!ALLOWED_TYPES.includes(args.type)) {
       console.error(`❌ Invalid type "${args.type}". Allowed: ${ALLOWED_TYPES.join(', ')}`);
@@ -94,7 +104,7 @@ async function validateAll(args) {
 
   for (const api of apisToValidate) {
     for (const endpoint of api.endpoints) {
-      if (args.missingDate && endpoint.last_known_item_date) continue;
+      if (args.missingDate && endpoint.last_checked) continue;
       if (args.status && endpoint.status !== args.status) continue;
 
       endpointCount++;
@@ -161,8 +171,7 @@ async function validateAll(args) {
     }
   }
 
-  const total = database.total_endpoints;
-  recalculateTotalEndpoints(database);
+  const total = recalculateTotalEndpoints(database);
 
   const typeOf = (entry) => (ALLOWED_TYPES.includes(entry.type) ? entry.type : 'api');
   const typeCounts = { api: 0, dataset: 0, portal: 0 };
@@ -188,9 +197,8 @@ async function validateAll(args) {
     console.log('\nChanges detected. Updating database...');
   }
 
-  if (args.update || args.automatic) {
+  if ((args.update || args.automatic) && !args.dryRun) {
     database.last_updated = new Date().toISOString();
-    recalculateTotalEndpoints(database);
     writeJson(DATABASE_PATH, database);
     console.log('\n✅ Database updated.');
   }
@@ -216,7 +224,7 @@ Options:
   --status=<s>      Only validate endpoints with the given status
   --type=<t>        Only validate entries with the given type (api, dataset, portal)
   --limit=<n>       Only validate the first N APIs
-  --missing-date    Only validate endpoints without last_known_item_date
+  --missing-date    Only validate endpoints without last_checked
   --update          Write results to the database
   --automatic       Same as --update but silent about changes
   --dry-run         Run without writing changes

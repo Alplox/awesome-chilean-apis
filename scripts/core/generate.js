@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
+import { writeFileSync, readdirSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
@@ -8,20 +8,11 @@ import {
   ALLOWED_FORMATS,
   ALLOWED_PRICING,
   ALLOWED_TYPES,
+  readJson,
 } from '../../lib/api-utils.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..', '..');
-
-/**
- * Lee y parsea un archivo JSON relativo a la raíz del proyecto.
- *
- * @param {string} path Ruta relativa (ej. `'apis-database.json'`).
- * @returns {any} Contenido parseado.
- */
-function readJson(path) {
-  return JSON.parse(readFileSync(join(ROOT, path), 'utf-8'));
-}
 
 /**
  * Escribe un archivo de texto relativo a la raíz del proyecto.
@@ -211,7 +202,7 @@ function updateAgentsMd(tree, database, categories) {
     '| `pnpm validate:json` | Valida estructura de database + watchlist + categorías + regiones. Exit 1 si hay errores |',
     '| `pnpm find:duplicates` | Detecta IDs/URLs duplicados en database y watchlist (y cruces entre ambos). Exit 1 si encuentra |',
     '| `pnpm lint` | ESLint |',
-    '| `pnpm ci` | `validate:json` + `generate` + `git diff --exit-code README.md dist/readme` |',
+    '| `pnpm check` | `validate:json` + `find:duplicates` + `generate` + `git diff --exit-code README.md dist/readme` |',
     '',
     '### Flags de `pnpm validate`',
     '',
@@ -221,7 +212,7 @@ function updateAgentsMd(tree, database, categories) {
     '--status=<s>      filtra por estado del endpoint (active, broken, ...)',
     '--type=<t>        filtra por tipo de entrada (api, dataset, portal)',
     '--limit=<n>       valida solo las primeras N APIs',
-    '--missing-date    solo endpoints sin last_known_item_date',
+    '--missing-date    solo endpoints sin last_checked',
     '--update          escribe los resultados en apis-database.json',
     '```',
     '',
@@ -323,6 +314,9 @@ function updateAgentsMd(tree, database, categories) {
   writeFile('AGENTS.md', lines.join('\n'));
 }
 
+/** Nombres de archivo/directorio que no deben aparecer en el árbol de AGENTS.md. */
+const HIDDEN_ENTRIES = new Set(['node_modules', 'pnpm-lock.yaml', '.git', '.gitattributes', '.gitignore', '.markdownlint.jsonc']);
+
 /**
  * Construye recursivamente el árbol de directorios del repo
  * en formato ASCII (estilo `tree`), excluyendo artefactos locales.
@@ -345,8 +339,7 @@ function buildTree(dir, prefix = '') {
     const connector = isLast ? '└── ' : '├── ';
     const fullPath = join(dir, entry.name);
 
-    const HIDDEN_ENTRIES = ['node_modules', 'pnpm-lock.yaml', '.git', '.gitattributes', '.gitignore', '.markdownlint.jsonc'];
-    if (HIDDEN_ENTRIES.some((h) => entry.name === h || entry.name.startsWith(h))) {
+    if (HIDDEN_ENTRIES.has(entry.name)) {
       continue;
     }
 
@@ -681,7 +674,7 @@ function generateReadme(database, categories, watchlist = []) {
     key,
     bytes: writeDoc(join('dist', 'readme', 'categories', `${key}.md`), content),
   }));
-  const largest = sizes.reduce((a, b) => (a.bytes >= b.bytes ? a : b));
+  const largest = sizes.reduce((a, b) => (a.bytes >= b.bytes ? a : b), { key: '-', bytes: 0 });
 
   const readmeBytes = writeDoc('README.md', lines.join('\n') + '\n');
 

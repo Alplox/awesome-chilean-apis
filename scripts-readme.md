@@ -8,7 +8,7 @@
 | `pnpm validate`      | `scripts/core/validate_apis.js`       | Health checks de todos los endpoints (HTTP)                                   |
 | `pnpm validate:json` | `scripts/validation/validate-json.js` | Valida estructura de `apis-database.json` y `config/categories.json`                 |
 | `pnpm lint`          | `eslint .`                            | ESLint                                                                        |
-| `pnpm ci`            | —                                     | `validate:json` → `find:duplicates` → `generate` → `git diff --exit-code README.md dist/readme` |
+| `pnpm check`        | —                                     | `validate:json` → `find:duplicates` → `generate` → `git diff --exit-code README.md dist/readme` |
 
 ## validate — flags
 
@@ -26,7 +26,7 @@ pnpm validate [flags]
 | `--url=<url>`    | Valida una URL suelta (no persiste)                 |
 | `--status=<s>`   | Filtra endpoints por estado (active/broken/offline) |
 | `--type=<t>`     | Filtra entradas por tipo (api/dataset/portal)       |
-| `--missing-date` | Salta endpoints con `last_known_item_date`          |
+| `--missing-date` | Salta endpoints con `last_checked`                |
 
 ## Scripts adicionales
 

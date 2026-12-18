@@ -209,6 +209,13 @@ function validateDatabase() {
     return;
   }
 
+  if (typeof data.total_endpoints === 'number') {
+    const actual = data.apis.reduce((sum, api) => sum + (Array.isArray(api?.endpoints) ? api.endpoints.length : 0), 0);
+    if (actual !== data.total_endpoints) {
+      warn('total_endpoints', `Declared ${data.total_endpoints} but endpoints add up to ${actual}; run pnpm validate --update`);
+    }
+  }
+
   const ids = new Set();
 
   for (let i = 0; i < data.apis.length; i++) {

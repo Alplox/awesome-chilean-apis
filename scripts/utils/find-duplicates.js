@@ -233,9 +233,12 @@ function findCrossSourceDuplicates(database, watchlist) {
 
 	/** @type {Map<string, string>} */
 	const dbUrls = new Map();
+	/** @type {Set<string>} */
+	const dbIds = new Set();
 	/** @type {Map<string, string>} */
 	const dbEndpointUrls = new Map();
 	for (const api of database.apis) {
+		dbIds.add(api.id);
 		const normalized = normalizeUrl(api.url);
 		if (normalized) dbUrls.set(normalized, api.id);
 		if (!Array.isArray(api.endpoints)) continue;
@@ -246,7 +249,7 @@ function findCrossSourceDuplicates(database, watchlist) {
 	}
 
 	for (const api of watchlist.apis) {
-		if (dbUrls.has(api.id)) {
+		if (dbIds.has(api.id)) {
 			duplicates.push({
 				type: 'id',
 				message: `❌ [cross] API ID "${api.id}" exists in both ${database.file} and ${watchlist.file}`,
