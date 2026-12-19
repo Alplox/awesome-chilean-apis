@@ -1,0 +1,9 @@
+{
+  "id": "meteored",
+  "name": "Meteored API",
+  "url": "https://dashboard.meteored.com/en/catalog/api",
+  "category": "weather",
+  "description": "API meteorológica de Meteored con pronósticos, observaciones y datos históricos para Chile y el mundo.",
+  "reason": "El catálogo Open Data es público pero el consumo de datos requiere cuenta y clave; no se encontró endpoint público verificable.",
+  "endpoints": []
+}

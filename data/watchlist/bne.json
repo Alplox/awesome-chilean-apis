@@ -1,0 +1,9 @@
+{
+  "id": "bne",
+  "name": "Bolsa Nacional de Empleo",
+  "url": "https://www.bne.gob.cl",
+  "category": "government",
+  "description": "Portal de empleo público del Ministerio del Trabajo y SENCE con ofertas laborales de todo Chile.",
+  "reason": "No tiene API pública documentada; el acceso es vía web con ClaveÚnica y solo existen scrapers de terceros.",
+  "endpoints": []
+}

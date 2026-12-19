@@ -1,0 +1,9 @@
+{
+  "id": "blue-express",
+  "name": "Blue Express API",
+  "url": "https://developers.blue.cl",
+  "category": "business",
+  "description": "Portal de desarrolladores de Blue Express (BX Api Portal) con documentación de sus APIs de envíos y logística.",
+  "reason": "Solo la documentación es pública; los endpoints exigen credenciales o contrato y no hay endpoint público verificable.",
+  "endpoints": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "talana",
+  "name": "Talana",
+  "url": "https://developers.talana.com",
+  "category": "business",
+  "description": "API de RRHH de Talana: personas, estructura de empresa, asistencia, turnos, documentos y centralización contable.",
+  "reason": "Tiene portal público de desarrolladores con guías y API Keys/OAuth2, pero todos los endpoints exigen credenciales de cliente o sandbox; sin endpoint público verificable.",
+  "endpoints": []
+}

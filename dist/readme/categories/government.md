@@ -1,6 +1,6 @@
 <a id="cat-government"></a>
 
-# 🏛️ Gobierno y Datos Públicos (23 APIs · 7 datasets · 4 portales · 69 endpoints)
+# 🏛️ Gobierno y Datos Públicos (23 APIs · 7 datasets · 7 portales · 72 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -212,6 +212,12 @@
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://energiaabierta.cl/wp-json/wp/v2/datasets-estadistica`](https://energiaabierta.cl/wp-json/wp/v2/datasets-estadistica) — Listado JSON de los datasets estadísticos publicados por la plataforma, con su categoría, organismo y enlace a cada ficha
 
+- **Datos Abiertos Las Condes** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![portal](https://img.shields.io/badge/portal-purple)
+  - 🌐 [https://datos.lascondes.cl](https://datos.lascondes.cl)
+  - 📝 Portal de datos abiertos de la Municipalidad de Las Condes con información pública y datasets descargables de la comuna.
+  - **Endpoints:**
+    - ✅ `200` `HTML` `GET` [`https://datos.lascondes.cl`](https://datos.lascondes.cl) — Página principal del portal de datos abiertos municipal
+
 - **Plataforma Ley de Lobby** ![portal](https://img.shields.io/badge/portal-purple)
   - 🌐 [https://www.leylobby.gob.cl](https://www.leylobby.gob.cl)
   - 📝 Plataforma pública de la Ley de Lobby: audiencias, viajes y donativos registrados por los organismos del Estado.
@@ -222,10 +228,22 @@
   - 📝 Consulta pública de causas judiciales de Chile en el sitio del Poder Judicial.
   - 🗂️ Catálogo web con datos (sin endpoint de API)
 
+- **Datos Abiertos Providencia** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![portal](https://img.shields.io/badge/portal-purple)
+  - 🌐 [https://datosabiertos.providencia.cl](https://datosabiertos.providencia.cl)
+  - 📝 Portal de datos abiertos territoriales de la Municipalidad de Providencia: mapas interactivos, dashboards y datasets descargables sobre territorio, servicios y programas comunales.
+  - **Endpoints:**
+    - ✅ `200` `HTML` `GET` [`https://datosabiertos.providencia.cl/datasets`](https://datosabiertos.providencia.cl/datasets) — Listado público de conjuntos de datos descargables, gratuito y sin registro
+
 - **Registro Civil e Identificación** ![portal](https://img.shields.io/badge/portal-purple)
   - 🌐 [https://www.registrocivil.cl](https://www.registrocivil.cl)
   - 📝 Sitio del Registro Civil e Identificación: obtención de certificados y trámites en línea.
   - 🗂️ Catálogo web con datos (sin endpoint de API)
+
+- **SERNATUR - Data Turismo Chile** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![portal](https://img.shields.io/badge/portal-purple)
+  - 🌐 [https://www.sernatur.cl](https://www.sernatur.cl)
+  - 📝 Estadísticas oficiales de turismo del Servicio Nacional de Turismo: paneles interactivos, SIET y descargas de turismo receptivo, emisivo e interno.
+  - **Endpoints:**
+    - ✅ `200` `HTML` `GET` [`https://www.sernatur.cl/dataturismo/`](https://www.sernatur.cl/dataturismo/) — Paneles de consulta y descarga de estadísticas de turismo
 
 - **Servel - Servicio Electoral** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
   - 🌐 [https://www.servel.cl](https://www.servel.cl)

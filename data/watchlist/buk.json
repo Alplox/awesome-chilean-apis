@@ -1,0 +1,9 @@
+{
+  "id": "buk",
+  "name": "Buk",
+  "url": "https://www.buk.cl",
+  "category": "business",
+  "description": "API REST de RRHH de Buk: colaboradores, cargos, áreas, vacaciones, documentos y beneficios para Chile, México, Perú y Colombia.",
+  "reason": "La API es por tenant (https://{empresa}.buk.cl/api/v1/chile) y exige una API key generada en la plataforma del cliente; no hay endpoint público verificable.",
+  "endpoints": []
+}

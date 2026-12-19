@@ -1,14 +1,14 @@
 <a id="watchlist"></a>
 
-# 🗂️ Sin endpoint verificado (36 entradas)
+# 🗂️ Sin endpoint verificado (42 entradas)
 
 [⬅ Volver al índice](../../../README.md)
 
 Sitios y servicios **útiles** que todavía no cumplen el estándar de la base de datos: no tienen un endpoint de API público y verificable. Se listan para no perderlos de vista; cuando aparezca uno se promueven a `data/apis/`.
 
-🔌 36 APIs
+🔌 42 APIs
 
-## 🔌 APIs pendientes de endpoint (36)
+## 🔌 APIs pendientes de endpoint (42)
 
 APIs reales o anunciadas sin endpoint público verificable: requieren credenciales o convenio, o su host está caído.
 
@@ -32,10 +32,22 @@ APIs reales o anunciadas sin endpoint público verificable: requieren credencial
   - 🌐 [https://www.bancoestado.cl](https://www.bancoestado.cl)
   - 📝 Cuentas y movimientos de BancoEstado vía APIs bancarias.
   - ⏳ Sin portal de desarrolladores público propio; el acceso se ofrece mediante agregadores como Khipu y Tupana.
+- **Blue Express API** · 💼 Negocios y Comercio
+  - 🌐 [https://developers.blue.cl](https://developers.blue.cl)
+  - 📝 Portal de desarrolladores de Blue Express (BX Api Portal) con documentación de sus APIs de envíos y logística.
+  - ⏳ Solo la documentación es pública; los endpoints exigen credenciales o contrato y no hay endpoint público verificable.
+- **Bolsa Nacional de Empleo** · 🏛️ Gobierno y Datos Públicos
+  - 🌐 [https://www.bne.gob.cl](https://www.bne.gob.cl)
+  - 📝 Portal de empleo público del Ministerio del Trabajo y SENCE con ofertas laborales de todo Chile.
+  - ⏳ No tiene API pública documentada; el acceso es vía web con ClaveÚnica y solo existen scrapers de terceros.
 - **Bolsa de Santiago - API para Developers** · 💰 Finanzas e Impuestos
   - 🌐 [https://www.bolsadesantiago.com/](https://www.bolsadesantiago.com/)
   - 📝 APIs de la Bolsa de Santiago para acceder a datos del mercado chileno: cotizaciones, indicadores y valores financieros
   - ⏳ No hay endpoint público documentado. La API interna requiere credenciales de broker. SDK community en GitHub (LautaroParada/bolsa-santiago) pero sin acceso público
+- **Buk** · 💼 Negocios y Comercio
+  - 🌐 [https://www.buk.cl](https://www.buk.cl)
+  - 📝 API REST de RRHH de Buk: colaboradores, cargos, áreas, vacaciones, documentos y beneficios para Chile, México, Perú y Colombia.
+  - ⏳ La API es por tenant (https://{empresa}.buk.cl/api/v1/chile) y exige una API key generada en la plataforma del cliente; no hay endpoint público verificable.
 - **Chile Alerta API** · 📢 Alertas y Notificaciones
   - 🌐 [https://app.chilealerta.com/](https://app.chilealerta.com/)
   - 📝 API con boletines de tsunami, sismos en Chile y el mundo. Múltiples fuentes de información sísmica
@@ -112,6 +124,10 @@ APIs reales o anunciadas sin endpoint público verificable: requieren credencial
   - 🌐 [https://www.lider.cl/](https://www.lider.cl/)
   - 📝 API interna del frontend de Líder (grupo Walmart Chile) para la carga de configuración del sitio.
   - ⏳ La URL sin headers responde 400 ("failed the validation for the incoming headers") incluso en Firefox; requiere capturar los headers del sitio.
+- **Meteored API** · 🌤️ Clima y Meteorología
+  - 🌐 [https://dashboard.meteored.com/en/catalog/api](https://dashboard.meteored.com/en/catalog/api)
+  - 📝 API meteorológica de Meteored con pronósticos, observaciones y datos históricos para Chile y el mundo.
+  - ⏳ El catálogo Open Data es público pero el consumo de datos requiere cuenta y clave; no se encontró endpoint público verificable.
 - **OrionX - Exchange de Activos Digitales** · 💰 Finanzas e Impuestos
   - 🌐 [https://docs.orionx.com](https://docs.orionx.com)
   - 📝 Exchange chileno de criptomonedas con API GraphQL documentada para trading y pagos.
@@ -181,5 +197,13 @@ APIs reales o anunciadas sin endpoint público verificable: requieren credencial
   - 🌐 [https://soc-research.com](https://soc-research.com)
   - 📝 Consultora de ciberseguridad con base de IoC, análisis de ransomware y amenazas locales
   - ⏳ El sitio no responde (error de conexión) al validar y no se pudo confirmar una API pública de IoC
+- **Talana** · 💼 Negocios y Comercio
+  - 🌐 [https://developers.talana.com](https://developers.talana.com)
+  - 📝 API de RRHH de Talana: personas, estructura de empresa, asistencia, turnos, documentos y centralización contable.
+  - ⏳ Tiene portal público de desarrolladores con guías y API Keys/OAuth2, pero todos los endpoints exigen credenciales de cliente o sandbox; sin endpoint público verificable.
+- **Yapo.cl** · 💼 Negocios y Comercio
+  - 🌐 [https://www.yapo.cl](https://www.yapo.cl)
+  - 📝 Avisos clasificados de autos, propiedades, empleo y bienes de consumo en Chile.
+  - ⏳ No publica API para terceros; el acceso a sus datos solo existe vía scrapers de terceros no oficiales.
 
 [⬆ Volver al índice](../../../README.md)

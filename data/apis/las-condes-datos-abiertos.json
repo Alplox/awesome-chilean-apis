@@ -1,0 +1,23 @@
+{
+  "id": "las-condes-datos-abiertos",
+  "name": "Datos Abiertos Las Condes",
+  "url": "https://datos.lascondes.cl",
+  "category": "government",
+  "type": "portal",
+  "description": "Portal de datos abiertos de la Municipalidad de Las Condes con información pública y datasets descargables de la comuna.",
+  "endpoints": [
+    {
+      "id": "las-condes-portal",
+      "name": "Portal Open Data",
+      "url": "https://datos.lascondes.cl",
+      "method": "GET",
+      "auth": "none",
+      "format": "HTML",
+      "description": "Página principal del portal de datos abiertos municipal",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "HTML",
+      "last_checked": "2026-12-19T20:50:37.230Z"
+    }
+  ]
+}

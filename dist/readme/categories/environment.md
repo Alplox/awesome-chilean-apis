@@ -1,6 +1,6 @@
 <a id="cat-environment"></a>
 
-# 🌿 Medio Ambiente (4 APIs · 2 datasets · 1 portal · 7 endpoints)
+# 🌿 Medio Ambiente (4 APIs · 3 datasets · 1 portal · 8 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -31,6 +31,12 @@
   - 📝 API Pública (Sin Documentación) con información en tiempo real de calidad del aire de estaciones de monitoreo en todo Chile
   - **Endpoints:**
     - ✅ `403` `auth_required` `GET` [`https://sinca.mma.gob.cl/index.php/json/listadomapa2k19`](https://sinca.mma.gob.cl/index.php/json/listadomapa2k19) — Datos en tiempo real de estaciones de calidad del aire
+
+- **CONAF - Sistema de Información Territorial** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://sit.conaf.cl](https://sit.conaf.cl)
+  - 📝 Catálogo cartográfico de CONAF: vegetación, bosque nativo, áreas protegidas y rodales aprobados, con descargas de datos y estadísticas catastrales.
+  - **Endpoints:**
+    - ✅ `200` `HTML` `GET` [`https://sit.conaf.cl`](https://sit.conaf.cl) — Catálogo de contenidos y descargas cartográficas del Sistema de Información Territorial
 
 - **Encuestas Nacionales del Medio Ambiente (MMA)** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
   - 🌐 [https://mma.gob.cl/encuestas-nacionales-del-medio-ambiente/](https://mma.gob.cl/encuestas-nacionales-del-medio-ambiente/)

@@ -1,0 +1,24 @@
+{
+  "id": "demre",
+  "name": "DEMRE - Datos Abiertos",
+  "url": "https://www.demre.cl",
+  "category": "education",
+  "type": "dataset",
+  "description": "Bases de datos del proceso de admisión universitaria (inscripción, rendición PAES, postulación y matrícula) desde 2004, anonimizadas y de descarga pública.",
+  "endpoints": [
+    {
+      "id": "demre-portal-bases-datos",
+      "name": "Portal de Bases de Datos",
+      "url": "https://www.demre.cl/portales/portal-bases-datos",
+      "method": "GET",
+      "auth": "none",
+      "format": "HTML",
+      "description": "Acceso a las bases de datos abiertas del DEMRE, su guía de uso y condiciones de utilización",
+      "status": "active",
+      "last_status_code": 302,
+      "last_response_format": "redirect",
+      "last_checked": "2026-12-19T21:20:51.352Z",
+      "last_error": "HTTP 302 → https://demre.cl/portales/portal-bases-datos (Too many redirects)"
+    }
+  ]
+}

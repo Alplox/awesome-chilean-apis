@@ -1,6 +1,6 @@
 <a id="cat-education"></a>
 
-# 📚 Educación (2 APIs · 2 datasets · 1 portal · 6 endpoints)
+# 📚 Educación (2 APIs · 3 datasets · 1 portal · 7 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -22,6 +22,12 @@
   - 🌐 [https://www.bibliotecanacional.cl](https://www.bibliotecanacional.cl)
   - 📝 Catálogo digital y colecciones de la Biblioteca Nacional de Chile: patrimonio bibliográfico y documentos digitalizados.
   - 🗂️ Catálogo web con datos (sin endpoint de API)
+
+- **DEMRE - Datos Abiertos** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
+  - 🌐 [https://www.demre.cl](https://www.demre.cl)
+  - 📝 Bases de datos del proceso de admisión universitaria (inscripción, rendición PAES, postulación y matrícula) desde 2004, anonimizadas y de descarga pública.
+  - **Endpoints:**
+    - ✅ `302` `redirect` `GET` [`https://www.demre.cl/portales/portal-bases-datos`](https://www.demre.cl/portales/portal-bases-datos) — Acceso a las bases de datos abiertas del DEMRE, su guía de uso y condiciones de utilización
 
 - **MiFuturo - Bases de Datos de Matriculados** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen) ![dataset](https://img.shields.io/badge/dataset-teal)
   - 🌐 [https://www.mifuturo.cl/bases-de-datos-de-matriculados/](https://www.mifuturo.cl/bases-de-datos-de-matriculados/)

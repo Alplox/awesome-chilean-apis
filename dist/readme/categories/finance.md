@@ -1,6 +1,6 @@
 <a id="cat-finance"></a>
 
-# 💰 Finanzas e Impuestos (25 APIs · 1 dataset · 1 portal · 56 endpoints)
+# 💰 Finanzas e Impuestos (26 APIs · 1 dataset · 1 portal · 57 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -118,6 +118,12 @@
   - 📝 API gratuita con indicadores económicos de Chile en JSON, resúmenes diarios y CSVs históricos
   - **Endpoints:**
     - ✅ `301` `redirect` `GET` [`https://findic.cl/api`](https://findic.cl/api) — Indicadores económicos diarios e históricos
+
+- **Fintual API** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
+  - 🌐 [https://fintual.cl](https://fintual.cl)
+  - 📝 API pública de Fintual para consultar fondos, activos, valores cuota e indicadores; la API privada permite gestionar metas y movimientos con token de usuario.
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://fintual.cl/api/conceptual_assets`](https://fintual.cl/api/conceptual_assets) — Listado de fondos y series administrados por Fintual con símbolo, categoría, moneda y escala (JSON:API)
 
 - **Floid - Open Finance API** ![Active](https://img.shields.io/badge/6_endpoints-active-brightgreen) [![paid](https://img.shields.io/badge/paid-red)](https://www.floid.io/pricing)
   - 🌐 [https://docs.floid.io](https://docs.floid.io)

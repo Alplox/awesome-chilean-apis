@@ -1,0 +1,23 @@
+{
+  "id": "fintual",
+  "name": "Fintual API",
+  "url": "https://fintual.cl",
+  "category": "finance",
+  "pricing": "free",
+  "description": "API pública de Fintual para consultar fondos, activos, valores cuota e indicadores; la API privada permite gestionar metas y movimientos con token de usuario.",
+  "endpoints": [
+    {
+      "id": "fintual-conceptual-assets",
+      "name": "Activos conceptuales de fondos",
+      "url": "https://fintual.cl/api/conceptual_assets",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Listado de fondos y series administrados por Fintual con símbolo, categoría, moneda y escala (JSON:API)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-19T20:50:27.788Z"
+    }
+  ]
+}

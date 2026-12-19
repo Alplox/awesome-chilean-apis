@@ -1,0 +1,9 @@
+{
+  "id": "yapo",
+  "name": "Yapo.cl",
+  "url": "https://www.yapo.cl",
+  "category": "business",
+  "description": "Avisos clasificados de autos, propiedades, empleo y bienes de consumo en Chile.",
+  "reason": "No publica API para terceros; el acceso a sus datos solo existe vía scrapers de terceros no oficiales.",
+  "endpoints": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "sernatur",
+  "name": "SERNATUR - Data Turismo Chile",
+  "url": "https://www.sernatur.cl",
+  "category": "government",
+  "type": "portal",
+  "description": "Estadísticas oficiales de turismo del Servicio Nacional de Turismo: paneles interactivos, SIET y descargas de turismo receptivo, emisivo e interno.",
+  "endpoints": [
+    {
+      "id": "sernatur-dataturismo",
+      "name": "Data Turismo Chile",
+      "url": "https://www.sernatur.cl/dataturismo/",
+      "method": "GET",
+      "auth": "none",
+      "format": "HTML",
+      "description": "Paneles de consulta y descarga de estadísticas de turismo",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "HTML",
+      "last_checked": "2026-12-19T20:51:08.014Z"
+    }
+  ]
+}
