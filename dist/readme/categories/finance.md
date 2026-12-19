@@ -1,6 +1,6 @@
 <a id="cat-finance"></a>
 
-# 💰 Finanzas e Impuestos (24 APIs · 1 dataset · 1 portal · 52 endpoints)
+# 💰 Finanzas e Impuestos (25 APIs · 1 dataset · 1 portal · 56 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -90,6 +90,15 @@
   - 📝 Indicadores financieros, instituciones fiscalizadas y reportes del mercado financiero chileno
   - **Endpoints:**
     - ✅ 🔑 `422` `Other` `GET` [`https://api.sbif.cl/api-sbifv3/recursos_api/uf?formato=json`](https://api.sbif.cl/api-sbifv3/recursos_api/uf?formato=json) — Indicadores financieros históricos (UF, UTM, dólar, etc.). Requiere API key
+
+- **CoinGecko** ![Active](https://img.shields.io/badge/4_endpoints-active-brightgreen) [![freemium](https://img.shields.io/badge/freemium-orange)](https://www.coingecko.com/en/api/pricing)
+  - 🌐 [https://docs.coingecko.com/](https://docs.coingecko.com/)
+  - 📝 API de datos de mercado de criptomonedas de CoinGecko: precios, volúmenes y capitalización en múltiples monedas fiat, incluido el peso chileno (CLP)
+  - **Endpoints:**
+    - ✅ `200` `JSON` `GET` [`https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=clp`](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=clp) — Precio de una o más criptomonedas en una o más monedas fiat; el ejemplo consulta el precio de Bitcoin en pesos chilenos (CLP)
+    - ✅ `200` `JSON` `GET` [`https://api.coingecko.com/api/v3/simple/supported_vs_currencies`](https://api.coingecko.com/api/v3/simple/supported_vs_currencies) — Lista las monedas de cotización soportadas por la API, entre ellas el peso chileno (clp)
+    - ✅ `200` `JSON` `GET` [`https://api.coingecko.com/api/v3/coins/markets?vs_currency=clp&order=market_cap_desc&per_page=10&page=1`](https://api.coingecko.com/api/v3/coins/markets?vs_currency=clp&order=market_cap_desc&per_page=10&page=1) — Ranking de criptomonedas por capitalización con precios, volumen y variación cotizados en pesos chilenos (CLP)
+    - ✅ `200` `JSON` `GET` [`https://api.coingecko.com/api/v3/exchanges/buda`](https://api.coingecko.com/api/v3/exchanges/buda) — Detalle del exchange chileno Buda: país, año de fundación, enlaces y puntajes de confianza
 
 - **DolarApi.com** ![Active](https://img.shields.io/badge/7_endpoints-active-brightgreen)
   - 🌐 [https://cl.dolarapi.com](https://cl.dolarapi.com)

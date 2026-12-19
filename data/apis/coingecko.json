@@ -1,0 +1,63 @@
+{
+  "id": "coingecko",
+  "name": "CoinGecko",
+  "url": "https://docs.coingecko.com/",
+  "category": "finance",
+  "pricing": "freemium",
+  "pricing_url": "https://www.coingecko.com/en/api/pricing",
+  "description": "API de datos de mercado de criptomonedas de CoinGecko: precios, volúmenes y capitalización en múltiples monedas fiat, incluido el peso chileno (CLP)",
+  "endpoints": [
+    {
+      "id": "coingecko-simple-price",
+      "name": "Simple Price",
+      "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=clp",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Precio de una o más criptomonedas en una o más monedas fiat; el ejemplo consulta el precio de Bitcoin en pesos chilenos (CLP)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-19T20:25:31.695Z"
+    },
+    {
+      "id": "coingecko-supported-vs-currencies",
+      "name": "Supported vs Currencies",
+      "url": "https://api.coingecko.com/api/v3/simple/supported_vs_currencies",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Lista las monedas de cotización soportadas por la API, entre ellas el peso chileno (clp)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-19T20:25:33.442Z"
+    },
+    {
+      "id": "coingecko-markets-clp",
+      "name": "Markets en CLP",
+      "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=clp&order=market_cap_desc&per_page=10&page=1",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Ranking de criptomonedas por capitalización con precios, volumen y variación cotizados en pesos chilenos (CLP)",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-19T20:25:35.744Z"
+    },
+    {
+      "id": "coingecko-exchange-buda",
+      "name": "Exchange Buda (Chile)",
+      "url": "https://api.coingecko.com/api/v3/exchanges/buda",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Detalle del exchange chileno Buda: país, año de fundación, enlaces y puntajes de confianza",
+      "status": "active",
+      "last_status_code": 200,
+      "last_response_format": "JSON",
+      "last_checked": "2026-12-19T20:25:37.768Z"
+    }
+  ]
+}
