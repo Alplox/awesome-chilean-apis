@@ -1,0 +1,32 @@
+{
+  "id": "dataandapis-public-holidays",
+  "name": "Public Holidays API - Data and APIs",
+  "url": "https://dataandapis.com/es/apis/public-holidays",
+  "openapi": "https://dataandapis.com/apis/public-holidays/openapi.json",
+  "category": "government",
+  "pricing": "freemium",
+  "pricing_url": "https://dataandapis.com/es/pricing",
+  "description": "API REST de feriados para 204 países y territorios, de 2020 a 2028, con fines de semana largos. Para Chile: feriados legales nacionales y regionales (por ejemplo, Arica y Parinacota). Plan gratuito: 500 tokens al mes",
+  "endpoints": [
+    {
+      "id": "dataandapis-public-holidays-holidays",
+      "name": "Feriados por Año",
+      "url": "https://public-holidays.dataandapis.com/v1/holidays/CL/2026",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Feriados de Chile para un año, con nombre local y regiones cuando el feriado es regional",
+      "status": "active"
+    },
+    {
+      "id": "dataandapis-public-holidays-long-weekends",
+      "name": "Fines de Semana Largos",
+      "url": "https://public-holidays.dataandapis.com/v1/holidays/long-weekends/CL/2026",
+      "method": "GET",
+      "auth": "api-key",
+      "format": "JSON",
+      "description": "Fines de semana largos de Chile para un año, con los feriados que los forman",
+      "status": "active"
+    }
+  ]
+}
