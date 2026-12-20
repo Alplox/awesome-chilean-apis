@@ -2,12 +2,12 @@
 # 🇨🇱 Awesome Chilean APIs
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/alplox/awesome-chilean-apis)
-![APIs](https://img.shields.io/badge/apis-131-brightgreen)
-![Endpoints](https://img.shields.io/badge/endpoints-313-blue)
+![APIs](https://img.shields.io/badge/apis-132-brightgreen)
+![Endpoints](https://img.shields.io/badge/endpoints-315-blue)
 ![Datasets](https://img.shields.io/badge/datasets-18-teal)
 ![Portales](https://img.shields.io/badge/portales-16-purple)
 
-> Directorio curado de APIs chilenas públicas y privadas con endpoints verificados. **131 APIs** y **313 endpoints**, más **34 datasets/portales** sin endpoint de API, organizados por categoría y mantenidos activamente.
+> Directorio curado de APIs chilenas públicas y privadas con endpoints verificados. **132 APIs** y **315 endpoints**, más **34 datasets/portales** sin endpoint de API, organizados por categoría y mantenidos activamente.
 
 ## 📑 Índice
 
@@ -24,11 +24,11 @@ Los listados completos están divididos por categoría en [`dist/readme/categori
 - <a id="cat-business"></a>[💼 Negocios y Comercio](dist/readme/categories/business.md) — 34 APIs · 59 endpoints
 - <a id="cat-utilities"></a>[🔧 Servicios Básicos](dist/readme/categories/utilities.md) — 2 APIs · 1 dataset · 2 endpoints
 - <a id="cat-notifications"></a>[📢 Alertas y Notificaciones](dist/readme/categories/notifications.md) — 4 APIs · 1 portal · 8 endpoints
-- <a id="cat-community"></a>[🤝 Comunidad y Otros](dist/readme/categories/community.md) — 7 APIs · 18 endpoints
+- <a id="cat-community"></a>[🤝 Comunidad y Otros](dist/readme/categories/community.md) — 8 APIs · 20 endpoints
 - <a id="cat-security"></a>[🛡️ Seguridad y Ciberseguridad](dist/readme/categories/security.md) — 9 APIs · 2 datasets · 31 endpoints
 - 🗂️ [Sin endpoint verificado (watchlist)](dist/readme/watchlist.md) — 42 entradas: 42 APIs
 
-> Última actualización: 19 de diciembre de 2026
+> Última actualización: 20 de diciembre de 2026
 
 ---
 

@@ -1,6 +1,6 @@
 <a id="cat-community"></a>
 
-# 🤝 Comunidad y Otros (7 APIs · 18 endpoints)
+# 🤝 Comunidad y Otros (8 APIs · 20 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -35,6 +35,14 @@
   - **Endpoints:**
     - ✅ `200` `JSON` `GET` [`https://datacultura.org/atlas/api/v1/eventos.json`](https://datacultura.org/atlas/api/v1/eventos.json) — Series con sus ediciones anidadas y los documentos fuente de cada campo
     - ✅ `200` `JSON` `GET` [`https://datacultura.org/atlas/api/v2/ediciones?region=08&desde=2015&hasta=2025`](https://datacultura.org/atlas/api/v2/ediciones?region=08&desde=2015&hasta=2025) — Ediciones filtradas por región, comuna, año, serie, organización, estado o disciplina, paginadas de 50 en 50 (máximo 200)
+
+- **Public Holidays API - Data and APIs** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen) [![freemium](https://img.shields.io/badge/freemium-orange)](https://dataandapis.com/es/pricing)
+  - 🌐 [https://dataandapis.com/es/apis/public-holidays](https://dataandapis.com/es/apis/public-holidays)
+  - 📜 [OpenAPI Spec](https://dataandapis.com/apis/public-holidays/openapi.json)
+  - 📝 API REST de feriados para 204 países y territorios, de 2020 a 2028, con fines de semana largos. Para Chile: feriados legales nacionales y regionales (por ejemplo, Arica y Parinacota). Plan gratuito: 500 tokens al mes
+  - **Endpoints:**
+    - ✅ 🔑 `401` `auth_required` `GET` [`https://public-holidays.dataandapis.com/v1/holidays/CL/2026`](https://public-holidays.dataandapis.com/v1/holidays/CL/2026) — Feriados de Chile para un año, con nombre local y regiones cuando el feriado es regional
+    - ✅ 🔑 `401` `auth_required` `GET` [`https://public-holidays.dataandapis.com/v1/holidays/long-weekends/CL/2026`](https://public-holidays.dataandapis.com/v1/holidays/long-weekends/CL/2026) — Fines de semana largos de Chile para un año, con los feriados que los forman
 
 - **Gael Cloud - API Pública Chile** ![Active](https://img.shields.io/badge/6_endpoints-active-brightgreen)
   - 🌐 [https://api.gael.cloud/](https://api.gael.cloud/)
