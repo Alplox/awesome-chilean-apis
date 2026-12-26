@@ -6,7 +6,7 @@
 
 Directorio curado de APIs chilenas públicas y privadas, con endpoints verificados, health checks automáticos y documentación centralizada.
 
-**Snapshot actual:** 132 APIs · 18 datasets · 16 portales · 315 endpoints · 312 activos ✅ · 2 rotos ❌ · 1 offline 📡
+**Snapshot actual:** 133 APIs · 18 datasets · 16 portales · 317 endpoints · 314 activos ✅ · 2 rotos ❌ · 1 offline 📡
 
 ## 📁 Estructura del repositorio
 
@@ -25,7 +25,7 @@ Directorio curado de APIs chilenas públicas y privadas, con endpoints verificad
 │   ├── categories.json  ← Definición de categorías con slugs
 │   └── regions.json  ← Regiones de Chile
 ├── data  ← Fuente de datos (una entrada por archivo)
-│   ├── apis  ← 166 entradas (una por archivo)
+│   ├── apis  ← 167 entradas (una por archivo)
 │   ├── watchlist  ← 42 entradas (una por archivo)
 │   └── meta.json  ← Metadatos globales (last_updated)
 ├── dist  ← Artefactos generados (no editar a mano)
@@ -210,7 +210,7 @@ El watchlist se publica en `dist/readme/watchlist.md` agrupado por `type`.
 | 📚 Educación | `education` | 2 |
 | 🏥 Salud | `health` | 3 |
 | 🗺️ Geografía y Mapas | `maps` | 4 |
-| 💼 Negocios y Comercio | `business` | 34 |
+| 💼 Negocios y Comercio | `business` | 35 |
 | 🔧 Servicios Básicos | `utilities` | 2 |
 | 📢 Alertas y Notificaciones | `notifications` | 4 |
 | 🤝 Comunidad y Otros | `community` | 8 |

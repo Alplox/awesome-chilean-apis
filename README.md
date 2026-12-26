@@ -2,12 +2,12 @@
 # 🇨🇱 Awesome Chilean APIs
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/alplox/awesome-chilean-apis)
-![APIs](https://img.shields.io/badge/apis-132-brightgreen)
-![Endpoints](https://img.shields.io/badge/endpoints-315-blue)
+![APIs](https://img.shields.io/badge/apis-133-brightgreen)
+![Endpoints](https://img.shields.io/badge/endpoints-317-blue)
 ![Datasets](https://img.shields.io/badge/datasets-18-teal)
 ![Portales](https://img.shields.io/badge/portales-16-purple)
 
-> Directorio curado de APIs chilenas públicas y privadas con endpoints verificados. **132 APIs** y **315 endpoints**, más **34 datasets/portales** sin endpoint de API, organizados por categoría y mantenidos activamente.
+> Directorio curado de APIs chilenas públicas y privadas con endpoints verificados. **133 APIs** y **317 endpoints**, más **34 datasets/portales** sin endpoint de API, organizados por categoría y mantenidos activamente.
 
 ## 📑 Índice
 
@@ -21,7 +21,7 @@ Los listados completos están divididos por categoría en [`dist/readme/categori
 - <a id="cat-education"></a>[📚 Educación](dist/readme/categories/education.md) — 2 APIs · 3 datasets · 1 portal · 7 endpoints
 - <a id="cat-health"></a>[🏥 Salud](dist/readme/categories/health.md) — 3 APIs · 1 dataset · 2 portales · 8 endpoints
 - <a id="cat-maps"></a>[🗺️ Geografía y Mapas](dist/readme/categories/maps.md) — 4 APIs · 1 portal · 11 endpoints
-- <a id="cat-business"></a>[💼 Negocios y Comercio](dist/readme/categories/business.md) — 34 APIs · 59 endpoints
+- <a id="cat-business"></a>[💼 Negocios y Comercio](dist/readme/categories/business.md) — 35 APIs · 61 endpoints
 - <a id="cat-utilities"></a>[🔧 Servicios Básicos](dist/readme/categories/utilities.md) — 2 APIs · 1 dataset · 2 endpoints
 - <a id="cat-notifications"></a>[📢 Alertas y Notificaciones](dist/readme/categories/notifications.md) — 4 APIs · 1 portal · 8 endpoints
 - <a id="cat-community"></a>[🤝 Comunidad y Otros](dist/readme/categories/community.md) — 8 APIs · 20 endpoints

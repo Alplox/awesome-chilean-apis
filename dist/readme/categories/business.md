@@ -1,6 +1,6 @@
 <a id="cat-business"></a>
 
-# 💼 Negocios y Comercio (34 APIs · 59 endpoints)
+# 💼 Negocios y Comercio (35 APIs · 61 endpoints)
 
 [⬅ Volver al índice](../../../README.md)
 
@@ -116,6 +116,14 @@
   - 📝 API de pagos globales con recepción en moneda local, multi-medio de pago en cada país
   - **Endpoints:**
     - ✅ 🔑 `403` `auth_required` `POST` [`https://api.kushkipagos.com`](https://api.kushkipagos.com) — Pagos globales con múltiples medios de pago
+
+- **Makio** ![Active](https://img.shields.io/badge/2_endpoints-active-brightgreen)
+  - 🌐 [https://makio.cl/desarrolladores](https://makio.cl/desarrolladores)
+  - 📜 [OpenAPI Spec](https://makio.cl/openapi.json)
+  - 📝 API REST y servidor MCP para cotizar y encargar impresiones 3D en Chile a partir de un archivo STL, 3MF, OBJ o STEP, con precios en CLP y despacho por comuna. El uso de la API no tiene costo; las impresiones se pagan
+  - **Endpoints:**
+    - ✅ `GET` [`https://makio.cl/api/v1/galeria`](https://makio.cl/api/v1/galeria) — Modelos del catálogo con material, color y parámetros configurables
+    - ✅ `GET` [`https://makio.cl/api/v1/relieve`](https://makio.cl/api/v1/relieve) — Cerros, volcanes y otros lugares de Chile con latitud, longitud, altura, región y ancho del terreno en km
 
 - **MercadoLibre Chile** ![Active](https://img.shields.io/badge/1_endpoints-active-brightgreen)
   - 🌐 [https://developers.mercadolibre.com/](https://developers.mercadolibre.com/)
