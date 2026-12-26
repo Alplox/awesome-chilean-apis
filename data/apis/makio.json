@@ -1,0 +1,31 @@
+{
+  "id": "makio",
+  "name": "Makio",
+  "url": "https://makio.cl/desarrolladores",
+  "openapi": "https://makio.cl/openapi.json",
+  "category": "business",
+  "pricing": "free",
+  "description": "API REST y servidor MCP para cotizar y encargar impresiones 3D en Chile a partir de un archivo STL, 3MF, OBJ o STEP, con precios en CLP y despacho por comuna. El uso de la API no tiene costo; las impresiones se pagan",
+  "endpoints": [
+    {
+      "id": "makio-galeria",
+      "name": "Catálogo de Modelos Configurables",
+      "url": "https://makio.cl/api/v1/galeria",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Modelos del catálogo con material, color y parámetros configurables",
+      "status": "active"
+    },
+    {
+      "id": "makio-relieve",
+      "name": "Lugares de Chile con Relieve",
+      "url": "https://makio.cl/api/v1/relieve",
+      "method": "GET",
+      "auth": "none",
+      "format": "JSON",
+      "description": "Cerros, volcanes y otros lugares de Chile con latitud, longitud, altura, región y ancho del terreno en km",
+      "status": "active"
+    }
+  ]
+}
